@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2122197532524834998",
+    "created_at": "2026-11-16T07:00:20.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:00:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122223223656104271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "3032768018",
+          "start": 0,
+          "username": "Chiyorin0908"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122223223656104271",
+    "in_reply_to_user_id": "3032768018",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122197532524834998",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chiyorin0908 神农背负太好了😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2122197440422109184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOPVAOaYAAqoeG.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2122197440443113472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOPVATa4AAb2hi.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2122197440434733056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOPVARbAAACGaf.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2122197440447283200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOPVAUagAAoEcm.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2122197532524834998",
+        "created_at": "2026-11-16T07:00:20.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122223223656104271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "3032768018",
+              "start": 0,
+              "username": "Chiyorin0908"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122223223656104271",
+        "in_reply_to_user_id": "3032768018",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122197532524834998",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chiyorin0908 神农背负太好了😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122197440422109184",
+            "3_2122197440443113472",
+            "3_2122197440434733056",
+            "3_2122197440447283200"
+          ]
+        },
+        "author_id": "3032768018",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122197532524834998",
+        "created_at": "2026-11-16T05:18:14.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122197532524834998"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uRiHwNtO6Y",
+              "end": 58,
+              "expanded_url": "https://x.com/Chiyorin0908/status/2122197532524834998/photo/1",
+              "media_key": "3_2122197440422109184",
+              "start": 35,
+              "url": "https://t.co/uRiHwNtO6Y"
+            },
+            {
+              "display_url": "pic.x.com/uRiHwNtO6Y",
+              "end": 58,
+              "expanded_url": "https://x.com/Chiyorin0908/status/2122197532524834998/photo/2",
+              "media_key": "3_2122197440443113472",
+              "start": 35,
+              "url": "https://t.co/uRiHwNtO6Y"
+            },
+            {
+              "display_url": "pic.x.com/uRiHwNtO6Y",
+              "end": 58,
+              "expanded_url": "https://x.com/Chiyorin0908/status/2122197532524834998/photo/3",
+              "media_key": "3_2122197440434733056",
+              "start": 35,
+              "url": "https://t.co/uRiHwNtO6Y"
+            },
+            {
+              "display_url": "pic.x.com/uRiHwNtO6Y",
+              "end": 58,
+              "expanded_url": "https://x.com/Chiyorin0908/status/2122197532524834998/photo/4",
+              "media_key": "3_2122197440447283200",
+              "start": 35,
+              "url": "https://t.co/uRiHwNtO6Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122197532524834998",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122197440422109184"
+          },
+          {
+            "media_key": "3_2122197440443113472"
+          },
+          {
+            "media_key": "3_2122197440434733056"
+          },
+          {
+            "media_key": "3_2122197440447283200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 485,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉我在旅游的时候完全就是超绝欧美人体质，背着贼重的包暴走一天也不累 https://t.co/uRiHwNtO6Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2122223223656104271",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2795,
+          "following_count": 1357,
+          "like_count": 9503,
+          "listed_count": 8,
+          "media_count": 1427,
+          "tweet_count": 5878
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-20T12:27:32.000Z",
+        "description": "🇪🇺🇺🇦🇯🇵🇹🇼/上海｜東京/02/男/铁道/航空/Airsoft/摄影/BanG Dream/女装 早稲田大学 M1 同好扩列\n😘：@DurantRaym93677 ｜妈妈：@CnDiode｜宝宝@tokaiteio2013\n里：@cccy0037 （🚪48.8",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 83,
+                "start": 67,
+                "username": "DurantRaym93677"
+              },
+              {
+                "end": 96,
+                "start": 88,
+                "username": "CnDiode"
+              },
+              {
+                "end": 113,
+                "start": 99,
+                "username": "tokaiteio2013"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "cccy0037"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+50DhiKY5l-s5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+50DhiKY5l-s5NDBl",
+                "start": 0,
+                "url": "https://t.co/Es5shIbjtN"
+              }
+            ]
+          }
+        },
+        "id": "3032768018",
+        "is_identity_verified": false,
+        "location": "埼玉県 所沢市",
+        "most_recent_tweet_id": "2122222327727538408",
+        "name": "千世Chiyo",
+        "pinned_tweet_id": "2095811927184425260",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3032768018/1784720508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071420961686208513/BNhEveFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4346,
+          "following_count": 2003,
+          "like_count": 11266,
+          "listed_count": 9,
+          "media_count": 1411,
+          "tweet_count": 5822
+        },
+        "url": "https://t.co/Es5shIbjtN",
+        "username": "Chiyorin0908",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

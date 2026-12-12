@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2122317266448744762",
+    "created_at": "2026-11-16T19:08:02.000Z",
+    "display_text_range": [
+      21,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T20:08:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122406355537744340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1634191229310341121",
+          "start": 0,
+          "username": "jkhh_kkj"
+        },
+        {
+          "end": 20,
+          "id": "1882380522606972928",
+          "start": 10,
+          "username": "Ababayyds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122406355537744340",
+    "in_reply_to_user_id": "1634191229310341121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122350048214470667",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jkhh_kkj @Ababayyds 你这句话说太晚了😭估摸着已经飞到内网了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2122317266448744762",
+        "created_at": "2026-11-16T19:08:02.000Z",
+        "display_text_range": [
+          21,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T20:08:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122406355537744340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1634191229310341121",
+              "start": 0,
+              "username": "jkhh_kkj"
+            },
+            {
+              "end": 20,
+              "id": "1882380522606972928",
+              "start": 10,
+              "username": "Ababayyds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122406355537744340",
+        "in_reply_to_user_id": "1634191229310341121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122350048214470667",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jkhh_kkj @Ababayyds 你这句话说太晚了😭估摸着已经飞到内网了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634191229310341121",
+        "conversation_id": "2122317266448744762",
+        "created_at": "2026-11-16T15:24:17.000Z",
+        "display_text_range": [
+          11,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:24:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122350048214470667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1882380522606972928",
+              "start": 0,
+              "username": "Ababayyds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122350048214470667",
+        "in_reply_to_user_id": "1882380522606972928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2792,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122317266448744762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ababayyds 我不评价，我只是建议你别被唐毓文看到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2122406355537744340",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2796,
+          "following_count": 1356,
+          "like_count": 9504,
+          "listed_count": 8,
+          "media_count": 1427,
+          "tweet_count": 5881
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-10T13:55:34.000Z",
+        "description": "比反跨的友跨，比友跨的反跨🤔\n/保守宪政派/\n2026.12.27日后\n不主动在x发键政帖和起草政治话题\n（不包括回复和转帖）\n/涛密/\n/反粉蛆但不屏蔽正常粉红/\n/反社达/\n网址是写了什么比较正式的都会往上面发，偶尔会更新。\n包括但不限于生活讨论，政治论文，lgbt观察，旅游分享\n/pan/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ybybaab.github.io/index.html",
+                "end": 23,
+                "expanded_url": "https://ybybaab.github.io/index.html",
+                "start": 0,
+                "url": "https://t.co/S0MOkCZ5IO"
+              }
+            ]
+          }
+        },
+        "id": "1634191229310341121",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2122404428322066791",
+        "name": "jxmy Setsuna",
+        "pinned_tweet_id": "2077092861506682988",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932786553782480905/Xl76b5ly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 605,
+          "like_count": 25412,
+          "listed_count": 0,
+          "media_count": 280,
+          "tweet_count": 7720
+        },
+        "url": "https://t.co/S0MOkCZ5IO",
+        "username": "jkhh_kkj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-23T10:51:13.000Z",
+        "description": "喵呜喵呜~咬你！想和大姐姐交朋友喵.....小失约今年14岁啦！生日7月28日喵！一只可爱的小药娘喵......想变的乖乖的喵！讨厌家长呜...家长严重反对呜......\nhrt26.5.21喵！我想开开心心的呢喵！",
+        "id": "1882380522606972928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122317266448744762",
+        "name": "小小约🏳️‍⚧️🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106686852908687360/2F2BncBb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 708,
+          "following_count": 180,
+          "like_count": 33,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 140
+        },
+        "url": "",
+        "username": "Ababayyds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

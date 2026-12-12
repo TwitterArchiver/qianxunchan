@@ -1,0 +1,632 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117122104063938560",
+        "3_2117122104114171904",
+        "3_2117122104068091904",
+        "3_2117122104076460032"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117122374688817234",
+    "created_at": "2026-11-02T05:11:23.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:10:20.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117122113693941829",
+      "2117122374688817234"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 70,
+          "start": 60,
+          "tag": "绿色杯子大低谷时期"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uDHNKZvXZq",
+          "end": 94,
+          "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+          "media_key": "3_2117122104063938560",
+          "start": 71,
+          "url": "https://t.co/uDHNKZvXZq"
+        },
+        {
+          "display_url": "pic.x.com/uDHNKZvXZq",
+          "end": 94,
+          "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+          "media_key": "3_2117122104114171904",
+          "start": 71,
+          "url": "https://t.co/uDHNKZvXZq"
+        },
+        {
+          "display_url": "pic.x.com/uDHNKZvXZq",
+          "end": 94,
+          "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+          "media_key": "3_2117122104068091904",
+          "start": 71,
+          "url": "https://t.co/uDHNKZvXZq"
+        },
+        {
+          "display_url": "pic.x.com/uDHNKZvXZq",
+          "end": 94,
+          "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+          "media_key": "3_2117122104076460032",
+          "start": 71,
+          "url": "https://t.co/uDHNKZvXZq"
+        },
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 118,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2117120306037096451",
+          "start": 95,
+          "url": "https://t.co/WzDUmF2V8z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117122374688817234",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117122104063938560"
+      },
+      {
+        "media_key": "3_2117122104114171904"
+      },
+      {
+        "media_key": "3_2117122104068091904"
+      },
+      {
+        "media_key": "3_2117122104076460032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117120306037096451",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "颤颤巍巍见自己😅（3/♾️）\n依旧那句话看水印时间再说话😅\n评论区可以发表不一样见解\n我倒不会记恨什么毕竟已经过来了😂\n#绿色杯子大低谷时期 https://t.co/uDHNKZvXZq https://t.co/WzDUmF2V8z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2380,
+        "media_key": "3_2117122104063938560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGHVi7b0AA-FHp.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2380,
+        "media_key": "3_2117122104114171904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGHVjHaUAATo5y.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2117122104068091904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGHVi8bMAAWYfb.jpg",
+        "width": 1847
+      },
+      {
+        "height": 2500,
+        "media_key": "3_2117122104076460032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGHVi-a4AAFNpR.jpg",
+        "width": 1125
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2117120302463565825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGFsrcbwAEroR5.jpg",
+        "width": 1847
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2117120302467739648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGFsrdbcAAke1q.jpg",
+        "width": 1847
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2117120302434205696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGFsrVbwAApcck.jpg",
+        "width": 1847
+      },
+      {
+        "height": 2380,
+        "media_key": "3_2117120302442549248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGFsrXbEAA1s0-.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117122104063938560",
+            "3_2117122104114171904",
+            "3_2117122104068091904",
+            "3_2117122104076460032"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117122113693941829",
+        "created_at": "2026-11-02T05:10:20.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:10:20.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117122113693941829",
+          "2117122374688817234"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C7ZSyuwOhv",
+              "end": 83,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122113693941829/photo/1",
+              "media_key": "3_2117122104063938560",
+              "start": 60,
+              "url": "https://t.co/C7ZSyuwOhv"
+            },
+            {
+              "display_url": "pic.x.com/C7ZSyuwOhv",
+              "end": 83,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122113693941829/photo/1",
+              "media_key": "3_2117122104114171904",
+              "start": 60,
+              "url": "https://t.co/C7ZSyuwOhv"
+            },
+            {
+              "display_url": "pic.x.com/C7ZSyuwOhv",
+              "end": 83,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122113693941829/photo/1",
+              "media_key": "3_2117122104068091904",
+              "start": 60,
+              "url": "https://t.co/C7ZSyuwOhv"
+            },
+            {
+              "display_url": "pic.x.com/C7ZSyuwOhv",
+              "end": 83,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122113693941829/photo/1",
+              "media_key": "3_2117122104076460032",
+              "start": 60,
+              "url": "https://t.co/C7ZSyuwOhv"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 107,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2117120306037096451",
+              "start": 84,
+              "url": "https://t.co/WzDUmF2V8z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117122113693941829",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117122104063938560"
+          },
+          {
+            "media_key": "3_2117122104114171904"
+          },
+          {
+            "media_key": "3_2117122104068091904"
+          },
+          {
+            "media_key": "3_2117122104076460032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117120306037096451",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颤颤巍巍见自己😅（3/♾️）\n依旧那句话看水印时间再说话😅\n评论区可以发表不一样见解\n我倒不会记恨什么毕竟已经过来了😂 https://t.co/C7ZSyuwOhv https://t.co/WzDUmF2V8z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117122104063938560",
+            "3_2117122104114171904",
+            "3_2117122104068091904",
+            "3_2117122104076460032"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117122374688817234",
+        "created_at": "2026-11-02T05:11:23.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:10:20.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117122113693941829",
+          "2117122374688817234"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 60,
+              "tag": "绿色杯子大低谷时期"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uDHNKZvXZq",
+              "end": 94,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+              "media_key": "3_2117122104063938560",
+              "start": 71,
+              "url": "https://t.co/uDHNKZvXZq"
+            },
+            {
+              "display_url": "pic.x.com/uDHNKZvXZq",
+              "end": 94,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+              "media_key": "3_2117122104114171904",
+              "start": 71,
+              "url": "https://t.co/uDHNKZvXZq"
+            },
+            {
+              "display_url": "pic.x.com/uDHNKZvXZq",
+              "end": 94,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+              "media_key": "3_2117122104068091904",
+              "start": 71,
+              "url": "https://t.co/uDHNKZvXZq"
+            },
+            {
+              "display_url": "pic.x.com/uDHNKZvXZq",
+              "end": 94,
+              "expanded_url": "https://x.com/qianxunchan/status/2117122374688817234/photo/1",
+              "media_key": "3_2117122104076460032",
+              "start": 71,
+              "url": "https://t.co/uDHNKZvXZq"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2117120306037096451",
+              "start": 95,
+              "url": "https://t.co/WzDUmF2V8z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117122374688817234",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117122104063938560"
+          },
+          {
+            "media_key": "3_2117122104114171904"
+          },
+          {
+            "media_key": "3_2117122104068091904"
+          },
+          {
+            "media_key": "3_2117122104076460032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117120306037096451",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颤颤巍巍见自己😅（3/♾️）\n依旧那句话看水印时间再说话😅\n评论区可以发表不一样见解\n我倒不会记恨什么毕竟已经过来了😂\n#绿色杯子大低谷时期 https://t.co/uDHNKZvXZq https://t.co/WzDUmF2V8z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117120302463565825",
+            "3_2117120302467739648",
+            "3_2117120302434205696",
+            "3_2117120302442549248"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2117120306037096451",
+        "created_at": "2026-11-02T05:03:09.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:03:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117120306037096451"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4HY1KtTWo3",
+              "end": 57,
+              "expanded_url": "https://x.com/qianxunchan/status/2117120306037096451/photo/1",
+              "media_key": "3_2117120302463565825",
+              "start": 34,
+              "url": "https://t.co/4HY1KtTWo3"
+            },
+            {
+              "display_url": "pic.x.com/4HY1KtTWo3",
+              "end": 57,
+              "expanded_url": "https://x.com/qianxunchan/status/2117120306037096451/photo/1",
+              "media_key": "3_2117120302467739648",
+              "start": 34,
+              "url": "https://t.co/4HY1KtTWo3"
+            },
+            {
+              "display_url": "pic.x.com/4HY1KtTWo3",
+              "end": 57,
+              "expanded_url": "https://x.com/qianxunchan/status/2117120306037096451/photo/1",
+              "media_key": "3_2117120302434205696",
+              "start": 34,
+              "url": "https://t.co/4HY1KtTWo3"
+            },
+            {
+              "display_url": "pic.x.com/4HY1KtTWo3",
+              "end": 57,
+              "expanded_url": "https://x.com/qianxunchan/status/2117120306037096451/photo/1",
+              "media_key": "3_2117120302442549248",
+              "start": 34,
+              "url": "https://t.co/4HY1KtTWo3"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 81,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2117119073100435893",
+              "start": 58,
+              "url": "https://t.co/V6rC8cCYX5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117120306037096451",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117120302463565825"
+          },
+          {
+            "media_key": "3_2117120302467739648"
+          },
+          {
+            "media_key": "3_2117120302434205696"
+          },
+          {
+            "media_key": "3_2117120302442549248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117119073100435893",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颤颤巍巍见自己😭（2/♾️）\n看水印时间别傻杯发一条说是现在拍的😅 https://t.co/4HY1KtTWo3 https://t.co/V6rC8cCYX5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2117122374688817234",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2756,
+          "following_count": 1333,
+          "like_count": 9486,
+          "listed_count": 8,
+          "media_count": 1336,
+          "tweet_count": 5527
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

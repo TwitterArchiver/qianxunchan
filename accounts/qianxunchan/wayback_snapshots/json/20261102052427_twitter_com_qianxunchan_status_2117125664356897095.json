@@ -1,0 +1,487 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117125661014073344",
+        "3_2117125661047599105",
+        "3_2117125661001498624",
+        "3_2117125660967882752"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2117125664356897095",
+    "created_at": "2026-11-02T05:24:27.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:24:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117125664356897095"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 84,
+          "start": 74,
+          "tag": "绿色杯子大低谷时期"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LAUFMsH1Ik",
+          "end": 108,
+          "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+          "media_key": "3_2117125661014073344",
+          "start": 85,
+          "url": "https://t.co/LAUFMsH1Ik"
+        },
+        {
+          "display_url": "pic.x.com/LAUFMsH1Ik",
+          "end": 108,
+          "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+          "media_key": "3_2117125661047599105",
+          "start": 85,
+          "url": "https://t.co/LAUFMsH1Ik"
+        },
+        {
+          "display_url": "pic.x.com/LAUFMsH1Ik",
+          "end": 108,
+          "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+          "media_key": "3_2117125661001498624",
+          "start": 85,
+          "url": "https://t.co/LAUFMsH1Ik"
+        },
+        {
+          "display_url": "pic.x.com/LAUFMsH1Ik",
+          "end": 108,
+          "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+          "media_key": "3_2117125660967882752",
+          "start": 85,
+          "url": "https://t.co/LAUFMsH1Ik"
+        },
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 132,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2117124075726495925",
+          "start": 109,
+          "url": "https://t.co/BpRcE8UKkM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117125664356897095",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117125661014073344"
+      },
+      {
+        "media_key": "3_2117125661047599105"
+      },
+      {
+        "media_key": "3_2117125661001498624"
+      },
+      {
+        "media_key": "3_2117125660967882752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117124075726495925",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "颤颤巍巍见自己😅（5/♾️）\n评论区随便聊没得事🥵\n\n我发来不是想炫耀什么纯回念大低谷的💩\n记忆没那么好过😂\n毕竟也没啥童年回忆了给互联网留点💩吧\n#绿色杯子大低谷时期 https://t.co/LAUFMsH1Ik https://t.co/BpRcE8UKkM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1257,
+        "media_key": "3_2117125661014073344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGKklmboAAXJ89.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1340,
+        "media_key": "3_2117125661047599105",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGKklubMAE7kcr.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1334,
+        "media_key": "3_2117125661001498624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGKkljbwAA1-Fi.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1547,
+        "media_key": "3_2117125660967882752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGKklba0AA2q6b.jpg",
+        "width": 1220
+      },
+      {
+        "height": 2380,
+        "media_key": "3_2117124071767080960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGJIFMbAAA0nwx.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1409,
+        "media_key": "3_2117124071804776449",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGJIFVaMAE_7-Q.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1285,
+        "media_key": "3_2117124071750344704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGJIFIboAAL3KX.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1383,
+        "media_key": "3_2117124071758671873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGJIFKasAEagb-.jpg",
+        "width": 1219
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117125661014073344",
+            "3_2117125661047599105",
+            "3_2117125661001498624",
+            "3_2117125660967882752"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2117125664356897095",
+        "created_at": "2026-11-02T05:24:27.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117125664356897095"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 84,
+              "start": 74,
+              "tag": "绿色杯子大低谷时期"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LAUFMsH1Ik",
+              "end": 108,
+              "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+              "media_key": "3_2117125661014073344",
+              "start": 85,
+              "url": "https://t.co/LAUFMsH1Ik"
+            },
+            {
+              "display_url": "pic.x.com/LAUFMsH1Ik",
+              "end": 108,
+              "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+              "media_key": "3_2117125661047599105",
+              "start": 85,
+              "url": "https://t.co/LAUFMsH1Ik"
+            },
+            {
+              "display_url": "pic.x.com/LAUFMsH1Ik",
+              "end": 108,
+              "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+              "media_key": "3_2117125661001498624",
+              "start": 85,
+              "url": "https://t.co/LAUFMsH1Ik"
+            },
+            {
+              "display_url": "pic.x.com/LAUFMsH1Ik",
+              "end": 108,
+              "expanded_url": "https://x.com/qianxunchan/status/2117125664356897095/photo/1",
+              "media_key": "3_2117125660967882752",
+              "start": 85,
+              "url": "https://t.co/LAUFMsH1Ik"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2117124075726495925",
+              "start": 109,
+              "url": "https://t.co/BpRcE8UKkM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117125664356897095",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117125661014073344"
+          },
+          {
+            "media_key": "3_2117125661047599105"
+          },
+          {
+            "media_key": "3_2117125661001498624"
+          },
+          {
+            "media_key": "3_2117125660967882752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117124075726495925",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颤颤巍巍见自己😅（5/♾️）\n评论区随便聊没得事🥵\n\n我发来不是想炫耀什么纯回念大低谷的💩\n记忆没那么好过😂\n毕竟也没啥童年回忆了给互联网留点💩吧\n#绿色杯子大低谷时期 https://t.co/LAUFMsH1Ik https://t.co/BpRcE8UKkM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117124071767080960",
+            "3_2117124071804776449",
+            "3_2117124071750344704",
+            "3_2117124071758671873"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2117124075726495925",
+        "created_at": "2026-11-02T05:18:08.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:18:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117124075726495925"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 101,
+              "start": 91,
+              "tag": "绿色杯子大低谷时期"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MgNYPGWfuf",
+              "end": 125,
+              "expanded_url": "https://x.com/qianxunchan/status/2117124075726495925/photo/1",
+              "media_key": "3_2117124071767080960",
+              "start": 102,
+              "url": "https://t.co/MgNYPGWfuf"
+            },
+            {
+              "display_url": "pic.x.com/MgNYPGWfuf",
+              "end": 125,
+              "expanded_url": "https://x.com/qianxunchan/status/2117124075726495925/photo/1",
+              "media_key": "3_2117124071804776449",
+              "start": 102,
+              "url": "https://t.co/MgNYPGWfuf"
+            },
+            {
+              "display_url": "pic.x.com/MgNYPGWfuf",
+              "end": 125,
+              "expanded_url": "https://x.com/qianxunchan/status/2117124075726495925/photo/1",
+              "media_key": "3_2117124071750344704",
+              "start": 102,
+              "url": "https://t.co/MgNYPGWfuf"
+            },
+            {
+              "display_url": "pic.x.com/MgNYPGWfuf",
+              "end": 125,
+              "expanded_url": "https://x.com/qianxunchan/status/2117124075726495925/photo/1",
+              "media_key": "3_2117124071758671873",
+              "start": 102,
+              "url": "https://t.co/MgNYPGWfuf"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 149,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2117122374688817234",
+              "start": 126,
+              "url": "https://t.co/vGQPiaVSZO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117124075726495925",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117124071767080960"
+          },
+          {
+            "media_key": "3_2117124071804776449"
+          },
+          {
+            "media_key": "3_2117124071750344704"
+          },
+          {
+            "media_key": "3_2117124071758671873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117122374688817234",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颤颤巍巍见自己😅（4/♾️）\n依旧那句话看时间再说话😅😅😅\n评论区随便聊没得事🥵\n\n我发来不是想炫耀什么的纯回忆攻击我了🫪\n自从出国后就没想起那么多事情\n发来也算给互联网留点屎吧😂\n#绿色杯子大低谷时期 https://t.co/MgNYPGWfuf https://t.co/vGQPiaVSZO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2117125664356897095",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2756,
+          "following_count": 1333,
+          "like_count": 9486,
+          "listed_count": 8,
+          "media_count": 1339,
+          "tweet_count": 5531
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

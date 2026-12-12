@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2124774786140455100",
+    "created_at": "2026-11-23T08:16:37.000Z",
+    "display_text_range": [
+      7,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T09:16:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124779139358159162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1912156414111342592",
+          "start": 0,
+          "username": "JXqnq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124779139358159162",
+    "in_reply_to_user_id": "1912156414111342592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124774786140455100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JXqnq 何平台🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124774777277820928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy3ZwNasAAkhzU.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124774777231708161",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy3ZwCbEAEFdo_.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2124774786140455100",
+        "created_at": "2026-11-23T08:16:37.000Z",
+        "display_text_range": [
+          7,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:16:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124779139358159162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1912156414111342592",
+              "start": 0,
+              "username": "JXqnq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124779139358159162",
+        "in_reply_to_user_id": "1912156414111342592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124774786140455100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JXqnq 何平台🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124774777277820928",
+            "3_2124774777231708161"
+          ]
+        },
+        "author_id": "1912156414111342592",
+        "conversation_id": "2124774786140455100",
+        "created_at": "2026-11-23T07:59:20.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:59:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124774786140455100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mChccyDKZ1",
+              "end": 42,
+              "expanded_url": "https://x.com/JXqnq/status/2124774786140455100/photo/1",
+              "media_key": "3_2124774777277820928",
+              "start": 19,
+              "url": "https://t.co/mChccyDKZ1"
+            },
+            {
+              "display_url": "pic.x.com/mChccyDKZ1",
+              "end": 42,
+              "expanded_url": "https://x.com/JXqnq/status/2124774786140455100/photo/2",
+              "media_key": "3_2124774777231708161",
+              "start": 19,
+              "url": "https://t.co/mChccyDKZ1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124774786140455100",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124774777277820928"
+          },
+          {
+            "media_key": "3_2124774777231708161"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "顶富哥们的买药平台\n\n3盒橙普333 https://t.co/mChccyDKZ1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2124779139358159162",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 1355,
+          "like_count": 9492,
+          "listed_count": 8,
+          "media_count": 1472,
+          "tweet_count": 6038
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-15T14:50:17.000Z",
+        "description": "同类互fo喵🍥\n宝宝：@Seven_Eraya\n好哥哥：@tongzi90003 \n匿名提问：https://t.co/clOpxF0Jdr\n一只戒当杯子的木桶饭，有证含🍬😋，小o💊，全部炸柜，hrt：26.5.1，半个家长党，中度🧠有问题，🔥0 🤭，170，🐖56kg\n🚪50-388-588",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "Seven_Eraya"
+              },
+              {
+                "end": 40,
+                "start": 28,
+                "username": "tongzi90003"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/jxqnq",
+                "end": 70,
+                "expanded_url": "https://ngl.link/jxqnq",
+                "start": 47,
+                "url": "https://t.co/clOpxF0Jdr"
+              }
+            ]
+          }
+        },
+        "id": "1912156414111342592",
+        "is_identity_verified": false,
+        "location": "距你721m",
+        "most_recent_tweet_id": "2124776619827212395",
+        "name": "江寻喵🍥",
+        "pinned_tweet_id": "2124508638484255192",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912156414111342592/1777643724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050209151322935296/RoMWjZ67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1610,
+          "following_count": 409,
+          "like_count": 109,
+          "listed_count": 3,
+          "media_count": 99,
+          "tweet_count": 541
+        },
+        "url": "",
+        "username": "JXqnq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

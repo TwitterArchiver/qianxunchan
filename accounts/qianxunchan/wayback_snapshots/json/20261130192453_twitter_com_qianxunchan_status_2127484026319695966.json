@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2127479039816577430",
+    "created_at": "2026-11-30T19:24:53.000Z",
+    "display_text_range": [
+      9,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T20:24:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127484026319695966"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "718796360250691585",
+          "start": 0,
+          "username": "lpngpkl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127484026319695966",
+    "in_reply_to_user_id": "718796360250691585",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127479039816577430",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lpngpkl 直接别他☝️😆"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2127478028762542080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZR_svW8AAgUQ7.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2127478047850876929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZSAz2X0AEQirX.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2127479039816577430",
+        "created_at": "2026-11-30T19:24:53.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:24:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127484026319695966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "718796360250691585",
+              "start": 0,
+              "username": "lpngpkl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127484026319695966",
+        "in_reply_to_user_id": "718796360250691585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127479039816577430",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lpngpkl 直接别他☝️😆"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127478028762542080",
+            "3_2127478047850876929"
+          ]
+        },
+        "author_id": "718796360250691585",
+        "conversation_id": "2127479039816577430",
+        "created_at": "2026-11-30T19:05:04.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:05:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127479039816577430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fiu8m16bzH",
+              "end": 116,
+              "expanded_url": "https://x.com/lpngpkl/status/2127479039816577430/photo/1",
+              "media_key": "3_2127478028762542080",
+              "start": 93,
+              "url": "https://t.co/fiu8m16bzH"
+            },
+            {
+              "display_url": "pic.x.com/fiu8m16bzH",
+              "end": 116,
+              "expanded_url": "https://x.com/lpngpkl/status/2127479039816577430/photo/2",
+              "media_key": "3_2127478047850876929",
+              "start": 93,
+              "url": "https://t.co/fiu8m16bzH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127479039816577430",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127478028762542080"
+          },
+          {
+            "media_key": "3_2127478047850876929"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "悲惨消息，我跟着前面这位无标识大哥开了一个小时了\n\n从罗格斯加了油上287一直开到了allentown（\n大哥你要去哪（\n\n我要下去加油了（\n新泽西没e85（\n别等会上来开一会又是他（ https://t.co/fiu8m16bzH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n保质期：常温储存约100年\n规格:180*60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:傻逼电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2127484026319695966",
+        "name": "绿色杯子千尋醬喵～🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2798,
+          "following_count": 1367,
+          "like_count": 9506,
+          "listed_count": 8,
+          "media_count": 1531,
+          "tweet_count": 6233
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-09T13:43:01.000Z",
+        "description": "我是工程师不是程序员\nwelcome to DM me tecnical issue（有tg群）\nFacebook marketplace :",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/marketplace/pr…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/marketplace/profile/100014905743315/",
+                "start": 0,
+                "url": "https://t.co/6wJ7IW09A5"
+              }
+            ]
+          }
+        },
+        "id": "718796360250691585",
+        "is_identity_verified": false,
+        "location": "AL - Blacksburg, VA - nyc",
+        "most_recent_tweet_id": "2127479039816577430",
+        "name": "Eng. 粉工",
+        "pinned_tweet_id": "2116574191331971530",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/718796360250691585/1792688913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067435341372379136/1PFZ5R8-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1268,
+          "following_count": 997,
+          "like_count": 6417,
+          "listed_count": 3,
+          "media_count": 338,
+          "tweet_count": 2837
+        },
+        "url": "https://t.co/6wJ7IW09A5",
+        "username": "lpngpkl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

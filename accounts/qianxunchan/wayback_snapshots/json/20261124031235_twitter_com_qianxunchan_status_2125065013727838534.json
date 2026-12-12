@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2124924409861595494",
+    "created_at": "2026-11-24T03:12:35.000Z",
+    "display_text_range": [
+      22,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T04:12:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125065013727838534"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1840810905833197568",
+          "start": 0,
+          "username": "xubai_01"
+        },
+        {
+          "end": 21,
+          "id": "1758943459438997504",
+          "start": 10,
+          "username": "Nanako_QAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125065013727838534",
+    "in_reply_to_user_id": "1840810905833197568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125064151064334586",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xubai_01 @Nanako_QAQ 这是人吗长的和红肠一样😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 623,
+        "media_key": "3_2125064147998298112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2-lWJbUAATZZr.jpg",
+        "width": 619
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2124924409861595494",
+        "created_at": "2026-11-24T03:12:35.000Z",
+        "display_text_range": [
+          22,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125065013727838534"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1840810905833197568",
+              "start": 0,
+              "username": "xubai_01"
+            },
+            {
+              "end": 21,
+              "id": "1758943459438997504",
+              "start": 10,
+              "username": "Nanako_QAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125065013727838534",
+        "in_reply_to_user_id": "1840810905833197568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125064151064334586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xubai_01 @Nanako_QAQ 这是人吗长的和红肠一样😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125064147998298112"
+          ]
+        },
+        "author_id": "1840810905833197568",
+        "conversation_id": "2124924409861595494",
+        "created_at": "2026-11-24T03:09:10.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125064151064334586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            },
+            {
+              "end": 24,
+              "id": "1758943459438997504",
+              "start": 13,
+              "username": "Nanako_QAQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FrIJLuC6yo",
+              "end": 51,
+              "expanded_url": "https://x.com/xubai_01/status/2125064151064334586/photo/1",
+              "media_key": "3_2125064147998298112",
+              "start": 28,
+              "url": "https://t.co/FrIJLuC6yo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125064151064334586",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125064147998298112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124947308605592050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan @Nanako_QAQ 😡😡 https://t.co/FrIJLuC6yo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2125065013727838534",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 1354,
+          "like_count": 9493,
+          "listed_count": 8,
+          "media_count": 1479,
+          "tweet_count": 6052
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-30T17:48:26.000Z",
+        "description": "HBD🎂Dec/13/2010💛😋\n高二 创业@qwqinc Show why did the😡\nbase 🇺🇸LA / tg @xubai9524",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 23,
+                "username": "qwqinc"
+              },
+              {
+                "end": 74,
+                "start": 64,
+                "username": "xubai9524"
+              }
+            ]
+          }
+        },
+        "id": "1840810905833197568",
+        "is_identity_verified": true,
+        "location": "ZH,EN / local:11451💚",
+        "most_recent_tweet_id": "2125064151064334586",
+        "name": "许白",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840810905833197568/1766495233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1970537373479178240/o3VFsWsI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3046,
+          "following_count": 1709,
+          "like_count": 33838,
+          "listed_count": 1,
+          "media_count": 1819,
+          "tweet_count": 10263
+        },
+        "url": "",
+        "username": "xubai_01",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-17T19:56:21.000Z",
+        "description": "喜欢一切可爱的东西",
+        "id": "1758943459438997504",
+        "is_identity_verified": true,
+        "location": "LA",
+        "most_recent_tweet_id": "2125002537954865272",
+        "name": "菜々子🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758943459438997504/1726210536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778993168031330304/hEUn3ZXX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 207,
+          "like_count": 81,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 681
+        },
+        "url": "",
+        "username": "Nanako_QAQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

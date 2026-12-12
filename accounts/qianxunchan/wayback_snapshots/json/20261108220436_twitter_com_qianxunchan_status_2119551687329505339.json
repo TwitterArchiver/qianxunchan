@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2119339678394724683",
+    "created_at": "2026-11-08T22:04:36.000Z",
+    "display_text_range": [
+      12,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T23:04:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119551687329505339"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2090322811479027712",
+          "start": 0,
+          "username": "Irosasmeow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119551687329505339",
+    "in_reply_to_user_id": "2090322811479027712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119339678394724683",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Irosasmeow 这种b人钱又给不起，脑子token也供不起，纯傻逼😂\n我群的问题是给推特uid居然还有人他妈的把我的填上去😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2796,
+        "media_key": "3_2119339670421311489",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWloM5XbEAEWEl9.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2796,
+        "media_key": "3_2119339670710669312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWloM6caUAACQaS.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2796,
+        "media_key": "3_2119339670735896576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWloM6ibQAAjO_g.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2796,
+        "media_key": "3_2119339670647783424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWloM6NawAAK_AV.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2119339678394724683",
+        "created_at": "2026-11-08T22:04:36.000Z",
+        "display_text_range": [
+          12,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T23:04:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119551687329505339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2090322811479027712",
+              "start": 0,
+              "username": "Irosasmeow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119551687329505339",
+        "in_reply_to_user_id": "2090322811479027712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119339678394724683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Irosasmeow 这种b人钱又给不起，脑子token也供不起，纯傻逼😂\n我群的问题是给推特uid居然还有人他妈的把我的填上去😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119339670421311489",
+            "3_2119339670710669312",
+            "3_2119339670735896576",
+            "3_2119339670647783424"
+          ]
+        },
+        "author_id": "2090322811479027712",
+        "conversation_id": "2119339678394724683",
+        "created_at": "2026-11-08T08:02:09.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:02:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119339678394724683"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8EmDPtyyCU",
+              "end": 120,
+              "expanded_url": "https://x.com/Irosasmeow/status/2119339678394724683/photo/1",
+              "media_key": "3_2119339670421311489",
+              "start": 97,
+              "url": "https://t.co/8EmDPtyyCU"
+            },
+            {
+              "display_url": "pic.x.com/8EmDPtyyCU",
+              "end": 120,
+              "expanded_url": "https://x.com/Irosasmeow/status/2119339678394724683/photo/1",
+              "media_key": "3_2119339670710669312",
+              "start": 97,
+              "url": "https://t.co/8EmDPtyyCU"
+            },
+            {
+              "display_url": "pic.x.com/8EmDPtyyCU",
+              "end": 120,
+              "expanded_url": "https://x.com/Irosasmeow/status/2119339678394724683/photo/1",
+              "media_key": "3_2119339670735896576",
+              "start": 97,
+              "url": "https://t.co/8EmDPtyyCU"
+            },
+            {
+              "display_url": "pic.x.com/8EmDPtyyCU",
+              "end": 120,
+              "expanded_url": "https://x.com/Irosasmeow/status/2119339678394724683/photo/1",
+              "media_key": "3_2119339670647783424",
+              "start": 97,
+              "url": "https://t.co/8EmDPtyyCU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119339678394724683",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119339670421311489"
+          },
+          {
+            "media_key": "3_2119339670710669312"
+          },
+          {
+            "media_key": "3_2119339670735896576"
+          },
+          {
+            "media_key": "3_2119339670647783424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4114,
+          "like_count": 44,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "「推上来的」「X上来的」「推特上看到的」，你来你码啊😅真以为随便说一句就能进啊，是想进来干什么的，不会是什么批量账号吧🤮去尼玛的，每次我发条涩推都有这群啥福来恶心人，还不如直球chaser呢🤮 https://t.co/8EmDPtyyCU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2119551687329505339",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2795,
+          "following_count": 1352,
+          "like_count": 9526,
+          "listed_count": 8,
+          "media_count": 1377,
+          "tweet_count": 5723
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T06:20:51.000Z",
+        "description": "11年MtF/性别女🏳️‍⚧️/GAHT 30.04.26\n可爱的小兔几@AmanomiyaSakuya\n老婆@Irosas_sub\n最好的闺蜜@Irosasmjau\n偶像@AacerF59616",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 36,
+                "username": "AmanomiyaSakuya"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "Irosas_sub"
+              },
+              {
+                "end": 83,
+                "start": 72,
+                "username": "Irosasmjau"
+              },
+              {
+                "end": 98,
+                "start": 86,
+                "username": "AacerF59616"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+pTT11Ynf_5VhO…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+pTT11Ynf_5VhODNh",
+                "start": 0,
+                "url": "https://t.co/DjTCwIIZmE"
+              }
+            ]
+          }
+        },
+        "id": "2090322811479027712",
+        "is_identity_verified": false,
+        "location": "Jinan",
+        "most_recent_tweet_id": "2119477500938260567",
+        "name": "Irosas 4.0🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2116079364542800160",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090322811479027712/1788028974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119397849175891968/Y9R08SNs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1218,
+          "following_count": 519,
+          "like_count": 2624,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 961
+        },
+        "url": "https://t.co/DjTCwIIZmE",
+        "username": "Irosasmeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

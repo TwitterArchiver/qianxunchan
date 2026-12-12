@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2123163896911651228",
+    "created_at": "2026-11-18T23:50:57.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T00:50:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123202332645330991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "880389073281536000",
+          "start": 0,
+          "username": "AyagawaSeirin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123202332645330991",
+    "in_reply_to_user_id": "880389073281536000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123163896911651228",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AyagawaSeirin 我靠我下次回去也这样吃😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123163891966611456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXb-T4ybEAAnz9S.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2123163896911651228",
+        "created_at": "2026-11-18T23:50:57.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T00:50:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123202332645330991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "880389073281536000",
+              "start": 0,
+              "username": "AyagawaSeirin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123202332645330991",
+        "in_reply_to_user_id": "880389073281536000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123163896911651228",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AyagawaSeirin 我靠我下次回去也这样吃😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123163891966611456"
+          ]
+        },
+        "author_id": "880389073281536000",
+        "conversation_id": "2123163896911651228",
+        "created_at": "2026-11-18T21:18:14.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123163896911651228"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xDAv0rOKt7",
+              "end": 65,
+              "expanded_url": "https://x.com/AyagawaSeirin/status/2123163896911651228/photo/1",
+              "media_key": "3_2123163891966611456",
+              "start": 42,
+              "url": "https://t.co/xDAv0rOKt7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123163896911651228",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123163891966611456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 534,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "用云闪付+汇丰信用卡美美薅外国人入境消费福利\n\n吃顿饭直接减免了133元，美滋滋😋 https://t.co/xDAv0rOKt7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2123202332645330991",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2792,
+          "following_count": 1361,
+          "like_count": 9512,
+          "listed_count": 8,
+          "media_count": 1442,
+          "tweet_count": 5935
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2071876271307390976/kBmsB0-__bigger.jpg",
+          "description": "Memoh",
+          "url": "https://twitter.com/memoh_ai",
+          "user_id": [
+            "2021509446640562176"
+          ]
+        },
+        "created_at": "2017-06-29T11:34:46.000Z",
+        "description": "Head of Infra @memoh_ai | 一般通过菜鸡开发&网安&网工 | 生活西化中 | she/her",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "memoh_ai"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "seir.in",
+                "end": 23,
+                "expanded_url": "https://seir.in/",
+                "start": 0,
+                "url": "https://t.co/JYo9Su1y2p"
+              }
+            ]
+          }
+        },
+        "id": "880389073281536000",
+        "is_identity_verified": false,
+        "location": "HongKong",
+        "most_recent_tweet_id": "2123163896911651228",
+        "name": "綾川星凛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/880389073281536000/1729523147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1807829451511943169/DLFpbNSi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18612,
+          "following_count": 512,
+          "like_count": 13662,
+          "listed_count": 49,
+          "media_count": 890,
+          "tweet_count": 8150
+        },
+        "url": "https://t.co/JYo9Su1y2p",
+        "username": "AyagawaSeirin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

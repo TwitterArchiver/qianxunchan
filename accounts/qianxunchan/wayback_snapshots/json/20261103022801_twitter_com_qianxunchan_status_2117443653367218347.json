@@ -1,0 +1,411 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2117404185306239357",
+    "created_at": "2026-11-03T02:28:01.000Z",
+    "display_text_range": [
+      13,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T03:28:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117443653367218347"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1108558633099382785",
+          "start": 0,
+          "username": "Etsukkoca0o"
+        },
+        {
+          "end": 29,
+          "id": "1667851059346427914",
+          "start": 13,
+          "username": "hoshi_Asuka0089"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117443653367218347",
+    "in_reply_to_user_id": "1108558633099382785",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117404185306239357",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Etsukkoca0o @hoshi_Asuka0089 你俩好像🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117402351124598784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKGOElb0AAOea4.jpg",
+        "width": 1152
+      },
+      {
+        "height": 1926,
+        "media_key": "3_2117402351141351424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKGOEpbcAAa4Py.jpg",
+        "width": 1593
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117402351116185600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKGOEjbcAAkxpv.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117402351116111873",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWKGOEjaUAEE6q1.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2117404185306239357",
+        "created_at": "2026-11-03T02:28:01.000Z",
+        "display_text_range": [
+          13,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:28:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117443653367218347"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1108558633099382785",
+              "start": 0,
+              "username": "Etsukkoca0o"
+            },
+            {
+              "end": 29,
+              "id": "1667851059346427914",
+              "start": 13,
+              "username": "hoshi_Asuka0089"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117443653367218347",
+        "in_reply_to_user_id": "1108558633099382785",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117404185306239357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Etsukkoca0o @hoshi_Asuka0089 你俩好像🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117402351124598784",
+            "3_2117402351141351424",
+            "3_2117402351116185600",
+            "3_2117402351116111873"
+          ]
+        },
+        "author_id": "1108558633099382785",
+        "conversation_id": "2117404185306239357",
+        "created_at": "2026-11-02T23:51:11.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T00:43:55.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117402355746717881",
+          "2117402378408526155",
+          "2117404185306239357"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Hb7C1fwMf",
+              "end": 105,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2117404185306239357/photo/1",
+              "media_key": "3_2117402351124598784",
+              "start": 82,
+              "url": "https://t.co/9Hb7C1fwMf"
+            },
+            {
+              "display_url": "pic.x.com/9Hb7C1fwMf",
+              "end": 105,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2117404185306239357/photo/1",
+              "media_key": "3_2117402351141351424",
+              "start": 82,
+              "url": "https://t.co/9Hb7C1fwMf"
+            },
+            {
+              "display_url": "pic.x.com/9Hb7C1fwMf",
+              "end": 105,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2117404185306239357/photo/1",
+              "media_key": "3_2117402351116185600",
+              "start": 82,
+              "url": "https://t.co/9Hb7C1fwMf"
+            },
+            {
+              "display_url": "pic.x.com/9Hb7C1fwMf",
+              "end": 105,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2117404185306239357/photo/1",
+              "media_key": "3_2117402351116111873",
+              "start": 82,
+              "url": "https://t.co/9Hb7C1fwMf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117404185306239357",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117402351124598784"
+          },
+          {
+            "media_key": "3_2117402351141351424"
+          },
+          {
+            "media_key": "3_2117402351116185600"
+          },
+          {
+            "media_key": "3_2117402351116111873"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 990,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "感觉面部越来越不像男生了，对比一两年前的照片完全不是一个人。\n主要是发型原因吗？2年前那会还是留头发尴尬期另外一个原因是顺男（存疑）时期80kg，现在减了三十多斤 https://t.co/9Hb7C1fwMf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2117443653367218347",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2775,
+          "following_count": 1336,
+          "like_count": 9493,
+          "listed_count": 8,
+          "media_count": 1348,
+          "tweet_count": 5571
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-21T02:39:08.000Z",
+        "description": "MtF/MtX🍥/rock music(emo/math/Jrock)/vocaloid/anime/football @FCBayern /aviation/motorsport\nChannel: https://t.co/KINVAWUVAg\nThe Last Emo Girl on Earth",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 60,
+                "username": "FCBayern"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+fEayTxZUY8dhM…",
+                "end": 123,
+                "expanded_url": "https://t.me/+fEayTxZUY8dhMmNl",
+                "start": 100,
+                "url": "https://t.co/KINVAWUVAg"
+              }
+            ]
+          }
+        },
+        "id": "1108558633099382785",
+        "is_identity_verified": false,
+        "location": "United States of America",
+        "most_recent_tweet_id": "2117442308677452064",
+        "name": "Etsukko🏳️‍⚧️",
+        "pinned_tweet_id": "2109286606234660923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1108558633099382785/1791205991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109462870010494976/DnjFIgdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 348,
+          "following_count": 430,
+          "like_count": 2033,
+          "listed_count": 0,
+          "media_count": 468,
+          "tweet_count": 1049
+        },
+        "url": "",
+        "username": "Etsukkoca0o",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-11T11:07:51.000Z",
+        "description": "妹妹 @itscatroll",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "itscatroll"
+              }
+            ]
+          }
+        },
+        "id": "1667851059346427914",
+        "is_identity_verified": false,
+        "location": "Tau Ceti V",
+        "most_recent_tweet_id": "2117228971519807855",
+        "name": "🍋飛鳥Hoshi 🎻🏳️‍🌈🏳️‍⚧🍋‍🟩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667851059346427914/1775004147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091829519657410561/AIt6D1ti_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1503,
+          "following_count": 873,
+          "like_count": 97457,
+          "listed_count": 3,
+          "media_count": 1268,
+          "tweet_count": 16762
+        },
+        "url": "",
+        "username": "hoshi_Asuka0089",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

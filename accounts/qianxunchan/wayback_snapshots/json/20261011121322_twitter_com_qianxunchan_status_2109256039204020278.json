@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2109167045350949262",
+    "created_at": "2026-10-11T12:13:22.000Z",
+    "display_text_range": [
+      13,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:13:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109256039204020278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1236664745106608128",
+          "start": 0,
+          "username": "hanxinhx223"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109256039204020278",
+    "in_reply_to_user_id": "1236664745106608128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109167045350949262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hanxinhx223 应该早些搬出去然后再给他下降头😵‍💫\n这种人活着就是给别人添堵的😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2109167039256698880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVEP1LboAA3a_l.jpg",
+        "width": 810
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2109167039302795264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVEP1WbAAAI7LM.jpg",
+        "width": 991
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2109167045350949262",
+        "created_at": "2026-10-11T12:13:22.000Z",
+        "display_text_range": [
+          13,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:13:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109256039204020278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1236664745106608128",
+              "start": 0,
+              "username": "hanxinhx223"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109256039204020278",
+        "in_reply_to_user_id": "1236664745106608128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109167045350949262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hanxinhx223 应该早些搬出去然后再给他下降头😵‍💫\n这种人活着就是给别人添堵的😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109167039256698880",
+            "3_2109167039302795264"
+          ]
+        },
+        "author_id": "1236664745106608128",
+        "conversation_id": "2109167045350949262",
+        "created_at": "2026-10-11T06:19:44.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:19:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109167045350949262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eClgfqfz95",
+              "end": 33,
+              "expanded_url": "https://x.com/hanxinhx223/status/2109167045350949262/photo/1",
+              "media_key": "3_2109167039256698880",
+              "start": 10,
+              "url": "https://t.co/eClgfqfz95"
+            },
+            {
+              "display_url": "pic.x.com/eClgfqfz95",
+              "end": 33,
+              "expanded_url": "https://x.com/hanxinhx223/status/2109167045350949262/photo/1",
+              "media_key": "3_2109167039302795264",
+              "start": 10,
+              "url": "https://t.co/eClgfqfz95"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109167045350949262",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109167039256698880"
+          },
+          {
+            "media_key": "3_2109167039302795264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "终于把舍友电脑砸了\n\n我真受不了了。才开学两个月，这人能把自己那半边活成垃圾场。外卖盒摞到屏幕那么高，汤渗到键盘底下发酸发臭，每次打游戏我都得屏住呼吸。最恶心的是他那个主机——上面糊了一层黑乎乎的东西，分不清是辣油还是鼻嘎，显卡风扇缝里塞满了毛絮。我说了不下五次：“你能不能擦擦你那破主机？”他每次都嬉皮笑脸：“没事，能用就行。”\n\n今晚我打排位，他过来拍我肩膀问战术，那只手刚从自己鼠标上拿下来，黏糊糊的往我新衣服上一按。我低头一看，一个油手印。脑子里“嗡”的一下，血直接顶到天灵盖。\n\n我一把提起他那个脏得反光的破主机，抡圆了往墙上扔过去了，他愣住了，不知道他爽了没？反正我挺爽。\n\n明天赔他一套新的，看看这套咋样。手上已有4070Super和笔记本拆下来的两条硬盘🤔"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2158,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "终于把舍友电脑砸了 https://t.co/eClgfqfz95"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2109256039204020278",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2692,
+          "following_count": 1276,
+          "like_count": 9365,
+          "listed_count": 8,
+          "media_count": 1222,
+          "tweet_count": 5008
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-03-08T14:47:25.000Z",
+        "description": "在你的个人资料中添加简介\nHaato｜DM⭕",
+        "id": "1236664745106608128",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2109252904133771678",
+        "name": "心无海",
+        "pinned_tweet_id": "2087424956020003034",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236664745106608128/1585820003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106619632526430208/SjFABwCR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 456,
+          "like_count": 9718,
+          "listed_count": 2,
+          "media_count": 381,
+          "tweet_count": 1974
+        },
+        "url": "",
+        "username": "hanxinhx223",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

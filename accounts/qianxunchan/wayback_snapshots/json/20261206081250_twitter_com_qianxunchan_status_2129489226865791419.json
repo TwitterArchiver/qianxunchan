@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129485331150016512"
+      ],
+      "media_source_tweet_id": [
+        "2129487750596624831"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129489226865791419",
+    "created_at": "2026-12-06T08:12:50.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:12:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129489226865791419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1680495835036127232",
+          "start": 3,
+          "username": "addict1526653"
+        }
+      ],
+      "urls": [
+        {
+          "description": "猎户座肩部的红超巨星，夜空中最明亮的红色恒星之一，也是备受关注的潜在超新星候选体。 距离超新星爆发还剩多少天？——这是写给未来自己的一个问号。",
+          "display_url": "xingxun-qwq.github.io/xingxun/xingxu…",
+          "end": 115,
+          "expanded_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+          "start": 92,
+          "status": 200,
+          "title": "星寻 · 参宿四",
+          "unwound_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+          "url": "https://t.co/Oc2GoaYf4T"
+        },
+        {
+          "display_url": "pic.x.com/gMZhzElTxu",
+          "end": 139,
+          "expanded_url": "https://x.com/addict1526653/status/2129487750596624831/photo/1",
+          "media_key": "3_2129485331150016512",
+          "start": 116,
+          "url": "https://t.co/gMZhzElTxu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129489226865791419",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129485331150016512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129487750596624831",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @addict1526653: 【闪回ing】\n原来已经一千多天了吗？怎么越来越远了？加油，中段考加油，星寻加油，等到那一天，一切都会好起来的🐳\n\n🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂\nhttps://t.co/Oc2GoaYf4T https://t.co/gMZhzElTxu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 788,
+        "media_key": "3_2129485331150016512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1zoE2aEAAJldT.jpg",
+        "width": 1381
+      },
+      {
+        "height": 455,
+        "media_key": "3_2129486348390461441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY10jSXbcAEL8Si.png",
+        "width": 580
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129485331150016512"
+          ],
+          "media_source_tweet_id": [
+            "2129487750596624831"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129489226865791419",
+        "created_at": "2026-12-06T08:12:50.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:12:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129489226865791419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1680495835036127232",
+              "start": 3,
+              "username": "addict1526653"
+            }
+          ],
+          "urls": [
+            {
+              "description": "猎户座肩部的红超巨星，夜空中最明亮的红色恒星之一，也是备受关注的潜在超新星候选体。 距离超新星爆发还剩多少天？——这是写给未来自己的一个问号。",
+              "display_url": "xingxun-qwq.github.io/xingxun/xingxu…",
+              "end": 115,
+              "expanded_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+              "start": 92,
+              "status": 200,
+              "title": "星寻 · 参宿四",
+              "unwound_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+              "url": "https://t.co/Oc2GoaYf4T"
+            },
+            {
+              "display_url": "pic.x.com/gMZhzElTxu",
+              "end": 139,
+              "expanded_url": "https://x.com/addict1526653/status/2129487750596624831/photo/1",
+              "media_key": "3_2129485331150016512",
+              "start": 116,
+              "url": "https://t.co/gMZhzElTxu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129489226865791419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129485331150016512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129487750596624831",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @addict1526653: 【闪回ing】\n原来已经一千多天了吗？怎么越来越远了？加油，中段考加油，星寻加油，等到那一天，一切都会好起来的🐳\n\n🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂\nhttps://t.co/Oc2GoaYf4T https://t.co/gMZhzElTxu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129485331150016512",
+            "3_2129486348390461441"
+          ]
+        },
+        "author_id": "1680495835036127232",
+        "conversation_id": "2129487750596624831",
+        "created_at": "2026-12-06T08:06:58.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:06:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129487750596624831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "猎户座肩部的红超巨星，夜空中最明亮的红色恒星之一，也是备受关注的潜在超新星候选体。 距离超新星爆发还剩多少天？——这是写给未来自己的一个问号。",
+              "display_url": "xingxun-qwq.github.io/xingxun/xingxu…",
+              "end": 96,
+              "expanded_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+              "start": 73,
+              "status": 200,
+              "title": "星寻 · 参宿四",
+              "unwound_url": "https://xingxun-qwq.github.io/xingxun/xingxun-mew.html",
+              "url": "https://t.co/Oc2GoaYf4T"
+            },
+            {
+              "display_url": "pic.x.com/gMZhzElTxu",
+              "end": 120,
+              "expanded_url": "https://x.com/addict1526653/status/2129487750596624831/photo/1",
+              "media_key": "3_2129485331150016512",
+              "start": 97,
+              "url": "https://t.co/gMZhzElTxu"
+            },
+            {
+              "display_url": "pic.x.com/gMZhzElTxu",
+              "end": 120,
+              "expanded_url": "https://x.com/addict1526653/status/2129487750596624831/photo/2",
+              "media_key": "3_2129486348390461441",
+              "start": 97,
+              "url": "https://t.co/gMZhzElTxu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129487750596624831",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129485331150016512"
+          },
+          {
+            "media_key": "3_2129486348390461441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "【闪回ing】\n原来已经一千多天了吗？怎么越来越远了？加油，中段考加油，星寻加油，等到那一天，一切都会好起来的🐳\n\n🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂\nhttps://t.co/Oc2GoaYf4T https://t.co/gMZhzElTxu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129489226865791419",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2810,
+          "following_count": 1381,
+          "like_count": 9432,
+          "listed_count": 8,
+          "media_count": 1566,
+          "tweet_count": 6385
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T08:33:41.000Z",
+        "description": "？",
+        "id": "1680495835036127232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129487750596624831",
+        "name": "星寻",
+        "pinned_tweet_id": "1866763083894624765",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009899590057893888/GF0Bkjvn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 291,
+          "like_count": 66,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "addict1526653",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

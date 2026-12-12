@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2118056615555293383",
+    "created_at": "2026-11-04T21:13:34.000Z",
+    "display_text_range": [
+      26,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T22:13:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118089292161720628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "718796360250691585",
+          "start": 0,
+          "username": "lpngpkl"
+        },
+        {
+          "end": 25,
+          "id": "1113401421875912705",
+          "start": 9,
+          "username": "LibraryUnoffic1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118089292161720628",
+    "in_reply_to_user_id": "718796360250691585",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118056615555293383",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lpngpkl @LibraryUnoffic1 羡慕🥹😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2118056468192645120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTZIsjXUAA6FZx.jpg",
+        "width": 4000
+      },
+      {
+        "height": 1130,
+        "media_key": "3_2118056550673653760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTZNf0XoAAOW3C.jpg",
+        "width": 1130
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118056615555293383",
+        "created_at": "2026-11-04T21:13:34.000Z",
+        "display_text_range": [
+          26,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:13:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118089292161720628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "718796360250691585",
+              "start": 0,
+              "username": "lpngpkl"
+            },
+            {
+              "end": 25,
+              "id": "1113401421875912705",
+              "start": 9,
+              "username": "LibraryUnoffic1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118089292161720628",
+        "in_reply_to_user_id": "718796360250691585",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118056615555293383",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lpngpkl @LibraryUnoffic1 羡慕🥹😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118056468192645120",
+            "3_2118056550673653760"
+          ]
+        },
+        "author_id": "718796360250691585",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2118056615555293383",
+        "created_at": "2026-11-04T19:03:43.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118056615555293383"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 32,
+              "id": "1113401421875912705",
+              "start": 16,
+              "username": "LibraryUnoffic1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eAKoGOurMO",
+              "end": 65,
+              "expanded_url": "https://x.com/lpngpkl/status/2118056615555293383/photo/1",
+              "media_key": "3_2118056468192645120",
+              "start": 42,
+              "url": "https://t.co/eAKoGOurMO"
+            },
+            {
+              "display_url": "pic.x.com/eAKoGOurMO",
+              "end": 65,
+              "expanded_url": "https://x.com/lpngpkl/status/2118056615555293383/photo/1",
+              "media_key": "3_2118056550673653760",
+              "start": 42,
+              "url": "https://t.co/eAKoGOurMO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118056615555293383",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118056468192645120"
+          },
+          {
+            "media_key": "3_2118056550673653760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 125,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我说了我感冒了\n这是你们伟大的 @LibraryUnoffic1 给我打包的\n\n？ https://t.co/eAKoGOurMO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2118089292161720628",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1334,
+          "like_count": 9501,
+          "listed_count": 8,
+          "media_count": 1358,
+          "tweet_count": 5615
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-09T13:43:01.000Z",
+        "description": "我不会写代码！我是工程师！\nwelcome to DM me tecnical issue（有tg群）\nFacebook marketplace :",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/marketplace/pr…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/marketplace/profile/100014905743315/",
+                "start": 0,
+                "url": "https://t.co/6wJ7IW09A5"
+              }
+            ]
+          }
+        },
+        "id": "718796360250691585",
+        "is_identity_verified": false,
+        "location": "AL - Blacksburg, VA - nyc",
+        "most_recent_tweet_id": "2118056615555293383",
+        "name": "Eng. 粉工（工程师家里没有一辆交通工具是好的,红脖子mode启动）（来dc看老头修车）",
+        "pinned_tweet_id": "2104311040917872725",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/718796360250691585/1792688913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067435341372379136/1PFZ5R8-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1227,
+          "following_count": 991,
+          "like_count": 6162,
+          "listed_count": 3,
+          "media_count": 307,
+          "tweet_count": 2549
+        },
+        "url": "https://t.co/6wJ7IW09A5",
+        "username": "lpngpkl",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-03T11:22:39.000Z",
+        "description": "MtF in Exile | 🚪1$/10CNY 如果你想给 | 接圆角但不知道该收多少（？",
+        "id": "1113401421875912705",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2080876491349385311",
+        "name": "Library🏳️",
+        "pinned_tweet_id": "1827331556136083887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1113401421875912705/1554612083",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1614619116060676097/99p1QnYI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 110,
+          "like_count": 2001,
+          "listed_count": 12,
+          "media_count": 144,
+          "tweet_count": 783
+        },
+        "url": "",
+        "username": "LibraryUnoffic1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

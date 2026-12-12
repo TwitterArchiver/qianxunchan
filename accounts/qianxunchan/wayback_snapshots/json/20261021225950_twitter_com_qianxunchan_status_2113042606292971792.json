@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113042603713445888"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2112948839183536290",
+    "created_at": "2026-10-21T22:59:50.000Z",
+    "display_text_range": [
+      17,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T23:59:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113042606292971792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1511574513967722505",
+          "start": 0,
+          "username": "_Genshin_Ganyu_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rqw0zvEVmE",
+          "end": 63,
+          "expanded_url": "https://x.com/qianxunchan/status/2113042606292971792/photo/1",
+          "media_key": "3_2113042603713445888",
+          "start": 40,
+          "url": "https://t.co/rqw0zvEVmE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113042606292971792",
+    "in_reply_to_user_id": "1511574513967722505",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113042603713445888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112948839183536290",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@_Genshin_Ganyu_ 我这种骚杯居然一个人也不骚扰😭重开得了😭😭😭 https://t.co/rqw0zvEVmE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2868,
+        "media_key": "3_2113042603713445888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVMJDX2bQAAYDID.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1238,
+        "media_key": "3_2112948830429904896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKzxDJaAAAslyE.jpg",
+        "width": 723
+      },
+      {
+        "height": 627,
+        "media_key": "3_2112948830429995008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKzxDJbYAAD52R.jpg",
+        "width": 683
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113042603713445888"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2112948839183536290",
+        "created_at": "2026-10-21T22:59:50.000Z",
+        "display_text_range": [
+          17,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T23:59:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113042606292971792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1511574513967722505",
+              "start": 0,
+              "username": "_Genshin_Ganyu_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rqw0zvEVmE",
+              "end": 63,
+              "expanded_url": "https://x.com/qianxunchan/status/2113042606292971792/photo/1",
+              "media_key": "3_2113042603713445888",
+              "start": 40,
+              "url": "https://t.co/rqw0zvEVmE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113042606292971792",
+        "in_reply_to_user_id": "1511574513967722505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113042603713445888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112948839183536290",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@_Genshin_Ganyu_ 我这种骚杯居然一个人也不骚扰😭重开得了😭😭😭 https://t.co/rqw0zvEVmE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112948830429904896",
+            "3_2112948830429995008"
+          ]
+        },
+        "author_id": "1511574513967722505",
+        "conversation_id": "2112948839183536290",
+        "created_at": "2026-10-21T16:47:14.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:47:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112948839183536290"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v0RhHuAkoZ",
+              "end": 55,
+              "expanded_url": "https://x.com/_Genshin_Ganyu_/status/2112948839183536290/photo/1",
+              "media_key": "3_2112948830429904896",
+              "start": 32,
+              "url": "https://t.co/v0RhHuAkoZ"
+            },
+            {
+              "display_url": "pic.x.com/v0RhHuAkoZ",
+              "end": 55,
+              "expanded_url": "https://x.com/_Genshin_Ganyu_/status/2112948839183536290/photo/1",
+              "media_key": "3_2112948830429995008",
+              "start": 32,
+              "url": "https://t.co/v0RhHuAkoZ"
+            },
+            {
+              "display_url": "x.com/_genshin_ganyu…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/_genshin_ganyu_/status/2112829423271731599",
+              "start": 56,
+              "url": "https://t.co/GtP7KJqMks"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112948839183536290",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112948830429904896"
+          },
+          {
+            "media_key": "3_2112948830429995008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 557,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112829423271731599",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "神了 怪不得有人说私信我不回 一堆人找我全进推特这个三级菜单了 https://t.co/v0RhHuAkoZ https://t.co/GtP7KJqMks"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2113042606292971792",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 1298,
+          "like_count": 9432,
+          "listed_count": 8,
+          "media_count": 1256,
+          "tweet_count": 5214
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:20:31.000Z",
+        "description": "18岁，是文盲\n椰羊老师 ｜ 业余电台BD7PVQ\n一般业务请发件 i@ganyu.rocks\n特殊业务🚪50",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ganyu.rocks",
+                "end": 23,
+                "expanded_url": "http://ganyu.rocks",
+                "start": 0,
+                "url": "https://t.co/aXUuApycSp"
+              }
+            ]
+          }
+        },
+        "id": "1511574513967722505",
+        "is_identity_verified": false,
+        "location": "我於萬物之中",
+        "most_recent_tweet_id": "2112970237033525560",
+        "name": "研究员王小美🥥🐑",
+        "pinned_tweet_id": "2112829423271731599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511574513967722505/1792088208",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045557018841546752/88LRmzDu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4741,
+          "following_count": 1751,
+          "like_count": 6562,
+          "listed_count": 10,
+          "media_count": 476,
+          "tweet_count": 3284
+        },
+        "url": "https://t.co/aXUuApycSp",
+        "username": "_Genshin_Ganyu_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

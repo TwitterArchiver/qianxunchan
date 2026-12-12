@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Los Angeles",
+          "id": "856860708847222784",
+          "name": "Los Angeles"
+        }
+      }
+    ],
+    "conversation_id": "2115553695471718729",
+    "created_at": "2026-10-28T21:18:00.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T22:18:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115553695471718729"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lasdhq/status/…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/lasdhq/status/2115213925059051659",
+          "start": 16,
+          "url": "https://t.co/xMQ0pGTQec"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115553695471718729",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115213925059051659",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁抢西格绍尔货了出来自首一下😂 https://t.co/xMQ0pGTQec"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2115213815126302720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVq_wgqaIAApRhJ.jpg",
+        "width": 3000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2115213851444793344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVq_yn9aUAAM5lm.jpg",
+        "width": 3000
+      },
+      {
+        "height": 549,
+        "media_key": "3_2115213878825234432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVq_0N9asAAXXUx.png",
+        "width": 412
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Los Angeles",
+              "id": "856860708847222784",
+              "name": "Los Angeles"
+            }
+          }
+        ],
+        "conversation_id": "2115553695471718729",
+        "created_at": "2026-10-28T21:18:00.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T22:18:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115553695471718729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lasdhq/status/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/lasdhq/status/2115213925059051659",
+              "start": 16,
+              "url": "https://t.co/xMQ0pGTQec"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115553695471718729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115213925059051659",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁抢西格绍尔货了出来自首一下😂 https://t.co/xMQ0pGTQec"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115213815126302720",
+            "3_2115213851444793344",
+            "3_2115213878825234432"
+          ]
+        },
+        "author_id": "46470122",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1248260546899496962",
+              "name": "Los Angeles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1259995120016912384",
+              "name": "California"
+            }
+          },
+          {
+            "domain": {
+              "description": "For local-level news entities",
+              "id": "171",
+              "name": "Local News"
+            },
+            "entity": {
+              "id": "1248260546899496962",
+              "name": "Los Angeles"
+            }
+          },
+          {
+            "domain": {
+              "description": "For local-level news entities",
+              "id": "171",
+              "name": "Local News"
+            },
+            "entity": {
+              "id": "1259995120016912384",
+              "name": "California"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Los Angeles",
+              "id": "856860708847222784",
+              "name": "Los Angeles"
+            }
+          }
+        ],
+        "conversation_id": "2115213925059051659",
+        "created_at": "2026-10-27T22:47:53.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T23:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115213925059051659"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ko0lUIDuSS",
+              "end": 304,
+              "expanded_url": "https://x.com/LASDHQ/status/2115213925059051659/photo/1",
+              "media_key": "3_2115213815126302720",
+              "start": 281,
+              "url": "https://t.co/Ko0lUIDuSS"
+            },
+            {
+              "display_url": "pic.x.com/Ko0lUIDuSS",
+              "end": 304,
+              "expanded_url": "https://x.com/LASDHQ/status/2115213925059051659/photo/1",
+              "media_key": "3_2115213851444793344",
+              "start": 281,
+              "url": "https://t.co/Ko0lUIDuSS"
+            },
+            {
+              "display_url": "pic.x.com/Ko0lUIDuSS",
+              "end": 304,
+              "expanded_url": "https://x.com/LASDHQ/status/2115213925059051659/photo/1",
+              "media_key": "3_2115213878825234432",
+              "start": 281,
+              "url": "https://t.co/Ko0lUIDuSS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115213925059051659",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115213815126302720"
+          },
+          {
+            "media_key": "3_2115213851444793344"
+          },
+          {
+            "media_key": "3_2115213878825234432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "p3tips.com",
+                "end": 1674,
+                "expanded_url": "http://www.p3tips.com",
+                "start": 1651,
+                "url": "https://t.co/8ITzY0Zl55"
+              }
+            ]
+          },
+          "text": "On Monday, October 12, 2026, investigators assigned to the Los Angeles County Sheriff’s Department (LASD) Major Crimes Bureau (MCB) Cargo Criminal Apprehension Team (CCATS) received information a load of Sig Sauer products, worth approximately $500,000, was picked up fictitiously at a warehouse near the 4200 block of West 190th Street, Torrance, California.\n\nDetectives located the stolen cargo and arrested Arman Mnatsakanyan MO/26 and Ashot Yesayan MO/23, both of Glendale. The stolen cargo consisted of firearm parts and accessories. All of the cargo was returned to its owner.\n\nBoth suspects were booked for Grand Theft Cargo. The case will be presented to the Los Angeles County District Attorney’s Office for filing consideration.\n\nLASD formed the Organized Retail Crimes Task Force (ORCTF) in September 2023 to combat organized retail theft. The task force is composed of ORCTF, CCATS, and the Burglary and Robbery Task Force (BRTF). They operate out of LASD’s MCB and are dedicated to investigating, identifying, and apprehending suspect(s) of organized retail crimes.\n\nChief Jose G. Mendoza stated, “This investigation highlights the outstanding work by our Major Crimes Bureau investigators. Thanks to their incredible teamwork and tireless efforts, hundreds of thousands of dollars of stolen gun parts were taken off the streets, reaffirming our commitment to public safety.”\n\nDetectives work in conjunction with local law enforcement agencies, other organized retail crime task forces, and federal partners to address cargo theft related incidents.\n\nIf anyone has information regarding cargo theft, please contact Major Crimes Bureau at https://t.co/8ITzY0Zl55. or 562-946-7270. If you prefer to remain anonymous, you may call “L.A. Crime Stoppers” at 800-222-TIPS (8477)."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 143,
+          "impression_count": 137082,
+          "like_count": 749,
+          "quote_count": 31,
+          "reply_count": 99,
+          "retweet_count": 92
+        },
+        "reply_settings": "everyone",
+        "text": "On Monday, October 12, 2026, investigators assigned to the Los Angeles County Sheriff’s Department (LASD) Major Crimes Bureau (MCB) Cargo Criminal Apprehension Team (CCATS) received information a load of Sig Sauer products, worth approximately $500,000, was picked up fictitiously https://t.co/Ko0lUIDuSS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2115553695471718729",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2753,
+          "following_count": 1317,
+          "like_count": 9457,
+          "listed_count": 8,
+          "media_count": 1296,
+          "tweet_count": 5369
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-06-11T19:39:26.000Z",
+        "description": "Los Angeles County Sheriff's Department (Headquarters). Official. #LASD https://t.co/Pb3FGm7hI8 https://t.co/I1Y6ON6Eod",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 71,
+                "start": 66,
+                "tag": "LASD"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lasd.org",
+                "end": 95,
+                "expanded_url": "http://www.lasd.org",
+                "start": 72,
+                "url": "https://t.co/Pb3FGm7hI8"
+              },
+              {
+                "display_url": "facebook.com/LosAngelesCoun…",
+                "end": 119,
+                "expanded_url": "https://www.facebook.com/LosAngelesCountySheriffsDepartment",
+                "start": 96,
+                "url": "https://t.co/I1Y6ON6Eod"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lasd.org/careers/",
+                "end": 23,
+                "expanded_url": "https://lasd.org/careers/",
+                "start": 0,
+                "url": "https://t.co/QYBGpmx0Dp"
+              }
+            ]
+          }
+        },
+        "id": "46470122",
+        "is_identity_verified": false,
+        "location": "Los Angeles County, California",
+        "most_recent_tweet_id": "2115532295750947222",
+        "name": "LA County Sheriffs",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/46470122/1539889784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958927023948406786/PNyb3aes_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212366,
+          "following_count": 294,
+          "like_count": 3783,
+          "listed_count": 2094,
+          "media_count": 15101,
+          "tweet_count": 32703
+        },
+        "url": "https://t.co/QYBGpmx0Dp",
+        "username": "LASDHQ",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

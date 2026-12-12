@@ -1,0 +1,599 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127196645154820096"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2127197100857512154",
+    "created_at": "2026-11-30T00:24:44.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T01:24:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127197100857512154"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/b7T2eOR7iF",
+          "end": 41,
+          "expanded_url": "https://x.com/qianxunchan/status/2127197100857512154/video/1",
+          "media_key": "13_2127196645154820096",
+          "start": 18,
+          "url": "https://t.co/b7T2eOR7iF"
+        },
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 65,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2127194831294525846",
+          "start": 42,
+          "url": "https://t.co/dx0mQdv6pz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127197100857512154",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127196645154820096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127194831294525846",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "傻鸟！我喂的是饼干其实是石头🪨👋😂 https://t.co/b7T2eOR7iF https://t.co/dx0mQdv6pz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15513,
+        "height": 2160,
+        "media_key": "13_2127196645154820096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127196645154820096/img/cXdMdriOW2kW6CNw.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/vid/avc1/480x270/V4isv3N2u2fOTdgK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/vid/avc1/1280x720/PVY8MMxAsUoSjLhS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/vid/avc1/640x360/fvr2-xqwlT6dbT6c.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/pl/WhIiz4By3jrxC9At.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/vid/avc1/1920x1080/3r7VU3KWCbcbW0Kh.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127196645154820096/vid/avc1/3840x2160/7hzAePdlUbwUZGYC.mp4"
+          }
+        ],
+        "width": 3840
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2127194784309899264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs7a8AAqJOn.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784305741824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs6bgAAjDmt.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784309956608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs7b0AA4GKs.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784309903360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs7bAAA8bYL.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784322437120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs-aQAAQ4vH.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127194784309878784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs7aoAAXjEi.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2127194784318320640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs9bcAAQ7aK.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2127194784330870784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYtAa8AAUnI5.jpg",
+        "width": 4032
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784318263296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs9akAA_c-l.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784297279488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs4aYAAmqXc.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784335077376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYtBbIAA6sXM.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784347586560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYtEaAAAmLGJ.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784343416832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYtDaYAAWx1j.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2127194784318300160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVQYs9bIAAodAc.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127196645154820096"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2127197100857512154",
+        "created_at": "2026-11-30T00:24:44.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T01:24:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127197100857512154"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b7T2eOR7iF",
+              "end": 41,
+              "expanded_url": "https://x.com/qianxunchan/status/2127197100857512154/video/1",
+              "media_key": "13_2127196645154820096",
+              "start": 18,
+              "url": "https://t.co/b7T2eOR7iF"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2127194831294525846",
+              "start": 42,
+              "url": "https://t.co/dx0mQdv6pz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127197100857512154",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127196645154820096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127194831294525846",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "傻鸟！我喂的是饼干其实是石头🪨👋😂 https://t.co/b7T2eOR7iF https://t.co/dx0mQdv6pz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127194784309899264",
+            "3_2127194784305741824",
+            "3_2127194784309956608",
+            "3_2127194784309903360",
+            "3_2127194784322437120",
+            "3_2127194784309878784",
+            "3_2127194784318320640",
+            "3_2127194784330870784",
+            "3_2127194784318263296",
+            "3_2127194784297279488",
+            "3_2127194784335077376",
+            "3_2127194784347586560",
+            "3_2127194784343416832",
+            "3_2127194784318300160"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2127194831294525846",
+        "created_at": "2026-11-30T00:15:43.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T01:15:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127194831294525846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/1",
+              "media_key": "3_2127194784309899264",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/2",
+              "media_key": "3_2127194784305741824",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/3",
+              "media_key": "3_2127194784309956608",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/4",
+              "media_key": "3_2127194784309903360",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/5",
+              "media_key": "3_2127194784322437120",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/6",
+              "media_key": "3_2127194784309878784",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/7",
+              "media_key": "3_2127194784318320640",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/8",
+              "media_key": "3_2127194784330870784",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/9",
+              "media_key": "3_2127194784318263296",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/10",
+              "media_key": "3_2127194784297279488",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/11",
+              "media_key": "3_2127194784335077376",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/12",
+              "media_key": "3_2127194784347586560",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/13",
+              "media_key": "3_2127194784343416832",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "pic.x.com/drj83bQdtW",
+              "end": 33,
+              "expanded_url": "https://x.com/qianxunchan/status/2127194831294525846/photo/14",
+              "media_key": "3_2127194784318300160",
+              "start": 10,
+              "url": "https://t.co/drj83bQdtW"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2127193759683338457",
+              "start": 34,
+              "url": "https://t.co/M7TwYiiq0z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127194831294525846",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127194784309899264"
+          },
+          {
+            "media_key": "3_2127194784305741824"
+          },
+          {
+            "media_key": "3_2127194784309956608"
+          },
+          {
+            "media_key": "3_2127194784309903360"
+          },
+          {
+            "media_key": "3_2127194784322437120"
+          },
+          {
+            "media_key": "3_2127194784309878784"
+          },
+          {
+            "media_key": "3_2127194784318320640"
+          },
+          {
+            "media_key": "3_2127194784330870784"
+          },
+          {
+            "media_key": "3_2127194784318263296"
+          },
+          {
+            "media_key": "3_2127194784297279488"
+          },
+          {
+            "media_key": "3_2127194784335077376"
+          },
+          {
+            "media_key": "3_2127194784347586560"
+          },
+          {
+            "media_key": "3_2127194784343416832"
+          },
+          {
+            "media_key": "3_2127194784318300160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127193759683338457",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "湖边玩了一下鸟喵😋 https://t.co/drj83bQdtW https://t.co/M7TwYiiq0z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n保质期：常温储存约100年\n规格:180*60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:傻逼电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2127197100857512154",
+        "name": "绿色杯子千尋醬喵～🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2800,
+          "following_count": 1370,
+          "like_count": 9505,
+          "listed_count": 8,
+          "media_count": 1531,
+          "tweet_count": 6220
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

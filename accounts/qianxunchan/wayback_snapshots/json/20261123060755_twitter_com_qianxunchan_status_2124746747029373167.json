@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2124690862294847792",
+    "created_at": "2026-11-23T06:07:55.000Z",
+    "display_text_range": [
+      14,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:07:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124746747029373167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2048347617630048256",
+          "start": 0,
+          "username": "xiaxia897340"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124746747029373167",
+    "in_reply_to_user_id": "2048347617630048256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124690862294847792",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaxia897340 这个世界好看就会加分，很现实🫣\n没钱就会被歧视🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2124690790966554624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXxrBG0a8AAMWlg.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3512,
+        "media_key": "3_2124690814773407744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXxrCfgasAAnPHJ.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2124690862294847792",
+        "created_at": "2026-11-23T06:07:55.000Z",
+        "display_text_range": [
+          14,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124746747029373167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2048347617630048256",
+              "start": 0,
+              "username": "xiaxia897340"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124746747029373167",
+        "in_reply_to_user_id": "2048347617630048256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124690862294847792",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaxia897340 这个世界好看就会加分，很现实🫣\n没钱就会被歧视🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124690790966554624",
+            "3_2124690814773407744"
+          ]
+        },
+        "author_id": "2048347617630048256",
+        "conversation_id": "2124690862294847792",
+        "created_at": "2026-11-23T02:25:51.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T03:25:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124690862294847792"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 27,
+              "tag": "男娘"
+            },
+            {
+              "end": 39,
+              "start": 31,
+              "tag": "男娘coser"
+            },
+            {
+              "end": 46,
+              "start": 40,
+              "tag": "男娘cos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eBcnOCiGbx",
+              "end": 70,
+              "expanded_url": "https://x.com/xiaxia897340/status/2124690862294847792/photo/1",
+              "media_key": "3_2124690790966554624",
+              "start": 47,
+              "url": "https://t.co/eBcnOCiGbx"
+            },
+            {
+              "display_url": "pic.x.com/eBcnOCiGbx",
+              "end": 70,
+              "expanded_url": "https://x.com/xiaxia897340/status/2124690862294847792/photo/2",
+              "media_key": "3_2124690814773407744",
+              "start": 47,
+              "url": "https://t.co/eBcnOCiGbx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124690862294847792",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124690790966554624"
+          },
+          {
+            "media_key": "3_2124690814773407744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 6998,
+          "like_count": 204,
+          "quote_count": 0,
+          "reply_count": 25,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "为什么男娘长的好看不会被骂反而被夸奖，难看的被骂死😔 #男娘 #男娘coser #男娘cos https://t.co/eBcnOCiGbx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2124746747029373167",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2788,
+          "following_count": 1356,
+          "like_count": 9492,
+          "listed_count": 8,
+          "media_count": 1472,
+          "tweet_count": 6035
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-26T10:25:23.000Z",
+        "description": "是一个宅男无人在意😭",
+        "id": "2048347617630048256",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2124746430007161154",
+        "name": "xia xia🏳️‍⚧️ 🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048347617630048256/1782058940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048347702614999040/eOzJLvT8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 14,
+          "like_count": 1727,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 52
+        },
+        "url": "",
+        "username": "xiaxia897340",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

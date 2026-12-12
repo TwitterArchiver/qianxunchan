@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2126789094030332167",
+    "created_at": "2026-11-28T21:23:28.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T22:23:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126789094030332167"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/propa_gaganda/…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/propa_gaganda/status/2126751892839804994",
+          "start": 13,
+          "url": "https://t.co/77tx6mIT6r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126789094030332167",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126751892839804994",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "傻杯美国人的脑子没救了😂 https://t.co/77tx6mIT6r"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126789094030332167",
+        "created_at": "2026-11-28T21:23:28.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126789094030332167"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/propa_gaganda/…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/propa_gaganda/status/2126751892839804994",
+              "start": 13,
+              "url": "https://t.co/77tx6mIT6r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126789094030332167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126751892839804994",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "傻杯美国人的脑子没救了😂 https://t.co/77tx6mIT6r"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1406251169693900802",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Los Angeles",
+              "id": "856860708847222784",
+              "name": "Los Angeles"
+            }
+          }
+        ],
+        "conversation_id": "2126751892839804994",
+        "created_at": "2026-11-28T18:55:39.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:55:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126751892839804994"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/PopBase/status…",
+              "end": 82,
+              "expanded_url": "https://twitter.com/PopBase/status/2126734466110672963",
+              "start": 59,
+              "url": "https://t.co/8A9oHuyMPE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126751892839804994",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 69339,
+          "like_count": 172,
+          "quote_count": 22,
+          "reply_count": 88,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126734466110672963",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Ok but how does the earthquake make a plane shake mid air? https://t.co/8A9oHuyMPE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n保质期：常温储存约100年\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:傻逼电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2126789094030332167",
+        "name": "绿色杯子千尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1354,
+          "like_count": 9500,
+          "listed_count": 8,
+          "media_count": 1513,
+          "tweet_count": 6188
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-19T14:03:17.000Z",
+        "description": "Gaga X Mariah Queens forever | Sabrina X Chappell the new pop princesses |",
+        "id": "1406251169693900802",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2126756114524246491",
+        "name": "Poppy 💝 🍉",
+        "pinned_tweet_id": "1763950656627593472",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1406251169693900802/1762852010",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1988168182889332737/VV7Cviaf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1732,
+          "following_count": 1575,
+          "like_count": 388215,
+          "listed_count": 2,
+          "media_count": 1644,
+          "tweet_count": 108997
+        },
+        "url": "",
+        "username": "Propa_gaganda",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2121090758220636216",
+    "created_at": "2026-11-14T02:44:45.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T03:44:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121434128977686866"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1641783316029362186",
+          "start": 0,
+          "username": "wuwenju94910829"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121434128977686866",
+    "in_reply_to_user_id": "1641783316029362186",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121090758220636216",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuwenju94910829 古人前来合影😝👉📷"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2121090749567799296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-gzHhbEAAOKz9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2121090758220636216",
+        "created_at": "2026-11-14T02:44:45.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T03:44:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121434128977686866"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1641783316029362186",
+              "start": 0,
+              "username": "wuwenju94910829"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121434128977686866",
+        "in_reply_to_user_id": "1641783316029362186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121090758220636216",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuwenju94910829 古人前来合影😝👉📷"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121090749567799296"
+          ]
+        },
+        "author_id": "1641783316029362186",
+        "conversation_id": "2121090758220636216",
+        "created_at": "2026-11-13T04:00:19.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:00:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121090758220636216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lMvINVgN2u",
+              "end": 28,
+              "expanded_url": "https://x.com/wuwenju94910829/status/2121090758220636216/photo/1",
+              "media_key": "3_2121090749567799296",
+              "start": 5,
+              "url": "https://t.co/lMvINVgN2u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121090758220636216",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121090749567799296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2566,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好看不？ https://t.co/lMvINVgN2u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2121434128977686866",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2793,
+          "following_count": 1354,
+          "like_count": 9550,
+          "listed_count": 8,
+          "media_count": 1413,
+          "tweet_count": 5846
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-31T12:43:55.000Z",
+        "description": "皆さん、こんにちは、呉さんです（つまり、前回うっかりpp yを病院に連れて行った人です）。本当に申し訳ありません（今回は、主に臆病ちゃんと一緒に来ました）。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "4l8511a292.oicp.vip",
+                "end": 23,
+                "expanded_url": "https://4l8511a292.oicp.vip",
+                "start": 0,
+                "url": "https://t.co/K9gN6cA55j"
+              }
+            ]
+          }
+        },
+        "id": "1641783316029362186",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2121090758220636216",
+        "name": "小吴🏳‍⚧",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1650860611876847618/pTIO-gXg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 28,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 23
+        },
+        "url": "https://t.co/K9gN6cA55j",
+        "username": "wuwenju94910829",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

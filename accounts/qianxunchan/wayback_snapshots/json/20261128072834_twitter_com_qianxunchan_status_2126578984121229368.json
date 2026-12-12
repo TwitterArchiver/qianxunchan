@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126578981680054272"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2126532176514875852",
+    "created_at": "2026-11-28T07:28:34.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:28:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126578984121229368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1661349504069804032",
+          "start": 0,
+          "username": "ZhuoKano0413"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lto2IU0J0k",
+          "end": 42,
+          "expanded_url": "https://x.com/qianxunchan/status/2126578984121229368/photo/1",
+          "media_key": "3_2126578981680054272",
+          "start": 19,
+          "url": "https://t.co/lto2IU0J0k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126578984121229368",
+    "in_reply_to_user_id": "1661349504069804032",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126578981680054272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126578474152505427",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZhuoKano0413 死了喵😭 https://t.co/lto2IU0J0k"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1261,
+        "media_key": "3_2126578981680054272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMgURXaAAAsf3P.jpg",
+        "width": 934
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2126578468020473856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMf2X1a0AAQtdX.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126578981680054272"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126532176514875852",
+        "created_at": "2026-11-28T07:28:34.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:28:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126578984121229368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1661349504069804032",
+              "start": 0,
+              "username": "ZhuoKano0413"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lto2IU0J0k",
+              "end": 42,
+              "expanded_url": "https://x.com/qianxunchan/status/2126578984121229368/photo/1",
+              "media_key": "3_2126578981680054272",
+              "start": 19,
+              "url": "https://t.co/lto2IU0J0k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126578984121229368",
+        "in_reply_to_user_id": "1661349504069804032",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126578981680054272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126578474152505427",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZhuoKano0413 死了喵😭 https://t.co/lto2IU0J0k"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126578468020473856"
+          ]
+        },
+        "author_id": "1661349504069804032",
+        "conversation_id": "2126532176514875852",
+        "created_at": "2026-11-28T07:26:32.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:26:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126578474152505427"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lBdhlWGG38",
+              "end": 36,
+              "expanded_url": "https://x.com/ZhuoKano0413/status/2126578474152505427/photo/1",
+              "media_key": "3_2126578468020473856",
+              "start": 13,
+              "url": "https://t.co/lBdhlWGG38"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126578474152505427",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2126578468020473856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126532176514875852",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan https://t.co/lBdhlWGG38"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2126578984121229368",
+        "name": "绿色杯子千尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2790,
+          "following_count": 1353,
+          "like_count": 9500,
+          "listed_count": 8,
+          "media_count": 1512,
+          "tweet_count": 6172
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-24T12:32:54.000Z",
+        "description": "一个不可理喻的普通人｜19 y.r.｜数码、科技、政治、哲学｜游戏热爱者｜🚪：一块棉花糖｜梦想是创造一个属于自己的乌托邦\n不以物喜 不以己悲^_^",
+        "id": "1661349504069804032",
+        "is_identity_verified": false,
+        "location": "梦幻岛",
+        "most_recent_tweet_id": "2126578474152505427",
+        "name": "Zhuo-0413🗡️⚰️",
+        "pinned_tweet_id": "2125253616252719105",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1661349504069804032/1795573182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125423728972746752/SlU3D1-i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 587,
+          "following_count": 404,
+          "like_count": 1835,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 1045
+        },
+        "url": "",
+        "username": "ZhuoKano0413",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

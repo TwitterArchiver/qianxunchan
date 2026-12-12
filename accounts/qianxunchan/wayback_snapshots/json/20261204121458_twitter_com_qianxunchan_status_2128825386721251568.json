@@ -1,0 +1,855 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128825383651028992",
+        "3_2128823413280272384",
+        "3_2128823413263552512",
+        "3_2128823413267709952"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+          "id": "1557696420500541440",
+          "name": "Automotive, Aircraft & Boat Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781972125179518977",
+          "name": "Auto Manufacturer - Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10044199219",
+          "name": "Tesla"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Car culture",
+          "id": "847528391163092993",
+          "name": "Automotive"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Hybrid and electric vehicles",
+          "id": "847528576551337984",
+          "name": "Hybrid and electric vehicles"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Luxury",
+          "id": "847528646185070592",
+          "name": "Luxury Cars"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10044199219",
+          "name": "Tesla"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Car culture",
+          "id": "847528391163092993",
+          "name": "Automotive"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196845866138533888",
+          "name": "Automobile Brands"
+        }
+      }
+    ],
+    "conversation_id": "2128825386721251568",
+    "created_at": "2026-12-04T12:14:58.000Z",
+    "display_text_range": [
+      0,
+      174
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T13:07:08.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128823416912556302",
+      "2128825386721251568"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "特斯拉正在通过人工智能、电动车、太阳能产品、家用储能电池，以及适用于家庭和企业的综合型可再生能源解决方案，建设一个富足非凡的世界。",
+          "display_url": "tesla.cn",
+          "end": 62,
+          "expanded_url": "https://www.tesla.cn/",
+          "images": [
+            {
+              "height": 628,
+              "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 39,
+          "status": 200,
+          "title": "电动车、太阳能和清洁能源 ｜特斯拉中国",
+          "unwound_url": "https://www.tesla.cn/",
+          "url": "https://t.co/en0jTbuuw6"
+        },
+        {
+          "display_url": "pic.x.com/LUPwoyayuH",
+          "end": 198,
+          "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/1",
+          "media_key": "3_2128825383651028992",
+          "start": 175,
+          "url": "https://t.co/LUPwoyayuH"
+        },
+        {
+          "display_url": "pic.x.com/LUPwoyayuH",
+          "end": 198,
+          "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/2",
+          "media_key": "3_2128823413280272384",
+          "start": 175,
+          "url": "https://t.co/LUPwoyayuH"
+        },
+        {
+          "display_url": "pic.x.com/LUPwoyayuH",
+          "end": 198,
+          "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/3",
+          "media_key": "3_2128823413263552512",
+          "start": 175,
+          "url": "https://t.co/LUPwoyayuH"
+        },
+        {
+          "display_url": "pic.x.com/LUPwoyayuH",
+          "end": 198,
+          "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/4",
+          "media_key": "3_2128823413267709952",
+          "start": 175,
+          "url": "https://t.co/LUPwoyayuH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128825386721251568",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128825383651028992"
+      },
+      {
+        "media_key": "3_2128823413280272384"
+      },
+      {
+        "media_key": "3_2128823413263552512"
+      },
+      {
+        "media_key": "3_2128823413267709952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "urls": [
+          {
+            "display_url": "tesla.cn",
+            "end": 62,
+            "expanded_url": "https://www.tesla.cn/",
+            "start": 39,
+            "url": "https://t.co/mANiRNZvAW"
+          }
+        ]
+      },
+      "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/mANiRNZvAW\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 和2026.14.300.5\n\n套件升级费用为64000rmb\n老车主已购可以转移到新车上🚨\n\n大家期待大陆版特斯拉在道路实测表现嘛？"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/en0jTbuuw6\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 https://t.co/LUPwoyayuH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 380,
+        "media_key": "3_2128823413271920640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsZnYmbgAApFP-.jpg",
+        "width": 720
+      },
+      {
+        "height": 549,
+        "media_key": "3_2128823413280272384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsZnYoa8AAR-Ap.jpg",
+        "width": 975
+      },
+      {
+        "height": 900,
+        "media_key": "3_2128823413263552512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsZnYkb0AAgpHp.jpg",
+        "width": 1600
+      },
+      {
+        "height": 360,
+        "media_key": "3_2128823413267709952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsZnYlbQAACf9b.jpg",
+        "width": 640
+      },
+      {
+        "height": 1825,
+        "media_key": "3_2128825383651028992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsbaE1asAAMxJw.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128823413271920640",
+            "3_2128823413280272384",
+            "3_2128823413263552512",
+            "3_2128823413267709952"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Hybrid and electric vehicles",
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "2128823416912556302",
+        "created_at": "2026-12-04T12:07:08.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:07:08.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128823416912556302",
+          "2128825386721251568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "特斯拉正在通过人工智能、电动车、太阳能产品、家用储能电池，以及适用于家庭和企业的综合型可再生能源解决方案，建设一个富足非凡的世界。",
+              "display_url": "tesla.cn",
+              "end": 62,
+              "expanded_url": "https://www.tesla.cn/",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 39,
+              "status": 200,
+              "title": "电动车、太阳能和清洁能源 ｜特斯拉中国",
+              "unwound_url": "https://www.tesla.cn/",
+              "url": "https://t.co/en0jTbuuw6"
+            },
+            {
+              "display_url": "pic.x.com/MnLv7JiKWx",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128823416912556302/photo/1",
+              "media_key": "3_2128823413271920640",
+              "start": 175,
+              "url": "https://t.co/MnLv7JiKWx"
+            },
+            {
+              "display_url": "pic.x.com/MnLv7JiKWx",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128823416912556302/photo/2",
+              "media_key": "3_2128823413280272384",
+              "start": 175,
+              "url": "https://t.co/MnLv7JiKWx"
+            },
+            {
+              "display_url": "pic.x.com/MnLv7JiKWx",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128823416912556302/photo/3",
+              "media_key": "3_2128823413263552512",
+              "start": 175,
+              "url": "https://t.co/MnLv7JiKWx"
+            },
+            {
+              "display_url": "pic.x.com/MnLv7JiKWx",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128823416912556302/photo/4",
+              "media_key": "3_2128823413267709952",
+              "start": 175,
+              "url": "https://t.co/MnLv7JiKWx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128823416912556302",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128823413271920640"
+          },
+          {
+            "media_key": "3_2128823413280272384"
+          },
+          {
+            "media_key": "3_2128823413263552512"
+          },
+          {
+            "media_key": "3_2128823413267709952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "tesla.cn",
+                "end": 62,
+                "expanded_url": "https://www.tesla.cn/",
+                "start": 39,
+                "url": "https://t.co/mANiRNZvAW"
+              }
+            ]
+          },
+          "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/mANiRNZvAW\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 和2026.14.300.5\n\n套件升级费用为64000rmb\n老车主已购可以转移到新车上🚨\n\n大家期待大陆版特斯拉在道路实测表现嘛？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/en0jTbuuw6\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 https://t.co/MnLv7JiKWx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128825383651028992",
+            "3_2128823413280272384",
+            "3_2128823413263552512",
+            "3_2128823413267709952"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Hybrid and electric vehicles",
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "2128825386721251568",
+        "created_at": "2026-12-04T12:14:58.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:07:08.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128823416912556302",
+          "2128825386721251568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "特斯拉正在通过人工智能、电动车、太阳能产品、家用储能电池，以及适用于家庭和企业的综合型可再生能源解决方案，建设一个富足非凡的世界。",
+              "display_url": "tesla.cn",
+              "end": 62,
+              "expanded_url": "https://www.tesla.cn/",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127585050707599360/EwC3Auul?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 39,
+              "status": 200,
+              "title": "电动车、太阳能和清洁能源 ｜特斯拉中国",
+              "unwound_url": "https://www.tesla.cn/",
+              "url": "https://t.co/en0jTbuuw6"
+            },
+            {
+              "display_url": "pic.x.com/LUPwoyayuH",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/1",
+              "media_key": "3_2128825383651028992",
+              "start": 175,
+              "url": "https://t.co/LUPwoyayuH"
+            },
+            {
+              "display_url": "pic.x.com/LUPwoyayuH",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/2",
+              "media_key": "3_2128823413280272384",
+              "start": 175,
+              "url": "https://t.co/LUPwoyayuH"
+            },
+            {
+              "display_url": "pic.x.com/LUPwoyayuH",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/3",
+              "media_key": "3_2128823413263552512",
+              "start": 175,
+              "url": "https://t.co/LUPwoyayuH"
+            },
+            {
+              "display_url": "pic.x.com/LUPwoyayuH",
+              "end": 198,
+              "expanded_url": "https://x.com/qianxunchan/status/2128825386721251568/photo/4",
+              "media_key": "3_2128823413267709952",
+              "start": 175,
+              "url": "https://t.co/LUPwoyayuH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128825386721251568",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128825383651028992"
+          },
+          {
+            "media_key": "3_2128823413280272384"
+          },
+          {
+            "media_key": "3_2128823413263552512"
+          },
+          {
+            "media_key": "3_2128823413267709952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "tesla.cn",
+                "end": 62,
+                "expanded_url": "https://www.tesla.cn/",
+                "start": 39,
+                "url": "https://t.co/mANiRNZvAW"
+              }
+            ]
+          },
+          "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/mANiRNZvAW\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 和2026.14.300.5\n\n套件升级费用为64000rmb\n老车主已购可以转移到新车上🚨\n\n大家期待大陆版特斯拉在道路实测表现嘛？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜报！！🎉🎉\n12月4日起\nFSD正式登陆中国大陆！\n先可在特斯拉中国官网查看https://t.co/en0jTbuuw6\n\n这次登陆的版本非北美的全自动驾驶（监督板）\n\n而是特斯拉辅助驾驶（Tesla Assisted Driving）\n实际需要要手持续放置在方向盘上\n\n这次登陆仅在ai4车机上进行推送\n推送版本为2026.26.300.12 https://t.co/LUPwoyayuH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n小号：@yansuichan\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "yansuichan"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 92,
+                "start": 79,
+                "username": "gasguzzler11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2128825386721251568",
+        "name": "绿色杯子千尋醬喵～🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2802,
+          "following_count": 1374,
+          "like_count": 9417,
+          "listed_count": 8,
+          "media_count": 1555,
+          "tweet_count": 6321
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

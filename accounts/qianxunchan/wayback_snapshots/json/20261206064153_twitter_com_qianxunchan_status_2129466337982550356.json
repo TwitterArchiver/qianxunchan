@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129402553633050695",
+    "created_at": "2026-12-06T06:41:53.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:41:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129466337982550356"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1678846452242718726",
+          "start": 0,
+          "username": "Amesumi416"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129466337982550356",
+    "in_reply_to_user_id": "1678846452242718726",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129403733222334485",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amesumi416 不要啊！🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129402553633050695",
+        "created_at": "2026-12-06T06:41:53.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129466337982550356"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1678846452242718726",
+              "start": 0,
+              "username": "Amesumi416"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129466337982550356",
+        "in_reply_to_user_id": "1678846452242718726",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129403733222334485",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amesumi416 不要啊！🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1678846452242718726",
+        "conversation_id": "2129402553633050695",
+        "created_at": "2026-12-06T02:33:07.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:33:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129403733222334485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129403733222334485",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129402553633050695",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan 下次把你这个绿色杯子捆上去😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129466337982550356",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1381,
+          "like_count": 9431,
+          "listed_count": 8,
+          "media_count": 1565,
+          "tweet_count": 6376
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-11T19:19:31.000Z",
+        "description": "小男女孩 | 请关注我! | 欢迎私信扩列\n现居🇺🇸湾区 CN/EN/JP 程序员 \n173cm/60kg 同好我都会回关的喵\n#VRChat",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 71,
+                "start": 64,
+                "tag": "VRChat"
+              }
+            ]
+          }
+        },
+        "id": "1678846452242718726",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129403733222334485",
+        "name": "白露白露白",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1678846452242718726/1781938081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068210180073070592/cqP9Fcdy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 773,
+          "following_count": 623,
+          "like_count": 440,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 206
+        },
+        "url": "",
+        "username": "Amesumi416",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

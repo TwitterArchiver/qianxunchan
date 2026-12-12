@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110631300852043776"
+      ],
+      "media_source_tweet_id": [
+        "2110631446675333122"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2110647376289657278",
+    "created_at": "2026-10-15T08:22:03.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:22:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110647376289657278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1672761170040692739",
+          "start": 3,
+          "username": "FrankkkkkkLau"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VfuGK2IwR8",
+          "end": 42,
+          "expanded_url": "https://x.com/FrankkkkkkLau/status/2110631446675333122/video/1",
+          "media_key": "13_2110631300852043776",
+          "start": 19,
+          "url": "https://t.co/VfuGK2IwR8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110647376289657278",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110631300852043776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110631446675333122",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FrankkkkkkLau: https://t.co/VfuGK2IwR8"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 127316,
+        "height": 2454,
+        "media_key": "13_2110631300852043776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110631300852043776/img/Fk74moYmxcmrLoyQ.jpg",
+        "public_metrics": {
+          "view_count": 345
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110631300852043776/vid/avc1/320x654/bltNGqqKmPqMNIUE.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110631300852043776/vid/avc1/1200x2454/MWjFtrTOUpoGPC1L.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110631300852043776/vid/avc1/480x980/8DWIRWCWNy-yOc66.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110631300852043776/pl/QfRiNuEQEfSDa6Sb.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110631300852043776/vid/avc1/720x1472/CIv2i6Qa2RltDiof.mp4"
+          }
+        ],
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110631300852043776"
+          ],
+          "media_source_tweet_id": [
+            "2110631446675333122"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2110647376289657278",
+        "created_at": "2026-10-15T08:22:03.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:22:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110647376289657278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1672761170040692739",
+              "start": 3,
+              "username": "FrankkkkkkLau"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VfuGK2IwR8",
+              "end": 42,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110631446675333122/video/1",
+              "media_key": "13_2110631300852043776",
+              "start": 19,
+              "url": "https://t.co/VfuGK2IwR8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110647376289657278",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110631300852043776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110631446675333122",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FrankkkkkkLau: https://t.co/VfuGK2IwR8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110631300852043776"
+          ]
+        },
+        "author_id": "1672761170040692739",
+        "conversation_id": "2110631446675333122",
+        "created_at": "2026-10-15T07:18:45.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T08:18:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110631446675333122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VfuGK2IwR8",
+              "end": 23,
+              "expanded_url": "https://x.com/FrankkkkkkLau/status/2110631446675333122/video/1",
+              "media_key": "13_2110631300852043776",
+              "start": 0,
+              "url": "https://t.co/VfuGK2IwR8"
+            },
+            {
+              "display_url": "x.com/FrankkkkkkLau/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/FrankkkkkkLau/status/2110052209069273537",
+              "start": 24,
+              "url": "https://t.co/6ij7Seh8s4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110631446675333122",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110631300852043776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 808,
+          "like_count": 25,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110052209069273537",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/VfuGK2IwR8 https://t.co/6ij7Seh8s4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2110647376289657278",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2704,
+          "following_count": 1292,
+          "like_count": 9368,
+          "listed_count": 8,
+          "media_count": 1236,
+          "tweet_count": 5083
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T00:18:56.000Z",
+        "description": "某只卷毛狗的温良形态 | Prefer Simplified Chinese | Likes/RTs≠endorsements",
+        "id": "1672761170040692739",
+        "is_identity_verified": true,
+        "location": "1.0.0.1",
+        "most_recent_tweet_id": "2110646041783718114",
+        "name": "⏚FrankLau⏚",
+        "pinned_tweet_id": "2107554846870282582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672761170040692739/1789053960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059904056915804160/UHsopShb_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 1154,
+          "like_count": 15359,
+          "listed_count": 1,
+          "media_count": 691,
+          "tweet_count": 2821
+        },
+        "url": "",
+        "username": "FrankkkkkkLau",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

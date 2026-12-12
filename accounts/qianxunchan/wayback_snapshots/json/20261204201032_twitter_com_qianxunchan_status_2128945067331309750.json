@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2128879402973086160",
+    "created_at": "2026-12-04T20:10:32.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T21:10:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128945067331309750"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2119319734873456640",
+          "start": 0,
+          "username": "hxyy_tako_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128945067331309750",
+    "in_reply_to_user_id": "2119319734873456640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128944471694078208",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hxyy_tako_ 吓哭了😦😨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2128879402973086160",
+        "created_at": "2026-12-04T20:10:32.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128945067331309750"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2119319734873456640",
+              "start": 0,
+              "username": "hxyy_tako_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128945067331309750",
+        "in_reply_to_user_id": "2119319734873456640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128944471694078208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hxyy_tako_ 吓哭了😦😨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119319734873456640",
+        "conversation_id": "2128879402973086160",
+        "created_at": "2026-12-04T20:08:10.000Z",
+        "display_text_range": [
+          13,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:08:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128944471694078208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128944471694078208",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128944061906329975",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan 你是不是欠操了\n我草不動你我可以叫別人草你"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n小号：@yansuichan\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "yansuichan"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 92,
+                "start": 79,
+                "username": "gasguzzler11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2128945067331309750",
+        "name": "绿色杯子千尋醬喵～🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2805,
+          "following_count": 1378,
+          "like_count": 9420,
+          "listed_count": 8,
+          "media_count": 1557,
+          "tweet_count": 6334
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T06:45:39.000Z",
+        "description": "哇南寧死電摩仔\n互聯網深水區常駐！\n小男娘（曾經\n主人 @evilcat1738 小貓老師最好啦!\nhttps://t.co/I4Xg4yuxHS\n（這誰",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "evilcat1738"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 73,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 50,
+                "url": "https://t.co/I4Xg4yuxHS"
+              }
+            ]
+          }
+        },
+        "id": "2119319734873456640",
+        "is_identity_verified": false,
+        "location": "家裡自治區 主臥市 床鋪區華南大床右側鋪16号枕頭",
+        "most_recent_tweet_id": "2128944471694078208",
+        "name": "辉星月雁tako🍥",
+        "pinned_tweet_id": "2122656281899258304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119319734873456640/1794134320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119325038780481536/vI21e118_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 155,
+          "following_count": 140,
+          "like_count": 5248,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 569
+        },
+        "url": "",
+        "username": "hxyy_tako_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

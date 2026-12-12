@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2116207864557777282",
+    "created_at": "2026-10-30T16:37:26.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T17:37:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116207864557777282"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/telegram/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/telegram/status/2116181580938907883",
+          "start": 5,
+          "url": "https://t.co/jiKWsHIdDr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116207864557777282",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116181580938907883",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还真是😂 https://t.co/jiKWsHIdDr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1271,
+        "media_key": "3_2115864670250885120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0PtQ8aYAAZoI9.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2116207864557777282",
+        "created_at": "2026-10-30T16:37:26.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T17:37:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116207864557777282"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/telegram/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/telegram/status/2116181580938907883",
+              "start": 5,
+              "url": "https://t.co/jiKWsHIdDr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116207864557777282",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116181580938907883",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还真是😂 https://t.co/jiKWsHIdDr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115864670250885120"
+          ]
+        },
+        "author_id": "1689053928",
+        "conversation_id": "2116181580938907883",
+        "created_at": "2026-10-30T14:53:00.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T15:53:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116181580938907883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "44196397",
+              "start": 4,
+              "username": "elonmusk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oRLToJGz13",
+              "end": 195,
+              "expanded_url": "https://x.com/telegram/status/2116181580938907883/photo/1",
+              "media_key": "3_2115864670250885120",
+              "start": 172,
+              "url": "https://t.co/oRLToJGz13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116181580938907883",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115864670250885120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 211,
+          "impression_count": 162684,
+          "like_count": 1992,
+          "quote_count": 74,
+          "reply_count": 355,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "hey @elonmusk when are you going to make a telegram channel? you can post your nudes in there and charge people $350 to see the photos\n\nand by people I mean me\nI would pay https://t.co/oRLToJGz13"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116207864557777282",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2751,
+          "following_count": 1324,
+          "like_count": 9466,
+          "listed_count": 8,
+          "media_count": 1304,
+          "tweet_count": 5405
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-21T19:47:05.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/getpremium",
+                "end": 23,
+                "expanded_url": "http://t.me/getpremium",
+                "start": 0,
+                "url": "https://t.co/JInROdtvga"
+              }
+            ]
+          }
+        },
+        "id": "1689053928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116201329051721838",
+        "name": "Telegram Messenger",
+        "pinned_tweet_id": "2112891665002442791",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689053928/1783971691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1183117696730390529/LRDASku7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2035792,
+          "following_count": 9,
+          "like_count": 6968,
+          "listed_count": 4614,
+          "media_count": 4326,
+          "tweet_count": 52429
+        },
+        "url": "https://t.co/JInROdtvga",
+        "username": "telegram",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

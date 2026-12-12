@@ -1,0 +1,430 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "San Francisco",
+          "id": "908354585005146113",
+          "name": "San Francisco"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Chicago",
+          "id": "1012378946615181312",
+          "name": "Chicago"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "San Jose",
+          "id": "1012411497757040641",
+          "name": "San Jose"
+        }
+      }
+    ],
+    "conversation_id": "2123144440760160698",
+    "created_at": "2026-11-18T20:00:55.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T21:00:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123144440760160698"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/8964_xy11/stat…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/8964_xy11/status/2123131935128187121",
+          "start": 15,
+          "url": "https://t.co/D0cDEs23nk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123144440760160698",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123131935128187121",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想寄信给曦夜的可以私信找我🥺 https://t.co/D0cDEs23nk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1368,
+        "media_key": "3_2123131931206549504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbhPhrbAAAA7vI.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Francisco",
+              "id": "908354585005146113",
+              "name": "San Francisco"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Jose",
+              "id": "1012411497757040641",
+              "name": "San Jose"
+            }
+          }
+        ],
+        "conversation_id": "2123144440760160698",
+        "created_at": "2026-11-18T20:00:55.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T21:00:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123144440760160698"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/8964_xy11/stat…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/8964_xy11/status/2123131935128187121",
+              "start": 15,
+              "url": "https://t.co/D0cDEs23nk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123144440760160698",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123131935128187121",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想寄信给曦夜的可以私信找我🥺 https://t.co/D0cDEs23nk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123131931206549504"
+          ]
+        },
+        "author_id": "1733255083440357376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Francisco",
+              "id": "908354585005146113",
+              "name": "San Francisco"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Chicago",
+              "id": "1012378946615181312",
+              "name": "Chicago"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Jose",
+              "id": "1012411497757040641",
+              "name": "San Jose"
+            }
+          }
+        ],
+        "conversation_id": "2123131935128187121",
+        "created_at": "2026-11-18T19:11:13.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T20:11:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123131935128187121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZyXlssyrKH",
+              "end": 146,
+              "expanded_url": "https://x.com/8964_xy11/status/2123131935128187121/photo/1",
+              "media_key": "3_2123131931206549504",
+              "start": 123,
+              "url": "https://t.co/ZyXlssyrKH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123131935128187121",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123131931206549504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 84,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "2023.11.18 Beijing to San Francisco\n\n2026.11.18 San Jose to Chicago\n\n希望我不害怕 不后悔\n\n再见CA，你好IL。\n\n（另：未来十周左右此号主无法回复任何社交媒体信息  见谅） https://t.co/ZyXlssyrKH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2123144440760160698",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2792,
+          "following_count": 1361,
+          "like_count": 9510,
+          "listed_count": 8,
+          "media_count": 1440,
+          "tweet_count": 5928
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-12-08T22:40:22.000Z",
+        "description": "活着就是为了听@TPROfficial\n匿名提问箱和私信都会回复\n我爱@Xooaviccc\n另一个我@8964reckless_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 7,
+                "username": "TPROfficial"
+              },
+              {
+                "end": 45,
+                "start": 35,
+                "username": "Xooaviccc"
+              },
+              {
+                "end": 64,
+                "start": 50,
+                "username": "8964reckless_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiye19652",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiye19652",
+                "start": 0,
+                "url": "https://t.co/j6vldLUAkw"
+              }
+            ]
+          }
+        },
+        "id": "1733255083440357376",
+        "is_identity_verified": false,
+        "location": "Gladsheim ，Asgard",
+        "most_recent_tweet_id": "2123131935128187121",
+        "name": "在逃洗衣液",
+        "pinned_tweet_id": "2123131935128187121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1733255083440357376/1773435734",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088711641294864384/otSVxi4U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1466,
+          "following_count": 966,
+          "like_count": 50878,
+          "listed_count": 9,
+          "media_count": 140,
+          "tweet_count": 348
+        },
+        "url": "https://t.co/j6vldLUAkw",
+        "username": "8964_xy11",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

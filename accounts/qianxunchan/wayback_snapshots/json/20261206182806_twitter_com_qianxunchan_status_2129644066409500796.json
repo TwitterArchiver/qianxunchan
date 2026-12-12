@@ -1,0 +1,583 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129644063918067712"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129643862994088244",
+    "created_at": "2026-12-06T18:28:06.000Z",
+    "display_text_range": [
+      35,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T19:28:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129644066409500796"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2119319734873456640",
+          "start": 0,
+          "username": "hxyy_tako_"
+        },
+        {
+          "end": 25,
+          "id": "1577962866182799360",
+          "start": 12,
+          "username": "gasguzzler11"
+        },
+        {
+          "end": 34,
+          "id": "718796360250691585",
+          "start": 26,
+          "username": "lpngpkl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zIE2nLhJjD",
+          "end": 71,
+          "expanded_url": "https://x.com/qianxunchan/status/2129644066409500796/photo/1",
+          "media_key": "3_2129644063918067712",
+          "start": 48,
+          "url": "https://t.co/zIE2nLhJjD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129644066409500796",
+    "in_reply_to_user_id": "2119319734873456640",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129644063918067712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129643862994088244",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hxyy_tako_ @gasguzzler11 @lpngpkl 别发了😭😭😭尬飞了🥹摸你 https://t.co/zIE2nLhJjD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 323,
+        "media_key": "3_2129644063918067712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4D_ifbEAAn5on.jpg",
+        "width": 1320
+      },
+      {
+        "duration_ms": 26637,
+        "height": 1280,
+        "media_key": "13_2129643792336891904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129643792336891904/img/hBntfzKPcyc-4c86.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643792336891904/vid/avc1/320x568/fTUCzw2-Nh5U0R1l.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643792336891904/vid/avc1/480x852/MUBbmsLL1NVo3DYU.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643792336891904/vid/avc1/720x1280/8ut9BzjAUxq9KCH2.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129643792336891904/pl/qYjPsiwwPvvtPGGd.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 10133,
+        "height": 1280,
+        "media_key": "13_2129643796946382848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129643796946382848/img/V3eR-_kkg7cGNw7Y.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643796946382848/vid/avc1/320x568/6H9Wk_rrYfo462es.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643796946382848/vid/avc1/480x852/8l0UAHvXjvqyG8bu.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129643796946382848/vid/avc1/720x1280/Gc_VX--_EeBZ7Bvf.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129643796946382848/pl/W6KvYykrLiyMY7Ym.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2129643809239904256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4DwtvasAA-5g8.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129644063918067712"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129643862994088244",
+        "created_at": "2026-12-06T18:28:06.000Z",
+        "display_text_range": [
+          35,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129644066409500796"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2119319734873456640",
+              "start": 0,
+              "username": "hxyy_tako_"
+            },
+            {
+              "end": 25,
+              "id": "1577962866182799360",
+              "start": 12,
+              "username": "gasguzzler11"
+            },
+            {
+              "end": 34,
+              "id": "718796360250691585",
+              "start": 26,
+              "username": "lpngpkl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zIE2nLhJjD",
+              "end": 71,
+              "expanded_url": "https://x.com/qianxunchan/status/2129644066409500796/photo/1",
+              "media_key": "3_2129644063918067712",
+              "start": 48,
+              "url": "https://t.co/zIE2nLhJjD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129644066409500796",
+        "in_reply_to_user_id": "2119319734873456640",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129644063918067712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129643862994088244",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hxyy_tako_ @gasguzzler11 @lpngpkl 别发了😭😭😭尬飞了🥹摸你 https://t.co/zIE2nLhJjD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129643792336891904",
+            "13_2129643796946382848",
+            "3_2129643809239904256"
+          ]
+        },
+        "author_id": "2119319734873456640",
+        "conversation_id": "2129643862994088244",
+        "created_at": "2026-12-06T18:27:18.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:27:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129643862994088244"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "1758508742780567552",
+              "start": 11,
+              "username": "qianxunchan"
+            },
+            {
+              "end": 47,
+              "id": "1577962866182799360",
+              "start": 34,
+              "username": "gasguzzler11"
+            },
+            {
+              "end": 66,
+              "id": "718796360250691585",
+              "start": 58,
+              "username": "lpngpkl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/c1Kt8LAyMQ",
+              "end": 103,
+              "expanded_url": "https://x.com/hxyy_tako_/status/2129643862994088244/video/1",
+              "media_key": "13_2129643792336891904",
+              "start": 80,
+              "url": "https://t.co/c1Kt8LAyMQ"
+            },
+            {
+              "display_url": "pic.x.com/c1Kt8LAyMQ",
+              "end": 103,
+              "expanded_url": "https://x.com/hxyy_tako_/status/2129643862994088244/video/2",
+              "media_key": "13_2129643796946382848",
+              "start": 80,
+              "url": "https://t.co/c1Kt8LAyMQ"
+            },
+            {
+              "display_url": "pic.x.com/c1Kt8LAyMQ",
+              "end": 103,
+              "expanded_url": "https://x.com/hxyy_tako_/status/2129643862994088244/photo/3",
+              "media_key": "3_2129643809239904256",
+              "start": 80,
+              "url": "https://t.co/c1Kt8LAyMQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129643862994088244",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129643792336891904"
+          },
+          {
+            "media_key": "13_2129643796946382848"
+          },
+          {
+            "media_key": "3_2129643809239904256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "走去釣魚\n 電力工程師@qianxunchan『绿工』\n 機械工程師@gasguzzler11『白工』\n 電氣工程師@lpngpkl         『粉工』 https://t.co/c1Kt8LAyMQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129644066409500796",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1380,
+          "like_count": 9432,
+          "listed_count": 8,
+          "media_count": 1568,
+          "tweet_count": 6393
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T06:45:39.000Z",
+        "description": "哇南寧死電摩仔\n互聯網深水區常駐！\n小男娘（曾經\n主人 @evilcat1738 小貓老師最好啦!\nhttps://t.co/I4Xg4yv5xq\n（這誰\n电力工程师@qianxunchan 『绿工』\n机械工程师@gasguzzler11  『白工』\n电子工程师@hxyy_tako_      『辉工』",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "evilcat1738"
+              },
+              {
+                "end": 95,
+                "start": 83,
+                "username": "qianxunchan"
+              },
+              {
+                "end": 119,
+                "start": 106,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 142,
+                "start": 131,
+                "username": "hxyy_tako_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 73,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 50,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 23,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 0,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          }
+        },
+        "id": "2119319734873456640",
+        "is_identity_verified": false,
+        "location": "家裡自治區 主臥市 床鋪區華南大床右側鋪16号枕頭",
+        "most_recent_tweet_id": "2129643862994088244",
+        "name": "辉星月雁tako🏳️‍⚧️🍥『辉工』",
+        "pinned_tweet_id": "2122656281899258304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119319734873456640/1794134320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119325038780481536/vI21e118_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 151,
+          "like_count": 5645,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 617
+        },
+        "url": "https://t.co/I4Xg4yv5xq",
+        "username": "hxyy_tako_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-06T10:04:18.000Z",
+        "description": "这天命，我信；但我不认",
+        "id": "1577962866182799360",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2129263554809463095",
+        "name": "白工（白毛夏Rorschach）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577962866182799360/1676204746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1852281427372695552/1pYlSXnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 949,
+          "like_count": 9236,
+          "listed_count": 5,
+          "media_count": 132,
+          "tweet_count": 10194
+        },
+        "url": "",
+        "username": "gasguzzler11",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-09T13:43:01.000Z",
+        "description": "我是工程师不是程序员\n万fo大号已死，清水小号@pinkeye404\nwelcome to DM me tecnical issue（有tg群）\nFacebook marketplace :",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "pinkeye404"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/marketplace/pr…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/marketplace/profile/100014905743315/",
+                "start": 0,
+                "url": "https://t.co/6wJ7IW09A5"
+              }
+            ]
+          }
+        },
+        "id": "718796360250691585",
+        "is_identity_verified": false,
+        "location": "ROA - NYC",
+        "most_recent_tweet_id": "2129643208728772959",
+        "name": "Eng. 粉工",
+        "pinned_tweet_id": "2127976193940938922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/718796360250691585/1796184820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067435341372379136/1PFZ5R8-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1316,
+          "following_count": 1048,
+          "like_count": 6760,
+          "listed_count": 2,
+          "media_count": 349,
+          "tweet_count": 3075
+        },
+        "url": "https://t.co/6wJ7IW09A5",
+        "username": "lpngpkl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

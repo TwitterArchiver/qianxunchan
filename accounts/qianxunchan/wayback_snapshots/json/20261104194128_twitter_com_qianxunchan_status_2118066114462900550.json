@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2118012329287987566",
+    "created_at": "2026-11-04T19:41:28.000Z",
+    "display_text_range": [
+      15,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T20:41:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118066114462900550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1361314488515850244",
+          "start": 0,
+          "username": "BaiJinGaoLan2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118066114462900550",
+    "in_reply_to_user_id": "1361314488515850244",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118012329287987566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BaiJinGaoLan2 原来我这么色🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4080,
+        "media_key": "3_2118012283079299072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSw8yLbEAAmjMu.jpg",
+        "width": 3060
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2118012300816994304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSw90Qa0AAdT_V.jpg",
+        "width": 3060
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2118012318143619072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSw-0zaIAAv-hM.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118012329287987566",
+        "created_at": "2026-11-04T19:41:28.000Z",
+        "display_text_range": [
+          15,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:41:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118066114462900550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1361314488515850244",
+              "start": 0,
+              "username": "BaiJinGaoLan2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118066114462900550",
+        "in_reply_to_user_id": "1361314488515850244",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118012329287987566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BaiJinGaoLan2 原来我这么色🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118012283079299072",
+            "3_2118012300816994304",
+            "3_2118012318143619072"
+          ]
+        },
+        "author_id": "1361314488515850244",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118012329287987566",
+        "created_at": "2026-11-04T16:07:44.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:07:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118012329287987566"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "碧蓝档案"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "蔚蓝档案"
+            },
+            {
+              "end": 38,
+              "start": 35,
+              "tag": "抽象"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "旺仔小人"
+            },
+            {
+              "end": 52,
+              "start": 45,
+              "tag": "sensei"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4zvdKybbD2",
+              "end": 76,
+              "expanded_url": "https://x.com/BaiJinGaoLan2/status/2118012329287987566/photo/1",
+              "media_key": "3_2118012283079299072",
+              "start": 53,
+              "url": "https://t.co/4zvdKybbD2"
+            },
+            {
+              "display_url": "pic.x.com/4zvdKybbD2",
+              "end": 76,
+              "expanded_url": "https://x.com/BaiJinGaoLan2/status/2118012329287987566/photo/1",
+              "media_key": "3_2118012300816994304",
+              "start": 53,
+              "url": "https://t.co/4zvdKybbD2"
+            },
+            {
+              "display_url": "pic.x.com/4zvdKybbD2",
+              "end": 76,
+              "expanded_url": "https://x.com/BaiJinGaoLan2/status/2118012329287987566/photo/1",
+              "media_key": "3_2118012318143619072",
+              "start": 53,
+              "url": "https://t.co/4zvdKybbD2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118012329287987566",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118012283079299072"
+          },
+          {
+            "media_key": "3_2118012300816994304"
+          },
+          {
+            "media_key": "3_2118012318143619072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 612,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "因为这个所以我被超管当涩情禁播了！！？？？\n\n#碧蓝档案 #蔚蓝档案 #抽象 #旺仔小人 #sensei https://t.co/4zvdKybbD2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2118066114462900550",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1334,
+          "like_count": 9501,
+          "listed_count": 8,
+          "media_count": 1358,
+          "tweet_count": 5614
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-15T14:00:54.000Z",
+        "description": "B站直播|全网同名\n发COS / 绘画 / 建模 / 日常 / 穿搭\n喜欢伊落玛丽\n偏传统作品在 @BaiJinGaoLan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 49,
+                "username": "BaiJinGaoLan"
+              }
+            ]
+          }
+        },
+        "id": "1361314488515850244",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118027436550201395",
+        "name": "白金告阑_镧镧",
+        "pinned_tweet_id": "2083787716098138476",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1361314488515850244/1785673840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083893239183269889/00adJdnA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2027,
+          "following_count": 580,
+          "like_count": 1657,
+          "listed_count": 2,
+          "media_count": 664,
+          "tweet_count": 926
+        },
+        "url": "",
+        "username": "BaiJinGaoLan2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

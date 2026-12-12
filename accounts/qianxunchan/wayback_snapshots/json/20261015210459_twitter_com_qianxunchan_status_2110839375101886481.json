@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110839369548578816"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2110837206839611901",
+    "created_at": "2026-10-15T21:04:59.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T22:04:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110839375101886481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1855508167",
+          "start": 0,
+          "username": "Simoncuocuo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vD30KDXZaD",
+          "end": 42,
+          "expanded_url": "https://x.com/qianxunchan/status/2110839375101886481/photo/1",
+          "media_key": "3_2110839369548578816",
+          "start": 19,
+          "url": "https://t.co/vD30KDXZaD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110839375101886481",
+    "in_reply_to_user_id": "1855508167",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2110839369548578816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110837206839611901",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Simoncuocuo 炫耀身体😝 https://t.co/vD30KDXZaD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2110839369548578816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUs1OQ_aQAAy_mj.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110839369548578816"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2110837206839611901",
+        "created_at": "2026-10-15T21:04:59.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:04:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110839375101886481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1855508167",
+              "start": 0,
+              "username": "Simoncuocuo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vD30KDXZaD",
+              "end": 42,
+              "expanded_url": "https://x.com/qianxunchan/status/2110839375101886481/photo/1",
+              "media_key": "3_2110839369548578816",
+              "start": 19,
+              "url": "https://t.co/vD30KDXZaD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110839375101886481",
+        "in_reply_to_user_id": "1855508167",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2110839369548578816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110837206839611901",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Simoncuocuo 炫耀身体😝 https://t.co/vD30KDXZaD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1855508167",
+        "conversation_id": "2110837206839611901",
+        "created_at": "2026-10-15T20:56:22.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T21:56:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110837206839611901"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110837206839611901",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然发现，\n\n现在炫富好像没什么流量了，\n\n是这样吗？\n\n那现在大家喜欢炫什么？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2110839375101886481",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2722,
+          "following_count": 1291,
+          "like_count": 9367,
+          "listed_count": 8,
+          "media_count": 1239,
+          "tweet_count": 5094
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-11T21:17:25.000Z",
+        "description": "Life, and Money. Tesla is our future, and selling options will retire you earlier! Energy, Nuclear, Chips, and AI!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@drivewithcuoc…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@drivewithcuocuo",
+                "start": 0,
+                "url": "https://t.co/bNPPUTO3ka"
+              }
+            ]
+          }
+        },
+        "id": "1855508167",
+        "is_identity_verified": false,
+        "location": "Colorado, USA",
+        "most_recent_tweet_id": "2110839180368789872",
+        "name": "TeslaFan Colorado",
+        "pinned_tweet_id": "2109845548337660245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1855508167/1791156063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106887052633812992/GzBWF4wR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5063,
+          "following_count": 4106,
+          "like_count": 9692,
+          "listed_count": 18,
+          "media_count": 3713,
+          "tweet_count": 33621
+        },
+        "url": "https://t.co/bNPPUTO3ka",
+        "username": "Simoncuocuo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2130129180016988292",
+    "created_at": "2026-12-08T02:35:47.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T03:35:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130129180016988292"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tevtevtevin/st…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/tevtevtevin/status/2130091342835708348",
+          "start": 12,
+          "url": "https://t.co/tPe5Idozv5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130129180016988292",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130091342835708348",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "特斯拉神了锁扣都能断😅 https://t.co/tPe5Idozv5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130091337089474561",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-ayQ5a4AEKant.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130091337081098240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-ayQ3bEAAIluc.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130091337093718017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-ayQ6boAEX5Ut.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2130129180016988292",
+        "created_at": "2026-12-08T02:35:47.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130129180016988292"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tevtevtevin/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/tevtevtevin/status/2130091342835708348",
+              "start": 12,
+              "url": "https://t.co/tPe5Idozv5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130129180016988292",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130091342835708348",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "特斯拉神了锁扣都能断😅 https://t.co/tPe5Idozv5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130091337089474561",
+            "3_2130091337081098240",
+            "3_2130091337093718017"
+          ]
+        },
+        "author_id": "1511952140607971329",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130091342835708348",
+        "created_at": "2026-12-08T00:05:25.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130091342835708348"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5cSpXcANop",
+              "end": 87,
+              "expanded_url": "https://x.com/TevTevTevin/status/2130091342835708348/photo/1",
+              "media_key": "3_2130091337089474561",
+              "start": 64,
+              "url": "https://t.co/5cSpXcANop"
+            },
+            {
+              "display_url": "pic.x.com/5cSpXcANop",
+              "end": 87,
+              "expanded_url": "https://x.com/TevTevTevin/status/2130091342835708348/photo/2",
+              "media_key": "3_2130091337081098240",
+              "start": 64,
+              "url": "https://t.co/5cSpXcANop"
+            },
+            {
+              "display_url": "pic.x.com/5cSpXcANop",
+              "end": 87,
+              "expanded_url": "https://x.com/TevTevTevin/status/2130091342835708348/photo/3",
+              "media_key": "3_2130091337093718017",
+              "start": 64,
+              "url": "https://t.co/5cSpXcANop"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130091342835708348",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130091337089474561"
+          },
+          {
+            "media_key": "3_2130091337081098240"
+          },
+          {
+            "media_key": "3_2130091337093718017"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 26038,
+          "like_count": 233,
+          "quote_count": 9,
+          "reply_count": 88,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "My frunk just flew open mid drive and destroyed my windshield 😭 https://t.co/5cSpXcANop"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130129180016988292",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1381,
+          "like_count": 9441,
+          "listed_count": 8,
+          "media_count": 1582,
+          "tweet_count": 6445
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-07T06:21:13.000Z",
+        "description": "The best answer to anger is silence 👁️👁️ \n⚓️ USN ⚓️ → 🌎Tesla🔋\nForever #LongTSLA #LongSPCX📈",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 79,
+                "start": 70,
+                "tag": "LongTSLA"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "tag": "LongSPCX"
+              }
+            ]
+          }
+        },
+        "id": "1511952140607971329",
+        "is_identity_verified": true,
+        "location": "Sparks, NV",
+        "most_recent_tweet_id": "2130126775590281322",
+        "name": "Tevin",
+        "pinned_tweet_id": "2126165647164084694",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511952140607971329/1777338249",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012284555672129536/Pcwpp44Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3677,
+          "following_count": 3383,
+          "like_count": 183985,
+          "listed_count": 17,
+          "media_count": 12115,
+          "tweet_count": 53503
+        },
+        "url": "",
+        "username": "TevTevTevin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

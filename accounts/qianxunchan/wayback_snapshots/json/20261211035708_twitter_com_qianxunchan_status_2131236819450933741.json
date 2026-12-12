@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131236815734702080"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2131218121273057380",
+    "created_at": "2026-12-11T03:57:08.000Z",
+    "display_text_range": [
+      17,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T04:57:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131236819450933741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1511574513967722505",
+          "start": 0,
+          "username": "_Genshin_Ganyu_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AeDUXRU3nZ",
+          "end": 65,
+          "expanded_url": "https://x.com/qianxunchan/status/2131236819450933741/photo/1",
+          "media_key": "3_2131236815734702080",
+          "start": 42,
+          "url": "https://t.co/AeDUXRU3nZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131236819450933741",
+    "in_reply_to_user_id": "1511574513967722505",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131236815734702080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131218121273057380",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@_Genshin_Ganyu_ 我猜你的手指也和我一样🥹\n宝子你是不是很焦虑啊🥺 https://t.co/AeDUXRU3nZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1595,
+        "media_key": "3_2131236815734702080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZOsl5YaAAAtfgI.jpg",
+        "width": 2236
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2131218111433191424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZOblKbasAAuyQ4.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131236815734702080"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2131218121273057380",
+        "created_at": "2026-12-11T03:57:08.000Z",
+        "display_text_range": [
+          17,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T04:57:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131236819450933741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1511574513967722505",
+              "start": 0,
+              "username": "_Genshin_Ganyu_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AeDUXRU3nZ",
+              "end": 65,
+              "expanded_url": "https://x.com/qianxunchan/status/2131236819450933741/photo/1",
+              "media_key": "3_2131236815734702080",
+              "start": 42,
+              "url": "https://t.co/AeDUXRU3nZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131236819450933741",
+        "in_reply_to_user_id": "1511574513967722505",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131236815734702080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131218121273057380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@_Genshin_Ganyu_ 我猜你的手指也和我一样🥹\n宝子你是不是很焦虑啊🥺 https://t.co/AeDUXRU3nZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131218111433191424"
+          ]
+        },
+        "author_id": "1511574513967722505",
+        "conversation_id": "2131218121273057380",
+        "created_at": "2026-12-11T02:42:50.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:42:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131218121273057380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Uw1oFTAcgq",
+              "end": 29,
+              "expanded_url": "https://x.com/_Genshin_Ganyu_/status/2131218121273057380/photo/1",
+              "media_key": "3_2131218111433191424",
+              "start": 6,
+              "url": "https://t.co/Uw1oFTAcgq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131218121273057380",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131218111433191424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 695,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "被赎回来了 https://t.co/Uw1oFTAcgq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2131236819450933741",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2825,
+          "following_count": 1395,
+          "like_count": 9460,
+          "listed_count": 8,
+          "media_count": 1604,
+          "tweet_count": 6509
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-06T05:20:31.000Z",
+        "description": "我不是男娘推主 ｜ 联系请 i@ganyu.rocks\n椰羊老师  | AI降临派  | 神职代行: @xm4p9n",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 51,
+                "username": "xm4p9n"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ganyu.rocks",
+                "end": 23,
+                "expanded_url": "http://ganyu.rocks",
+                "start": 0,
+                "url": "https://t.co/aXUuApycSp"
+              }
+            ]
+          }
+        },
+        "id": "1511574513967722505",
+        "is_identity_verified": false,
+        "location": "我於萬物之中",
+        "most_recent_tweet_id": "2131228228140634484",
+        "name": "研究员王小美🥥🐑",
+        "pinned_tweet_id": "2119501960437219612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511574513967722505/1795557759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117762432122974208/FTszDWvR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5309,
+          "following_count": 1918,
+          "like_count": 8121,
+          "listed_count": 11,
+          "media_count": 557,
+          "tweet_count": 3721
+        },
+        "url": "https://t.co/aXUuApycSp",
+        "username": "_Genshin_Ganyu_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

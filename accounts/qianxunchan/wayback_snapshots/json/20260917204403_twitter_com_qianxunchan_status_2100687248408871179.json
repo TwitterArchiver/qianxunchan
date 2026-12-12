@@ -1,0 +1,397 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2100624647524176100",
+    "created_at": "2026-09-17T20:44:03.000Z",
+    "display_text_range": [
+      11,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T21:44:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2100687248408871179"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1282893311573766145",
+          "start": 0,
+          "username": "9moX20076"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100687248408871179",
+    "in_reply_to_user_id": "1282893311573766145",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100624647524176100",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@9moX20076 我和我亲戚广东人不吃辣椒，他们开的早餐店自己做的辣椒酱都是去菜市场吧所有红色的辣椒买回来然后做成辣椒酱，完全不管辣度和辣椒品种，因为根本不吃辣😭我有一次去他们店里面吃早餐被辣椒酱殴打了嘴巴以至于我有ptsd不喜欢吃早餐店的辣椒酱😭😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2100624612061249537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSbq9IBagAEaf3u.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4080,
+        "media_key": "3_2100624631896113155",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSbq-R6agAMp_vn.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2100624647524176100",
+        "created_at": "2026-09-17T20:44:03.000Z",
+        "display_text_range": [
+          11,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T21:44:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2100687248408871179"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1282893311573766145",
+              "start": 0,
+              "username": "9moX20076"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100687248408871179",
+        "in_reply_to_user_id": "1282893311573766145",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100624647524176100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@9moX20076 我和我亲戚广东人不吃辣椒，他们开的早餐店自己做的辣椒酱都是去菜市场吧所有红色的辣椒买回来然后做成辣椒酱，完全不管辣度和辣椒品种，因为根本不吃辣😭我有一次去他们店里面吃早餐被辣椒酱殴打了嘴巴以至于我有ptsd不喜欢吃早餐店的辣椒酱😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100624612061249537",
+            "3_2100624631896113155"
+          ]
+        },
+        "author_id": "1282893311573766145",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "GPS & Maps",
+              "id": "1037076248877395968",
+              "name": "GPS and maps"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity includes all conversations about travel and vacation.",
+              "id": "839161975712067584",
+              "name": "Travel Actions"
+            }
+          }
+        ],
+        "conversation_id": "2100624647524176100",
+        "created_at": "2026-09-17T16:35:18.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T17:35:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100624647524176100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/psCiEAGzoE",
+              "end": 79,
+              "expanded_url": "https://x.com/9moX20076/status/2100624647524176100/photo/1",
+              "media_key": "3_2100624612061249537",
+              "start": 56,
+              "url": "https://t.co/psCiEAGzoE"
+            },
+            {
+              "display_url": "pic.x.com/psCiEAGzoE",
+              "end": 79,
+              "expanded_url": "https://x.com/9moX20076/status/2100624647524176100/photo/1",
+              "media_key": "3_2100624631896113155",
+              "start": 56,
+              "url": "https://t.co/psCiEAGzoE"
+            },
+            {
+              "display_url": "x.com/wyang6636/stat…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/wyang6636/status/2100463003267371485",
+              "start": 80,
+              "url": "https://t.co/Lli8inuuul"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100624647524176100",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2100624612061249537"
+          },
+          {
+            "media_key": "3_2100624631896113155"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1436,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100463003267371485",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "嘘。\n全部辛い\n\n広州でデリバリー頼むとかに、ガチでピリ辛にしてくれって頼んだのにクソ辛いソースぶち込んできた https://t.co/psCiEAGzoE https://t.co/Lli8inuuul"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2100687248408871179",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2690,
+          "following_count": 1255,
+          "like_count": 9266,
+          "listed_count": 9,
+          "media_count": 1175,
+          "tweet_count": 4719
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-14T04:23:07.000Z",
+        "description": "東京で爆誕した日中ハーフ/関西某無名大学在学中/🇯🇵JLPT N1/🇨🇳HSK 6級/Python/サブ→@X_CNJP\n趣味は旅行とガジェットだけど結構いろいろかじってる",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 53,
+                "username": "X_CNJP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kinketu.com",
+                "end": 23,
+                "expanded_url": "http://kinketu.com",
+                "start": 0,
+                "url": "https://t.co/fDaBBVNXdz"
+              }
+            ]
+          }
+        },
+        "id": "1282893311573766145",
+        "is_identity_verified": false,
+        "location": "イワシ　むれで　いきる　さかな\n",
+        "most_recent_tweet_id": "2100686723235868714",
+        "name": "Kia",
+        "pinned_tweet_id": "1958453872277717471",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1282893311573766145/1737174338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884466026773180416/T92tL03V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6973,
+          "following_count": 7115,
+          "like_count": 110727,
+          "listed_count": 32,
+          "media_count": 12873,
+          "tweet_count": 100248
+        },
+        "url": "https://t.co/fDaBBVNXdz",
+        "username": "9moX20076",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2119312760827994613",
+    "created_at": "2026-11-08T23:21:39.000Z",
+    "display_text_range": [
+      24,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T00:21:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119571077911499254"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1555884687964327936",
+          "start": 0,
+          "username": "hackdeacon"
+        },
+        {
+          "end": 23,
+          "id": "2067675948074582016",
+          "start": 12,
+          "username": "johnternus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119571077911499254",
+    "in_reply_to_user_id": "1555884687964327936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119312760827994613",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hackdeacon @johnternus 牛逼，最好用的键给整没了😅我摸黑找东西还得点屏幕打开手电筒，和特斯拉逻辑一样傻逼😅😅😅😅"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1123,
+        "media_key": "3_2119312434926354432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlPblPagAA7xbS.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1764,
+        "media_key": "3_2119312458431303680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWlPc8zbkAAGrQH.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2119312760827994613",
+        "created_at": "2026-11-08T23:21:39.000Z",
+        "display_text_range": [
+          24,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T00:21:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119571077911499254"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1555884687964327936",
+              "start": 0,
+              "username": "hackdeacon"
+            },
+            {
+              "end": 23,
+              "id": "2067675948074582016",
+              "start": 12,
+              "username": "johnternus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119571077911499254",
+        "in_reply_to_user_id": "1555884687964327936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119312760827994613",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hackdeacon @johnternus 牛逼，最好用的键给整没了😅我摸黑找东西还得点屏幕打开手电筒，和特斯拉逻辑一样傻逼😅😅😅😅"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119312434926354432",
+            "3_2119312458431303680"
+          ]
+        },
+        "author_id": "1555884687964327936",
+        "conversation_id": "2119312760827994613",
+        "created_at": "2026-11-08T06:15:11.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T07:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119312760827994613"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2067675948074582016",
+              "start": 1,
+              "username": "johnternus"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OIKpkWS5mp",
+              "end": 50,
+              "expanded_url": "https://x.com/hackdeacon/status/2119312760827994613/photo/1",
+              "media_key": "3_2119312434926354432",
+              "start": 27,
+              "url": "https://t.co/OIKpkWS5mp"
+            },
+            {
+              "display_url": "pic.x.com/OIKpkWS5mp",
+              "end": 50,
+              "expanded_url": "https://x.com/hackdeacon/status/2119312760827994613/photo/1",
+              "media_key": "3_2119312458431303680",
+              "start": 27,
+              "url": "https://t.co/OIKpkWS5mp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119312760827994613",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119312434926354432"
+          },
+          {
+            "media_key": "3_2119312458431303680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1370,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": ".@johnternus  哥你做的啥？认真的？？？ https://t.co/OIKpkWS5mp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2119571077911499254",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2795,
+          "following_count": 1352,
+          "like_count": 9527,
+          "listed_count": 8,
+          "media_count": 1377,
+          "tweet_count": 5724
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-06T11:53:21.000Z",
+        "description": "𝑨𝒕𝒕𝒆𝒏𝒕𝒊𝒐𝒏 𝒊𝒔 𝑨𝒍𝒍 𝒀𝒐𝒖 𝑵𝒆𝒆𝒅",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hackdeacon.cn",
+                "end": 23,
+                "expanded_url": "https://hackdeacon.cn",
+                "start": 0,
+                "url": "https://t.co/z3qbwf2gU1"
+              }
+            ]
+          }
+        },
+        "id": "1555884687964327936",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2119570133727547439",
+        "name": "黑衣执事",
+        "pinned_tweet_id": "2116823043515527370",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1555884687964327936/1746430136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919292411702099968/b2_Ji-F5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10578,
+          "following_count": 10390,
+          "like_count": 30693,
+          "listed_count": 2,
+          "media_count": 1545,
+          "tweet_count": 13412
+        },
+        "url": "https://t.co/z3qbwf2gU1",
+        "username": "hackdeacon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_bigger.png",
+          "description": "Apple",
+          "url": "https://twitter.com/Apple",
+          "user_id": [
+            "380749300"
+          ]
+        },
+        "created_at": "2026-06-18T18:28:56.000Z",
+        "description": " CEO",
+        "id": "2067675948074582016",
+        "is_identity_verified": false,
+        "location": "Cupertino",
+        "most_recent_tweet_id": "2118770565100265570",
+        "name": "John Ternus",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067675948074582016/1793207183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115490369572048896/p_THxEXx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099467,
+          "following_count": 3,
+          "like_count": 0,
+          "listed_count": 1399,
+          "media_count": 14,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "johnternus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2128801259755024508",
+    "created_at": "2026-12-05T03:22:15.000Z",
+    "display_text_range": [
+      10,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:22:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129053711825789085"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1465701247021838341",
+          "start": 0,
+          "username": "show5560"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129053711825789085",
+    "in_reply_to_user_id": "1465701247021838341",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128801259755024508",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@show5560 如果是我真穷我会磕几个头然后拿一个我想要的倒出来地上一点点然后带走"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2564,
+        "media_key": "3_2128801236170485760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsFcgdasAAWatI.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2528,
+        "media_key": "3_2128801243535683584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsFc75asAAUBeH.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2614,
+        "media_key": "3_2128801250804445185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYsFdW-bMAEdpJg.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2128801259755024508",
+        "created_at": "2026-12-05T03:22:15.000Z",
+        "display_text_range": [
+          10,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:22:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129053711825789085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129053711825789085",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128801259755024508",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 如果是我真穷我会磕几个头然后拿一个我想要的倒出来地上一点点然后带走"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128801236170485760",
+            "3_2128801243535683584",
+            "3_2128801250804445185"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2128801259755024508",
+        "created_at": "2026-12-04T10:39:06.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:39:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128801259755024508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/p5Nxg3BWQV",
+              "end": 102,
+              "expanded_url": "https://x.com/show5560/status/2128801259755024508/photo/1",
+              "media_key": "3_2128801236170485760",
+              "start": 79,
+              "url": "https://t.co/p5Nxg3BWQV"
+            },
+            {
+              "display_url": "pic.x.com/p5Nxg3BWQV",
+              "end": 102,
+              "expanded_url": "https://x.com/show5560/status/2128801259755024508/photo/2",
+              "media_key": "3_2128801243535683584",
+              "start": 79,
+              "url": "https://t.co/p5Nxg3BWQV"
+            },
+            {
+              "display_url": "pic.x.com/p5Nxg3BWQV",
+              "end": 102,
+              "expanded_url": "https://x.com/show5560/status/2128801259755024508/photo/3",
+              "media_key": "3_2128801250804445185",
+              "start": 79,
+              "url": "https://t.co/p5Nxg3BWQV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128801259755024508",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128801236170485760"
+          },
+          {
+            "media_key": "3_2128801243535683584"
+          },
+          {
+            "media_key": "3_2128801250804445185"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1921,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这些人是伪人来的吧？\n真的很难崩.....偷吃贡品来的....\n真就是一点同情心都没有人，甚至都要昧着良心去捡走🥺\n况且你捡走就捡走，发网上是在炫耀什么吗？ https://t.co/p5Nxg3BWQV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129053711825789085",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2804,
+          "following_count": 1380,
+          "like_count": 9423,
+          "listed_count": 8,
+          "media_count": 1559,
+          "tweet_count": 6352
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129053145766519009",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11206,
+          "following_count": 1720,
+          "like_count": 42017,
+          "listed_count": 20,
+          "media_count": 5938,
+          "tweet_count": 20961
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

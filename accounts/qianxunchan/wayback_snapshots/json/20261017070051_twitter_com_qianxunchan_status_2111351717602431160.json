@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2111325932627832972",
+    "created_at": "2026-10-17T07:00:51.000Z",
+    "display_text_range": [
+      29,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T08:00:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111351717602431160"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1814290493418901504",
+          "start": 0,
+          "username": "Sixtimenight"
+        },
+        {
+          "end": 28,
+          "id": "1573704119516176384",
+          "start": 14,
+          "username": "SnozakiSakura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111351717602431160",
+    "in_reply_to_user_id": "1814290493418901504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111327386809835892",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sixtimenight @SnozakiSakura 没事交流 220 算低压🤭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2111325932627832972",
+        "created_at": "2026-10-17T07:00:51.000Z",
+        "display_text_range": [
+          29,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:00:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111351717602431160"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1814290493418901504",
+              "start": 0,
+              "username": "Sixtimenight"
+            },
+            {
+              "end": 28,
+              "id": "1573704119516176384",
+              "start": 14,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111351717602431160",
+        "in_reply_to_user_id": "1814290493418901504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111327386809835892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sixtimenight @SnozakiSakura 没事交流 220 算低压🤭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1814290493418901504",
+        "conversation_id": "2111325932627832972",
+        "created_at": "2026-10-17T05:24:10.000Z",
+        "display_text_range": [
+          15,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T06:24:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111327386809835892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1573704119516176384",
+              "start": 0,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111327386809835892",
+        "in_reply_to_user_id": "1573704119516176384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111325932627832972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnozakiSakura 不会，木头绝缘，而且这种灯泡本身电压就不大"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2111351717602431160",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 1296,
+          "like_count": 9394,
+          "listed_count": 8,
+          "media_count": 1241,
+          "tweet_count": 5128
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-19T13:25:56.000Z",
+        "description": "06年大四211大学生/独立学者美少年/独立解决孙宇晨奖问题/币圈和AI/水仙理论\n社群：https://t.co/APuewXopzH\n128元GPT代充：https://t.co/AQFaA46oQx",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+iOYMnTsXP_1iO…",
+                "end": 68,
+                "expanded_url": "https://t.me/+iOYMnTsXP_1iOGZl",
+                "start": 45,
+                "url": "https://t.co/APuewXopzH"
+              },
+              {
+                "display_url": "bitneko.cc/?invite=M4UCLN…",
+                "end": 102,
+                "expanded_url": "https://bitneko.cc/?invite=M4UCLNYE",
+                "start": 79,
+                "url": "https://t.co/AQFaA46oQx"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Arthurknight",
+                "end": 23,
+                "expanded_url": "http://t.me/Arthurknight",
+                "start": 0,
+                "url": "https://t.co/KYJB0WoUU4"
+              }
+            ]
+          }
+        },
+        "id": "1814290493418901504",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2111350606036398511",
+        "name": "六时夜",
+        "pinned_tweet_id": "2109619311501562218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1814290493418901504/1788610144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108417687676506112/Azjz_eNO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3701,
+          "following_count": 1063,
+          "like_count": 14219,
+          "listed_count": 7,
+          "media_count": 280,
+          "tweet_count": 9768
+        },
+        "url": "https://t.co/KYJB0WoUU4",
+        "username": "Sixtimenight",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T16:01:21.000Z",
+        "description": "私は地雷系女の子です～🌸 | She/Her | 分享段子和有趣的故事 ｜Living today with the hope that tomorrow will be a little better🩷💙| 邮箱 ame@amesaku.cc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amesaku.cc",
+                "end": 23,
+                "expanded_url": "http://amesaku.cc",
+                "start": 0,
+                "url": "https://t.co/H1Gt3MUVE5"
+              }
+            ]
+          }
+        },
+        "id": "1573704119516176384",
+        "is_identity_verified": false,
+        "location": "魔女岛",
+        "most_recent_tweet_id": "2111344945512714638",
+        "name": "草莓泡芙🍀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573704119516176384/1664107354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097264541671542784/gDDAaJwQ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101259,
+          "following_count": 3286,
+          "like_count": 9386,
+          "listed_count": 208,
+          "media_count": 1224,
+          "tweet_count": 6571
+        },
+        "url": "https://t.co/H1Gt3MUVE5",
+        "username": "SnozakiSakura",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

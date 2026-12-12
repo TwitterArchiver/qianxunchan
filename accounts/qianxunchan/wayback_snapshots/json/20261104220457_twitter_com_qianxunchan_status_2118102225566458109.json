@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2118102225566458109",
+    "created_at": "2026-11-04T22:04:57.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T23:03:30.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118101860003533185",
+      "2118102225566458109"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 107,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2118090951726153832",
+          "start": 84,
+          "url": "https://t.co/PgPkewJoQH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118102225566458109",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118090951726153832",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小时候以为只要练大肌肉就没人敢强奸我了🥹\n长大后发现该强奸就强奸😭\n\n我不告了，我不告了还不行吗😭\n别强奸我，别强奸我求你了\n请收起你的肉棒🥺\n我发誓我真不告了😭😭😭 https://t.co/PgPkewJoQH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 334,
+        "media_key": "16_2118090932134481920",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWT4ewvaEAAjq29.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWT4ewvaEAAjq29.mp4"
+          }
+        ],
+        "width": 250
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118101860003533185",
+        "created_at": "2026-11-04T22:03:30.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:03:30.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118101860003533185",
+          "2118102225566458109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 98,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2118090951726153832",
+              "start": 75,
+              "url": "https://t.co/PgPkewJoQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118101860003533185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118090951726153832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小时候以为只要练大肌肉就没人敢强奸我了🥹\n长大后发现该强奸就强奸😭\n\n我不告了，我不告了还不行吗😭\n别强奸我，别强奸我求你了\n我发誓我真不告了😭😭😭 https://t.co/PgPkewJoQH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118102225566458109",
+        "created_at": "2026-11-04T22:04:57.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:03:30.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118101860003533185",
+          "2118102225566458109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 107,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2118090951726153832",
+              "start": 84,
+              "url": "https://t.co/PgPkewJoQH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118102225566458109",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118090951726153832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小时候以为只要练大肌肉就没人敢强奸我了🥹\n长大后发现该强奸就强奸😭\n\n我不告了，我不告了还不行吗😭\n别强奸我，别强奸我求你了\n请收起你的肉棒🥺\n我发誓我真不告了😭😭😭 https://t.co/PgPkewJoQH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2118090932134481920"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118090951726153832",
+        "created_at": "2026-11-04T21:20:09.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:19:04.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118090676571394374",
+          "2118090951726153832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aKLO0smr59",
+              "end": 82,
+              "expanded_url": "https://x.com/qianxunchan/status/2118090951726153832/photo/1",
+              "media_key": "16_2118090932134481920",
+              "start": 59,
+              "url": "https://t.co/aKLO0smr59"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118090951726153832",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2118090932134481920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 47,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没出家门口被父母强奸\n去了学校被同学强奸\n学校出社会被社会强奸\n这就是杯子的赎罪之路吗😭\n（以上只有一个强奸是真的） https://t.co/aKLO0smr59"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2118102225566458109",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1334,
+          "like_count": 9501,
+          "listed_count": 8,
+          "media_count": 1361,
+          "tweet_count": 5620
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

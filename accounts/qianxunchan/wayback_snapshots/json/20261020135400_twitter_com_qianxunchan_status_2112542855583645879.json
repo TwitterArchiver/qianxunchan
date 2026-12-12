@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2112540450104221726",
+    "created_at": "2026-10-20T13:54:00.000Z",
+    "display_text_range": [
+      28,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:54:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112542855583645879"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2035668415231492096",
+          "start": 0,
+          "username": "iityann19462957"
+        },
+        {
+          "end": 27,
+          "id": "897749985361444866",
+          "start": 17,
+          "username": "woaishuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112542855583645879",
+    "in_reply_to_user_id": "2035668415231492096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112540450104221726",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iityann19462957 @woaishuji 地址漏了😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112540427756924929",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFAU4oacAELBOK.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2112540427727638528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFAU4hbkAAP36T.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2112540450104221726",
+        "created_at": "2026-10-20T13:54:00.000Z",
+        "display_text_range": [
+          28,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112542855583645879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2035668415231492096",
+              "start": 0,
+              "username": "iityann19462957"
+            },
+            {
+              "end": 27,
+              "id": "897749985361444866",
+              "start": 17,
+              "username": "woaishuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112542855583645879",
+        "in_reply_to_user_id": "2035668415231492096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112540450104221726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iityann19462957 @woaishuji 地址漏了😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112540427756924929",
+            "3_2112540427727638528"
+          ]
+        },
+        "author_id": "2035668415231492096",
+        "conversation_id": "2112540450104221726",
+        "created_at": "2026-10-20T13:44:27.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112540450104221726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "897749985361444866",
+              "start": 2,
+              "username": "woaishuji"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/06iUAeBjot",
+              "end": 54,
+              "expanded_url": "https://x.com/iityann19462957/status/2112540450104221726/photo/1",
+              "media_key": "3_2112540427756924929",
+              "start": 31,
+              "url": "https://t.co/06iUAeBjot"
+            },
+            {
+              "display_url": "pic.x.com/06iUAeBjot",
+              "end": 54,
+              "expanded_url": "https://x.com/iityann19462957/status/2112540450104221726/photo/1",
+              "media_key": "3_2112540427727638528",
+              "start": 31,
+              "url": "https://t.co/06iUAeBjot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112540450104221726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112540427756924929"
+          },
+          {
+            "media_key": "3_2112540427727638528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "謝謝@woaishuji 姐姐給一醬買的絲襪喵🐱🍥🏳️‍⚧️ https://t.co/06iUAeBjot"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2112542855583645879",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2734,
+          "following_count": 1299,
+          "like_count": 9416,
+          "listed_count": 8,
+          "media_count": 1250,
+          "tweet_count": 5180
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-22T10:42:53.000Z",
+        "description": "日常\nHRT經歷：2026/5/6～/12（國補+螺內酯）\n2026/10/11～今（凝膠（非自制+國色）\n情感碎碎念\n黃推（？）\n負面情緒注意⚠️ 😾😿\n中焦重抑\n#NSFW原創\n官方：@mapo_q\n最好的閨蜜：@bbfpsking\n最好的妹妹：@Yuki_Mo_77\n姐姐❤️：@nekotanko_shiro",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 90,
+                "start": 83,
+                "tag": "NSFW原創"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 101,
+                "start": 94,
+                "username": "mapo_q"
+              },
+              {
+                "end": 118,
+                "start": 108,
+                "username": "bbfpsking"
+              },
+              {
+                "end": 136,
+                "start": 125,
+                "username": "Yuki_Mo_77"
+              },
+              {
+                "end": 158,
+                "start": 142,
+                "username": "nekotanko_shiro"
+              }
+            ]
+          }
+        },
+        "id": "2035668415231492096",
+        "is_identity_verified": false,
+        "location": "機廳/音樂排練室",
+        "most_recent_tweet_id": "2112540450104221726",
+        "name": "しろちゃんのいいちゃん🍥🏳️‍⚧️🇹🇼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035668415231492096/1792040673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055329903961366529/9MXwtaFT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 1247,
+          "like_count": 5295,
+          "listed_count": 3,
+          "media_count": 361,
+          "tweet_count": 5687
+        },
+        "url": "",
+        "username": "iityann19462957",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-16T09:20:50.000Z",
+        "description": "",
+        "id": "897749985361444866",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112539870694695217",
+        "name": "文学少女安德烈",
+        "pinned_tweet_id": "1862810120075583938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/897749985361444866/1615129977",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004417757199130624/fcknZsxJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1818,
+          "following_count": 2072,
+          "like_count": 537821,
+          "listed_count": 10,
+          "media_count": 3126,
+          "tweet_count": 18500
+        },
+        "url": "",
+        "username": "woaishuji",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

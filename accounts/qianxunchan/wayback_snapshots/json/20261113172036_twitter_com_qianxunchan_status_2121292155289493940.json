@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2120818896412499986",
+    "created_at": "2026-11-13T17:20:36.000Z",
+    "display_text_range": [
+      12,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T18:20:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121292155289493940"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "620632841",
+          "start": 0,
+          "username": "nytchinese"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121292155289493940",
+    "in_reply_to_user_id": "620632841",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120818896412499986",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nytchinese 你还不如写：老黄黄皮肤飞机打多了然后把公司里面人全部屮飞才混到了ceo😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2120818896412499986",
+        "created_at": "2026-11-13T17:20:36.000Z",
+        "display_text_range": [
+          12,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:20:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121292155289493940"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "620632841",
+              "start": 0,
+              "username": "nytchinese"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121292155289493940",
+        "in_reply_to_user_id": "620632841",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120818896412499986",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nytchinese 你还不如写：老黄黄皮肤飞机打多了然后把公司里面人全部屮飞才混到了ceo😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "620632841",
+        "conversation_id": "2120818896412499986",
+        "created_at": "2026-11-12T10:00:02.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120818896412499986"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "观点"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120818896412499986",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 3,
+                "start": 0,
+                "tag": "观点"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "cn.nytimes.com/opinion/202611…",
+                "end": 175,
+                "expanded_url": "https://cn.nytimes.com/opinion/20261112/jensen-huang-leather-jacket/?utm_source=tw-nytimeschinese&utm_medium=social&utm_campaign=cur",
+                "start": 152,
+                "url": "https://t.co/XoU4F8WsdS"
+              }
+            ]
+          },
+          "text": "#观点 黄仁勋令皮夹克爱好者蒙羞。一个亿万富豪装扮成叛逆者已足够令人恼火，黄仁勋竟然厚着脸皮把我们引以为傲的标志性装束变成了他的招牌。一个男人的肉体过失不应玷污我们的第二层皮肤。如今我们中年皮夹克爱好者还要被迫反思：身上这层盔甲是否反而让他成了猎物？昂贵的皮夹克难道如今成了中年男人落入美人计圈套的标志？https://t.co/XoU4F8WsdS"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 605,
+          "impression_count": 1065036,
+          "like_count": 616,
+          "quote_count": 723,
+          "reply_count": 2324,
+          "retweet_count": 106
+        },
+        "reply_settings": "everyone",
+        "text": "#观点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2121292155289493940",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2795,
+          "following_count": 1356,
+          "like_count": 9545,
+          "listed_count": 8,
+          "media_count": 1407,
+          "tweet_count": 5834
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-28T04:25:01.000Z",
+        "description": "纽约时报中文网官方X帐号。Official X Account of The New York Times Chinese Website.\niPhone & iPad app: https://t.co/4xsXrUyRd3\nAndroid app: https://t.co/EIR0vUtau8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "apple.co/2aLBQZl",
+                "end": 113,
+                "expanded_url": "http://apple.co/2aLBQZl",
+                "start": 90,
+                "url": "https://t.co/4xsXrUyRd3"
+              },
+              {
+                "display_url": "bit.ly/2qbAFH4",
+                "end": 150,
+                "expanded_url": "http://bit.ly/2qbAFH4",
+                "start": 127,
+                "url": "https://t.co/EIR0vUtau8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cn.nytimes.com",
+                "end": 23,
+                "expanded_url": "http://cn.nytimes.com",
+                "start": 0,
+                "url": "https://t.co/9nVAbXhNE6"
+              }
+            ]
+          }
+        },
+        "id": "620632841",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121181279823819238",
+        "name": "纽约时报中文网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/620632841/1398676021",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/963709224466374656/W7eiSwd9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3809578,
+          "following_count": 368,
+          "like_count": 1098,
+          "listed_count": 9323,
+          "media_count": 12927,
+          "tweet_count": 75501
+        },
+        "url": "https://t.co/9nVAbXhNE6",
+        "username": "nytchinese",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

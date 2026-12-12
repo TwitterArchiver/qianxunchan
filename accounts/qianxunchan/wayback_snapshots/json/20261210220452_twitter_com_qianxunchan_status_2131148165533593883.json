@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131148161792270336"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2131141386363945038",
+    "created_at": "2026-12-10T22:04:52.000Z",
+    "display_text_range": [
+      11,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T23:04:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131148165533593883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1946799807366082560",
+          "start": 0,
+          "username": "LeavesMao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HVgMsKNdSE",
+          "end": 109,
+          "expanded_url": "https://x.com/qianxunchan/status/2131148165533593883/photo/1",
+          "media_key": "3_2131148161792270336",
+          "start": 86,
+          "url": "https://t.co/HVgMsKNdSE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131148165533593883",
+    "in_reply_to_user_id": "1946799807366082560",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131148161792270336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131141386363945038",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeavesMao 哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈笑死我了🤭给我老绷家破崩了，我妈送我的玉坠炸飞了、我爷爷送我的子弹自曝了，我奶送我的头发堵下水管了😂 https://t.co/HVgMsKNdSE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 664,
+        "media_key": "3_2131148161792270336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZNb9jta4AAREAd.jpg",
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131148161792270336"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131141386363945038",
+        "created_at": "2026-12-10T22:04:52.000Z",
+        "display_text_range": [
+          11,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T23:04:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131148165533593883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1946799807366082560",
+              "start": 0,
+              "username": "LeavesMao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HVgMsKNdSE",
+              "end": 109,
+              "expanded_url": "https://x.com/qianxunchan/status/2131148165533593883/photo/1",
+              "media_key": "3_2131148161792270336",
+              "start": 86,
+              "url": "https://t.co/HVgMsKNdSE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131148165533593883",
+        "in_reply_to_user_id": "1946799807366082560",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131148161792270336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131141386363945038",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeavesMao 哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈笑死我了🤭给我老绷家破崩了，我妈送我的玉坠炸飞了、我爷爷送我的子弹自曝了，我奶送我的头发堵下水管了😂 https://t.co/HVgMsKNdSE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1946799807366082560",
+        "conversation_id": "2131141386363945038",
+        "created_at": "2026-12-10T21:37:55.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T22:37:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131141386363945038"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131141386363945038",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "某些帖子发帖的人自己看着不想笑吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2131148165533593883",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2825,
+          "following_count": 1395,
+          "like_count": 9459,
+          "listed_count": 8,
+          "media_count": 1600,
+          "tweet_count": 6502
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-20T05:10:28.000Z",
+        "description": "猫猫......叶？微负能预警⚠️\nMtF🏳️‍⚧️ | INFP | Minecraft Server/Plugins/Mods | 不割不磕 | 永远的@SepMiaoFour | 拉面炸虾🍜🍤 | 不想长大..\n🌱欢迎来猫猫叶的小窝一起玩~🌱",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 78,
+                "username": "SepMiaoFour"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "leavesmao.net",
+                "end": 23,
+                "expanded_url": "https://leavesmao.net",
+                "start": 0,
+                "url": "https://t.co/YRU4UHwoT0"
+              }
+            ]
+          }
+        },
+        "id": "1946799807366082560",
+        "is_identity_verified": false,
+        "location": "猫猫叶的小窝",
+        "most_recent_tweet_id": "2131141386363945038",
+        "name": "LeavesMao🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2130931355186081999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946799807366082560/1796795742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100455183029604352/4Ghj5YqV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1342,
+          "following_count": 826,
+          "like_count": 5671,
+          "listed_count": 2,
+          "media_count": 551,
+          "tweet_count": 2459
+        },
+        "url": "https://t.co/YRU4UHwoT0",
+        "username": "LeavesMao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

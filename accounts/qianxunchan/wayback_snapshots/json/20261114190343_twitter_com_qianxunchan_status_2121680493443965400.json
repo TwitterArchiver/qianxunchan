@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121680487123243008"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2121634990312300682",
+    "created_at": "2026-11-14T19:03:43.000Z",
+    "display_text_range": [
+      16,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T20:03:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121680493443965400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1351485882696548357",
+          "start": 0,
+          "username": "OnlyAppleCanDo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oXpQti7XBR",
+          "end": 58,
+          "expanded_url": "https://x.com/qianxunchan/status/2121680493443965400/photo/1",
+          "media_key": "3_2121680487123243008",
+          "start": 35,
+          "url": "https://t.co/oXpQti7XBR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121680493443965400",
+    "in_reply_to_user_id": "1351485882696548357",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121680487123243008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121634990312300682",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OnlyAppleCanDo 前面的车我还以为警车呢🫪充电器😵‍💫 https://t.co/oXpQti7XBR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2121680487123243008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG5KXHb0AA-IL7.jpg",
+        "width": 4096
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121634981307121664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGPxkvagAAqp-d.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121680487123243008"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2121634990312300682",
+        "created_at": "2026-11-14T19:03:43.000Z",
+        "display_text_range": [
+          16,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T20:03:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121680493443965400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1351485882696548357",
+              "start": 0,
+              "username": "OnlyAppleCanDo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oXpQti7XBR",
+              "end": 58,
+              "expanded_url": "https://x.com/qianxunchan/status/2121680493443965400/photo/1",
+              "media_key": "3_2121680487123243008",
+              "start": 35,
+              "url": "https://t.co/oXpQti7XBR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121680493443965400",
+        "in_reply_to_user_id": "1351485882696548357",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121680487123243008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121634990312300682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OnlyAppleCanDo 前面的车我还以为警车呢🫪充电器😵‍💫 https://t.co/oXpQti7XBR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121634981307121664"
+          ]
+        },
+        "author_id": "1351485882696548357",
+        "conversation_id": "2121634990312300682",
+        "created_at": "2026-11-14T16:02:54.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:02:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121634990312300682"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/naZXXgWD7x",
+              "end": 27,
+              "expanded_url": "https://x.com/OnlyAppleCanDo/status/2121634990312300682/photo/1",
+              "media_key": "3_2121634981307121664",
+              "start": 4,
+              "url": "https://t.co/naZXXgWD7x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121634990312300682",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121634981307121664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 108,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "塞塞塞 https://t.co/naZXXgWD7x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2121680493443965400",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2794,
+          "following_count": 1355,
+          "like_count": 9553,
+          "listed_count": 8,
+          "media_count": 1417,
+          "tweet_count": 5860
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-19T11:05:27.000Z",
+        "description": "Microsoft/Google/Apple/Nothing｜玩天際線嗎？｜🐱不要吃我O_0｜在旅游｜可愛得意先係最大本領｜Ⓐ",
+        "id": "1351485882696548357",
+        "is_identity_verified": false,
+        "location": "Honolulu, HI",
+        "most_recent_tweet_id": "2121634990312300682",
+        "name": "meow🐭🍥",
+        "pinned_tweet_id": "2104256125222990075",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1351485882696548357/1764854218",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103087739243819009/8MFsvr-j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1650,
+          "following_count": 1000,
+          "like_count": 59792,
+          "listed_count": 5,
+          "media_count": 2833,
+          "tweet_count": 13799
+        },
+        "url": "",
+        "username": "OnlyAppleCanDo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2126782267553165630",
+    "created_at": "2026-11-28T20:56:20.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:56:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126782267553165630"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2126780260658364704",
+          "start": 14,
+          "url": "https://t.co/8M9iwS2IvD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126782267553165630",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126780260658364704",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大震不用跑小震跑不了….. https://t.co/8M9iwS2IvD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126782267553165630",
+        "created_at": "2026-11-28T20:56:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126782267553165630"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2126780260658364704",
+              "start": 14,
+              "url": "https://t.co/8M9iwS2IvD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126782267553165630",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126780260658364704",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大震不用跑小震跑不了….. https://t.co/8M9iwS2IvD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126735164902715645",
+        "created_at": "2026-11-28T20:48:22.000Z",
+        "display_text_range": [
+          15,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:48:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126780260658364704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1585204178460123138",
+              "start": 0,
+              "username": "sinkingmiser1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126780260658364704",
+        "in_reply_to_user_id": "1585204178460123138",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126735164902715645",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sinkingmiser1 我特么的4点睡我以为楼下黑贵拆我家然后想去拿枪后面觉得是地摇了我就看手机原来是地震了我还以为呢……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n保质期：常温储存约100年\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:傻逼电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2126782267553165630",
+        "name": "绿色杯子千尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1354,
+          "like_count": 9498,
+          "listed_count": 8,
+          "media_count": 1513,
+          "tweet_count": 6178
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-26T09:39:07.000Z",
+        "description": "暴躁电子宠物 21 Bachelor of Fine arts. 𝑪𝒂𝒍𝒊𝒇𝒐𝒓𝒏𝒊𝒂 . 黑名单粉丝列表连坐",
+        "id": "1585204178460123138",
+        "is_identity_verified": false,
+        "location": "🇺🇸",
+        "most_recent_tweet_id": "2126764465710633175",
+        "name": "🥥",
+        "pinned_tweet_id": "2125500093696733552",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1585204178460123138/1795595054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125505709454557184/MRpgeMAQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5891,
+          "following_count": 870,
+          "like_count": 11018,
+          "listed_count": 31,
+          "media_count": 244,
+          "tweet_count": 1245
+        },
+        "url": "",
+        "username": "sinkingmiser1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

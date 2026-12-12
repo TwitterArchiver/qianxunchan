@@ -1,0 +1,610 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2115874399303987580",
+    "created_at": "2026-10-29T21:55:46.000Z",
+    "display_text_range": [
+      12,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T22:55:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115925586409672756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1635390564882579456",
+          "start": 0,
+          "username": "StonkKing4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115925586409672756",
+    "in_reply_to_user_id": "1635390564882579456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "丫的傻逼不是每一个人都更新fsd，第二也不是每一个人都买fsd，jb没能力写文案就问问grok写而不是在这里造谣，世界全是你这种人，真的得倒退 10 年，啥时候你能一句话影响股票你再造谣因为大家觉得你说的都是真的，屁证据没有瞎编，我澄清我也不是护着特斯拉，纯看你没放完证据隔着乱放屁，有空治治你的痔疮，天天漏 气😂"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115874399303987580",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StonkKing4 丫的傻逼不是每一个人都更新fsd，第二也不是每一个人都买fsd，jb没能力写文案就问问grok写而不是在这里造谣，世界全是你这种人，真的得倒退 10"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12933,
+        "height": 1280,
+        "media_key": "13_2115874350817849344",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115874350817849344/img/DRwUH3fqbYNGMZxm.jpg",
+        "public_metrics": {
+          "view_count": 594
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115874350817849344/vid/avc1/320x568/RwLcgAnyVcMKvWnK.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115874350817849344/vid/avc1/480x852/2s--TEH_y-j_6P5F.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115874350817849344/vid/avc1/720x1280/wUgrUnJVLZWwzYnx.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115874350817849344/pl/x5S9d-Ny_2AqQyO-.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2115874399303987580",
+        "created_at": "2026-10-29T21:55:46.000Z",
+        "display_text_range": [
+          12,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T22:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115925586409672756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1635390564882579456",
+              "start": 0,
+              "username": "StonkKing4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115925586409672756",
+        "in_reply_to_user_id": "1635390564882579456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "丫的傻逼不是每一个人都更新fsd，第二也不是每一个人都买fsd，jb没能力写文案就问问grok写而不是在这里造谣，世界全是你这种人，真的得倒退 10 年，啥时候你能一句话影响股票你再造谣因为大家觉得你说的都是真的，屁证据没有瞎编，我澄清我也不是护着特斯拉，纯看你没放完证据隔着乱放屁，有空治治你的痔疮，天天漏 气😂"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115874399303987580",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StonkKing4 丫的傻逼不是每一个人都更新fsd，第二也不是每一个人都买fsd，jb没能力写文案就问问grok写而不是在这里造谣，世界全是你这种人，真的得倒退 10"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115874350817849344"
+          ]
+        },
+        "author_id": "1635390564882579456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Stocks",
+              "id": "847894852779900928",
+              "name": "Stocks & indices"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Stocks",
+              "id": "847894852779900928",
+              "name": "Stocks & indices"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "S&P 500",
+              "id": "864154902926196737",
+              "name": "S&P 500"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of stocks, e.g., $TRX, $QQQ",
+              "id": "166",
+              "name": "Stocks"
+            },
+            "entity": {
+              "id": "1301568510271709184",
+              "name": "$TSLA"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Hybrid and electric vehicles",
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Cheddar",
+              "id": "788929372342263808",
+              "name": "Cheddar"
+            }
+          }
+        ],
+        "conversation_id": "2115874399303987580",
+        "created_at": "2026-10-29T18:32:22.000Z",
+        "display_text_range": [
+          0,
+          257
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T19:32:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115874399303987580"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "TSLA"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GhB7nW7vCO",
+              "end": 281,
+              "expanded_url": "https://x.com/StonkKing4/status/2115874399303987580/video/1",
+              "media_key": "13_2115874350817849344",
+              "start": 258,
+              "url": "https://t.co/GhB7nW7vCO"
+            },
+            {
+              "display_url": "x.com/StonkKing4/sta…",
+              "end": 305,
+              "expanded_url": "https://twitter.com/StonkKing4/status/2115220806569718117",
+              "start": 282,
+              "url": "https://t.co/GDTWE58LqW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115874399303987580",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115874350817849344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1237,
+          "like_count": 64,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115220806569718117",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "$TSLA new model y suddenly veered off road, crashed into pole, erupted in flames 🔥\n\n💀 Where were Tesla advanced safety features, AEB, automatic collision avoidance?\n\n💀 For every \"Tesla FSD saved my family\" claim ... there are more REAL incidents like this 👇 https://t.co/GhB7nW7vCO https://t.co/GDTWE58LqW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2115925586409672756",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2751,
+          "following_count": 1317,
+          "like_count": 9462,
+          "listed_count": 8,
+          "media_count": 1300,
+          "tweet_count": 5395
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-13T21:21:19.000Z",
+        "description": "You're a leaf in the wind. You don't get to decide if you blow east or west. 🌱 sic parvis magna",
+        "id": "1635390564882579456",
+        "is_identity_verified": false,
+        "location": "Wall Street",
+        "most_recent_tweet_id": "2115902789088154054",
+        "name": "Stonk King ((((🌕))))",
+        "pinned_tweet_id": "1780303955811278884",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1635390564882579456/1678743050",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1635392895510523904/kAaubG9w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2338,
+          "following_count": 95,
+          "like_count": 52804,
+          "listed_count": 33,
+          "media_count": 5021,
+          "tweet_count": 10856
+        },
+        "url": "",
+        "username": "StonkKing4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

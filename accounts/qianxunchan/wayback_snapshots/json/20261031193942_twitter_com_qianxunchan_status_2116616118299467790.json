@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2116190269251141642",
+    "created_at": "2026-10-31T19:39:42.000Z",
+    "display_text_range": [
+      29,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T20:39:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116616118299467790"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1900241542323068929",
+          "start": 0,
+          "username": "tsukiha_niko"
+        },
+        {
+          "end": 28,
+          "id": "2078478474021621761",
+          "start": 14,
+          "username": "emerald200511"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116616118299467790",
+    "in_reply_to_user_id": "1900241542323068929",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116190269251141642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tsukiha_niko @emerald200511 我靠这咋拍的啊😭😭😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3276,
+        "media_key": "3_2116190086299852800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV43q-MbIAAw6g1.jpg",
+        "width": 2457
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2116190269251141642",
+        "created_at": "2026-10-31T19:39:42.000Z",
+        "display_text_range": [
+          29,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T20:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116616118299467790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1900241542323068929",
+              "start": 0,
+              "username": "tsukiha_niko"
+            },
+            {
+              "end": 28,
+              "id": "2078478474021621761",
+              "start": 14,
+              "username": "emerald200511"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116616118299467790",
+        "in_reply_to_user_id": "1900241542323068929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116190269251141642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tsukiha_niko @emerald200511 我靠这咋拍的啊😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116190086299852800"
+          ]
+        },
+        "author_id": "1900241542323068929",
+        "conversation_id": "2116190269251141642",
+        "created_at": "2026-10-30T15:27:31.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T16:27:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116190269251141642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gkrfLyMmY1",
+              "end": 37,
+              "expanded_url": "https://x.com/tsukiha_niko/status/2116190269251141642/photo/1",
+              "media_key": "3_2116190086299852800",
+              "start": 14,
+              "url": "https://t.co/gkrfLyMmY1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116190269251141642",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116190086299852800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 2420,
+          "like_count": 253,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "唧唧流清水也是清水博主🥲🥲 https://t.co/gkrfLyMmY1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116616118299467790",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2753,
+          "following_count": 1329,
+          "like_count": 9469,
+          "listed_count": 8,
+          "media_count": 1311,
+          "tweet_count": 5459
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-13T17:45:40.000Z",
+        "description": "昨日の自分を超えたい。 ｜🚪68 聊天图包定制原味OK｜base广州→全球刷新｜大号@cndiode｜大份烧鸡 @CatusAurantius",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "cndiode"
+              },
+              {
+                "end": 71,
+                "start": 56,
+                "username": "CatusAurantius"
+              }
+            ]
+          }
+        },
+        "id": "1900241542323068929",
+        "is_identity_verified": false,
+        "location": "距你 0.6 km",
+        "most_recent_tweet_id": "2116559257894302077",
+        "name": "点解ミウ",
+        "pinned_tweet_id": "2108218770946937183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1900241542323068929/1785059228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1900386840252997633/oanDMz9W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2431,
+          "following_count": 66,
+          "like_count": 1259,
+          "listed_count": 6,
+          "media_count": 35,
+          "tweet_count": 187
+        },
+        "url": "",
+        "username": "tsukiha_niko",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-18T13:55:16.000Z",
+        "description": "167/45kg 不吃糖 北美 女装 🇺🇦🇪🇺🇹🇼\n粉紅遠離 不論雨怎麼打，自由仍是會開花\nAviation/mygo/travel/音游/wows/wot/战雷",
+        "id": "2078478474021621761",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2116584732226166917",
+        "name": "EMERALD🍈",
+        "pinned_tweet_id": "2113610639902126363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078478474021621761/1784430566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110030402635112448/aOhcPIO7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1427,
+          "following_count": 259,
+          "like_count": 1032,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 627
+        },
+        "url": "",
+        "username": "emerald200511",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

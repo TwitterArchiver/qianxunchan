@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2126147488369578207",
+    "created_at": "2026-11-27T17:23:44.000Z",
+    "display_text_range": [
+      14,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:23:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126366374645887007"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2013777336802656256",
+          "start": 0,
+          "username": "motozuke2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126366374645887007",
+    "in_reply_to_user_id": "2013777336802656256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126147488369578207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@motozuke2007 原来我爷打的是芬太尼🫪一个月一次"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126147488369578207",
+        "created_at": "2026-11-27T17:23:44.000Z",
+        "display_text_range": [
+          14,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:23:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126366374645887007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2013777336802656256",
+              "start": 0,
+              "username": "motozuke2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126366374645887007",
+        "in_reply_to_user_id": "2013777336802656256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126147488369578207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@motozuke2007 原来我爷打的是芬太尼🫪一个月一次"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013777336802656256",
+        "conversation_id": "2126147488369578207",
+        "created_at": "2026-11-27T02:53:57.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:53:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126147488369578207"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126147488369578207",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6153,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我爷爷癌症，现在身上贴着5张4.125mg的芬太尼透皮贴，好想要，为什么不给我🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2126366374645887007",
+        "name": "绿色杯子千尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 1353,
+          "like_count": 9496,
+          "listed_count": 8,
+          "media_count": 1503,
+          "tweet_count": 6146
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T00:55:15.000Z",
+        "description": "栗芙的小糖铺🍬开张啦！！！\n雌：韩补，德贴，5倍自制凝胶，庚酸雌二醇\n抗雄：100色\n老婆@Patrick_Cream",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 45,
+                "username": "Patrick_Cream"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 23,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 0,
+                "url": "https://t.co/xpHkeZLPLw"
+              }
+            ]
+          }
+        },
+        "id": "2013777336802656256",
+        "is_identity_verified": false,
+        "location": "山西运城",
+        "most_recent_tweet_id": "2126345230358102166",
+        "name": "栗芙🍥｜糖商🍬",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013777336802656256/1794938619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1370,
+          "following_count": 1161,
+          "like_count": 904,
+          "listed_count": 1,
+          "media_count": 128,
+          "tweet_count": 837
+        },
+        "url": "https://t.co/xpHkeZLPLw",
+        "username": "motozuke2007",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

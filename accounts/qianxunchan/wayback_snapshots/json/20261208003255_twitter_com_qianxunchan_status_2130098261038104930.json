@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130098200111714304"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2130098261038104930",
+    "created_at": "2026-12-08T00:32:55.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T01:32:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130098261038104930"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/WNpPFVFx9u",
+          "end": 49,
+          "expanded_url": "https://x.com/qianxunchan/status/2130098261038104930/video/1",
+          "media_key": "13_2130098200111714304",
+          "start": 26,
+          "url": "https://t.co/WNpPFVFx9u"
+        },
+        {
+          "display_url": "x.com/qianxunchan/st…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/qianxunchan/status/2129343405864181800",
+          "start": 50,
+          "url": "https://t.co/z4RlVmOwv1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130098261038104930",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2130098200111714304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129343405864181800",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "聆听玻璃破碎的声音😭😭😭\n亚马逊送货给我玻璃搞碎了 https://t.co/WNpPFVFx9u https://t.co/z4RlVmOwv1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15690,
+        "height": 1920,
+        "media_key": "13_2130098200111714304",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130098200111714304/img/zUtI-6-fqfkWblsB.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130098200111714304/vid/avc1/1080x1920/CvoIA4jGA-U_hxZ1.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130098200111714304/vid/avc1/480x852/R0XwUMl3Cc5KrmaP.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130098200111714304/pl/is2c5TJYOpfdHMJp.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130098200111714304/vid/avc1/320x568/wVQhdQGbWE_PfRKe.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130098200111714304/vid/avc1/720x1280/MDxg7gat3SufJLoK.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 2868,
+        "media_key": "3_2129343402143858688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYzyiuGbQAAETiX.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130098200111714304"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2130098261038104930",
+        "created_at": "2026-12-08T00:32:55.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:32:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130098261038104930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WNpPFVFx9u",
+              "end": 49,
+              "expanded_url": "https://x.com/qianxunchan/status/2130098261038104930/video/1",
+              "media_key": "13_2130098200111714304",
+              "start": 26,
+              "url": "https://t.co/WNpPFVFx9u"
+            },
+            {
+              "display_url": "x.com/qianxunchan/st…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/qianxunchan/status/2129343405864181800",
+              "start": 50,
+              "url": "https://t.co/z4RlVmOwv1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130098261038104930",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130098200111714304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129343405864181800",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "聆听玻璃破碎的声音😭😭😭\n亚马逊送货给我玻璃搞碎了 https://t.co/WNpPFVFx9u https://t.co/z4RlVmOwv1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129343402143858688"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129343405864181800",
+        "created_at": "2026-12-05T22:33:23.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T23:33:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129343405864181800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gNXnurkwog",
+              "end": 31,
+              "expanded_url": "https://x.com/qianxunchan/status/2129343405864181800/photo/1",
+              "media_key": "3_2129343402143858688",
+              "start": 8,
+              "url": "https://t.co/gNXnurkwog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129343405864181800",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129343402143858688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 591,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买俩当烧杯用🤭 https://t.co/gNXnurkwog"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130098261038104930",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1381,
+          "like_count": 9441,
+          "listed_count": 8,
+          "media_count": 1581,
+          "tweet_count": 6441
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

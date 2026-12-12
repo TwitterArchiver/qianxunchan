@@ -1,0 +1,696 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+          "id": "1557697439489880065",
+          "name": "Travel & Transportation Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Travel",
+          "id": "839159814991167489",
+          "name": "Travel"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1277995430236680192",
+          "name": "Outdoors"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1277995430236680192",
+          "name": "Outdoors"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Adventure travel",
+          "id": "849076092111536128",
+          "name": "Adventure travel"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Hiking",
+          "id": "1047106825076670464",
+          "name": "Hiking"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Nature",
+          "id": "1103294729079349250",
+          "name": "Nature"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Hiking",
+          "id": "1047106825076670464",
+          "name": "Hiking"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Nature",
+          "id": "1103294729079349250",
+          "name": "Nature"
+        }
+      }
+    ],
+    "conversation_id": "2120756866859032758",
+    "created_at": "2026-11-12T16:55:46.000Z",
+    "display_text_range": [
+      32,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T17:55:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120923520440115264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1817527249907892224",
+          "start": 0,
+          "username": "furan86999"
+        },
+        {
+          "end": 22,
+          "id": "1121240027986579462",
+          "start": 12,
+          "username": "yokacoinw"
+        },
+        {
+          "end": 31,
+          "id": "1465633874210279425",
+          "start": 23,
+          "username": "CoinWZH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120923520440115264",
+    "in_reply_to_user_id": "1817527249907892224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120756866859032758",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@furan86999 @yokacoinw @CoinWZH 登山别穿黑的⚠️要不然都找不人😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2120756116833607680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW5wc7caoAAzeUx.jpg",
+        "width": 1085
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1277995430236680192",
+              "name": "Outdoors"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1277995430236680192",
+              "name": "Outdoors"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Adventure travel",
+              "id": "849076092111536128",
+              "name": "Adventure travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Hiking",
+              "id": "1047106825076670464",
+              "name": "Hiking"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hiking",
+              "id": "1047106825076670464",
+              "name": "Hiking"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Nature",
+              "id": "1103294729079349250",
+              "name": "Nature"
+            }
+          }
+        ],
+        "conversation_id": "2120756866859032758",
+        "created_at": "2026-11-12T16:55:46.000Z",
+        "display_text_range": [
+          32,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120923520440115264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1817527249907892224",
+              "start": 0,
+              "username": "furan86999"
+            },
+            {
+              "end": 22,
+              "id": "1121240027986579462",
+              "start": 12,
+              "username": "yokacoinw"
+            },
+            {
+              "end": 31,
+              "id": "1465633874210279425",
+              "start": 23,
+              "username": "CoinWZH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120923520440115264",
+        "in_reply_to_user_id": "1817527249907892224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120756866859032758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@furan86999 @yokacoinw @CoinWZH 登山别穿黑的⚠️要不然都找不人😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120756116833607680"
+          ]
+        },
+        "author_id": "1817527249907892224",
+        "conversation_id": "2120756866859032758",
+        "created_at": "2026-11-12T05:53:33.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:53:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120756866859032758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "1121240027986579462",
+              "start": 29,
+              "username": "yokacoinw"
+            },
+            {
+              "end": 52,
+              "id": "1465633874210279425",
+              "start": 44,
+              "username": "CoinWZH"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A8Xz5cdS1k",
+              "end": 122,
+              "expanded_url": "https://x.com/furan86999/status/2120756866859032758/photo/1",
+              "media_key": "3_2120756116833607680",
+              "start": 99,
+              "url": "https://t.co/A8Xz5cdS1k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120756866859032758",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120756116833607680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 17667,
+          "like_count": 73,
+          "quote_count": 2,
+          "reply_count": 67,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这周边来得正是时候，天冷了，冲锋衣刚好安排上！😎\n\n感谢 @yokacoinw 送来的 @CoinWZH 周边，还是伯希和的，黑色也好搭，平时出门就能穿。降温的时候收到这份礼物，确实暖心，谢啦！🤝 https://t.co/A8Xz5cdS1k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2120923520440115264",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2795,
+          "following_count": 1356,
+          "like_count": 9541,
+          "listed_count": 8,
+          "media_count": 1395,
+          "tweet_count": 5803
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-28T11:47:28.000Z",
+        "description": "币安 OKX 火币 Gate Bitget 认证创作者。 #蓝鸟会  一级二级投研。币安永久超级返佣邀请码:FURAN86999 。 WEEX大使 邀请码 ba3p 。发的所有贴子，不是投资建议。交流群：https://t.co/GA3Bg4UFtZ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 33,
+                "start": 29,
+                "tag": "蓝鸟会"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/kaiershequ",
+                "end": 125,
+                "expanded_url": "https://t.me/kaiershequ",
+                "start": 102,
+                "url": "https://t.co/GA3Bg4UFtZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/furan86999",
+                "end": 23,
+                "expanded_url": "https://t.me/furan86999",
+                "start": 0,
+                "url": "https://t.co/bOUmpnxI6y"
+              }
+            ]
+          }
+        },
+        "id": "1817527249907892224",
+        "is_identity_verified": true,
+        "location": "商务合作DM👉",
+        "most_recent_tweet_id": "2120923522239430696",
+        "name": "furan",
+        "pinned_tweet_id": "2120425454457020544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817527249907892224/1753272543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849848274473426944/K0RuI9mc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46606,
+          "following_count": 20047,
+          "like_count": 245037,
+          "listed_count": 90,
+          "media_count": 1269,
+          "tweet_count": 236401
+        },
+        "url": "https://t.co/bOUmpnxI6y",
+        "username": "furan86999",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2010016018429792256/ih8PRUwL_bigger.jpg",
+          "description": "CoinW",
+          "url": "https://twitter.com/CoinWOfficial",
+          "user_id": [
+            "1090078751646375936"
+          ]
+        },
+        "created_at": "2019-04-25T02:30:29.000Z",
+        "description": "Chief Communications Officer at CoinW @CoinWOfficial\n\nCrypto | Client | Partnerships | Global Communications",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 38,
+                "username": "CoinWOfficial"
+              }
+            ]
+          }
+        },
+        "id": "1121240027986579462",
+        "is_identity_verified": false,
+        "location": "迪拜",
+        "most_recent_tweet_id": "2120815521797218475",
+        "name": "Yoka 尤嘉 | CoinW",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089287715904974848/9pXArjq1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 267,
+          "like_count": 153,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 64
+        },
+        "url": "",
+        "username": "yokacoinw",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2010016018429792256/ih8PRUwL_bigger.jpg",
+          "description": "CoinW",
+          "url": "https://twitter.com/CoinWOfficial",
+          "user_id": [
+            "1090078751646375936"
+          ]
+        },
+        "created_at": "2021-11-30T10:48:55.000Z",
+        "description": "Here for Crypto. 为加密而来✨  #CoinW\n\n到CoinW跟单，赚聪明钱\n——零分润，复制顶级链上巨鲸与KOL的交易策略 👉 https://t.co/UpvHrYjSHc",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 31,
+                "start": 25,
+                "tag": "CoinW"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bit.ly/4gHzrMe",
+                "end": 96,
+                "expanded_url": "https://bit.ly/4gHzrMe",
+                "start": 73,
+                "url": "https://t.co/UpvHrYjSHc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "coinw.com/?utm_source=MK…",
+                "end": 23,
+                "expanded_url": "https://www.coinw.com?utm_source=MKT&utm_medium=Social&utm_campaign=officialwebsite&utm_id=002",
+                "start": 0,
+                "url": "https://t.co/MnkFM4VT6R"
+              }
+            ]
+          }
+        },
+        "id": "1465633874210279425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120879296315302307",
+        "name": "CoinW币赢",
+        "pinned_tweet_id": "2120773590924857669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465633874210279425/1792653497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1994087539398135808/OIbzGiHV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65975,
+          "following_count": 335,
+          "like_count": 3766,
+          "listed_count": 75,
+          "media_count": 10963,
+          "tweet_count": 19871
+        },
+        "url": "https://t.co/MnkFM4VT6R",
+        "username": "CoinWZH",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

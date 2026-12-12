@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2125355266443256189",
+    "created_at": "2026-11-25T08:04:03.000Z",
+    "display_text_range": [
+      9,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T09:04:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125500749274865729"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "9678692",
+          "start": 0,
+          "username": "TimDOES"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125500749274865729",
+    "in_reply_to_user_id": "9678692",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125355266443256189",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TimDOES 我的还没收到😭😭😭我和你是一样的年份和hw4🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1567,
+        "media_key": "3_2125355262529986560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7HWcSbYAAC8-d.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125355262513205248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7HWcObUAA09Zp.jpg",
+        "width": 1014
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2125355266443256189",
+        "created_at": "2026-11-25T08:04:03.000Z",
+        "display_text_range": [
+          9,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:04:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125500749274865729"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "9678692",
+              "start": 0,
+              "username": "TimDOES"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125500749274865729",
+        "in_reply_to_user_id": "9678692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125355266443256189",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TimDOES 我的还没收到😭😭😭我和你是一样的年份和hw4🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125355262529986560",
+            "3_2125355262513205248"
+          ]
+        },
+        "author_id": "9678692",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Hybrid and electric vehicles",
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "2125355266443256189",
+        "created_at": "2026-11-24T22:25:57.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T23:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125355266443256189"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xGLUBXxuOL",
+              "end": 156,
+              "expanded_url": "https://x.com/TimDOES/status/2125355266443256189/photo/1",
+              "media_key": "3_2125355262529986560",
+              "start": 133,
+              "url": "https://t.co/xGLUBXxuOL"
+            },
+            {
+              "display_url": "pic.x.com/xGLUBXxuOL",
+              "end": 156,
+              "expanded_url": "https://x.com/TimDOES/status/2125355266443256189/photo/2",
+              "media_key": "3_2125355262513205248",
+              "start": 133,
+              "url": "https://t.co/xGLUBXxuOL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125355266443256189",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125355262529986560"
+          },
+          {
+            "media_key": "3_2125355262513205248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 8073,
+          "like_count": 301,
+          "quote_count": 2,
+          "reply_count": 33,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "My 2023 Model Y Performance (HW4) is getting FSD 15.0.1 now 🤩🤩🤩\n\nI have been blessed! I can’t wait to check it out in an hour or so! https://t.co/xGLUBXxuOL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2125500749274865729",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 1354,
+          "like_count": 9491,
+          "listed_count": 8,
+          "media_count": 1490,
+          "tweet_count": 6104
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-10-25T08:30:17.000Z",
+        "description": "Software Engineer 💻 and FSD Early Access nerd 🤓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/TimDOES",
+                "end": 23,
+                "expanded_url": "https://youtube.com/TimDOES",
+                "start": 0,
+                "url": "https://t.co/11RfqFrj2X"
+              }
+            ]
+          }
+        },
+        "id": "9678692",
+        "is_identity_verified": false,
+        "location": "Las Vegas",
+        "most_recent_tweet_id": "2125484666497184154",
+        "name": "TimDOES",
+        "pinned_tweet_id": "2110446541144031415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/9678692/1745375616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006951917751074816/NqdvkhkH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3626,
+          "following_count": 1613,
+          "like_count": 34965,
+          "listed_count": 62,
+          "media_count": 2751,
+          "tweet_count": 17694
+        },
+        "url": "https://t.co/11RfqFrj2X",
+        "username": "TimDOES",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

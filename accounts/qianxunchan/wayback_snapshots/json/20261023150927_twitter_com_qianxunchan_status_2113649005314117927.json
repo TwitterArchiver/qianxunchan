@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2113598846165287266",
+    "created_at": "2026-10-23T15:09:27.000Z",
+    "display_text_range": [
+      17,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T16:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113649005314117927"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1124924918607409152",
+          "start": 0,
+          "username": "Fb3QYZj3wZBTEkd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113649005314117927",
+    "in_reply_to_user_id": "1124924918607409152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113598846165287266",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fb3QYZj3wZBTEkd 这个太骚气了完全符合我对pdw的想象"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4903,
+        "height": 1280,
+        "media_key": "13_2113598827131478016",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113598827131478016/img/fEdQd1yXIz3DjbFt.jpg",
+        "public_metrics": {
+          "view_count": 746
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113598827131478016/vid/avc1/320x568/AicCCUUpL1R-L6q7.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113598827131478016/vid/avc1/480x852/gMWGoKnM957aXcIK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113598827131478016/vid/avc1/720x1280/pyPukLUUweclNyE1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113598827131478016/pl/sXHE3WIKbElicAT2.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2113598827152515072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUC71oboAAgnzr.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1538,
+        "media_key": "3_2113598827139936256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUC71lbsAA7OOq.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113598827152437248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUC71oacAAdj_I.jpg",
+        "width": 1533
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2113598846165287266",
+        "created_at": "2026-10-23T15:09:27.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113649005314117927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1124924918607409152",
+              "start": 0,
+              "username": "Fb3QYZj3wZBTEkd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113649005314117927",
+        "in_reply_to_user_id": "1124924918607409152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113598846165287266",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fb3QYZj3wZBTEkd 这个太骚气了完全符合我对pdw的想象"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113598827131478016",
+            "3_2113598827152515072",
+            "3_2113598827139936256",
+            "3_2113598827152437248"
+          ]
+        },
+        "author_id": "1124924918607409152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113598846165287266",
+        "created_at": "2026-10-23T11:50:08.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:50:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113598846165287266"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qrzfTfkW9J",
+              "end": 101,
+              "expanded_url": "https://x.com/Fb3QYZj3wZBTEkd/status/2113598846165287266/video/1",
+              "media_key": "13_2113598827131478016",
+              "start": 78,
+              "url": "https://t.co/qrzfTfkW9J"
+            },
+            {
+              "display_url": "pic.x.com/qrzfTfkW9J",
+              "end": 101,
+              "expanded_url": "https://x.com/Fb3QYZj3wZBTEkd/status/2113598846165287266/video/1",
+              "media_key": "3_2113598827152515072",
+              "start": 78,
+              "url": "https://t.co/qrzfTfkW9J"
+            },
+            {
+              "display_url": "pic.x.com/qrzfTfkW9J",
+              "end": 101,
+              "expanded_url": "https://x.com/Fb3QYZj3wZBTEkd/status/2113598846165287266/video/1",
+              "media_key": "3_2113598827139936256",
+              "start": 78,
+              "url": "https://t.co/qrzfTfkW9J"
+            },
+            {
+              "display_url": "pic.x.com/qrzfTfkW9J",
+              "end": 101,
+              "expanded_url": "https://x.com/Fb3QYZj3wZBTEkd/status/2113598846165287266/video/1",
+              "media_key": "3_2113598827152437248",
+              "start": 78,
+              "url": "https://t.co/qrzfTfkW9J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113598846165287266",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113598827131478016"
+          },
+          {
+            "media_key": "3_2113598827152515072"
+          },
+          {
+            "media_key": "3_2113598827139936256"
+          },
+          {
+            "media_key": "3_2113598827152437248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1438,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "一把很有趣的PDW AR，朋友寄放在這一陣子了，整支是使用現在不太常見的WA系統，下槍身是塑膠材質，而且全透明算是這隻的特色，能清晰看到內部火控運作的過程 https://t.co/qrzfTfkW9J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2113649005314117927",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2739,
+          "following_count": 1303,
+          "like_count": 9439,
+          "listed_count": 8,
+          "media_count": 1273,
+          "tweet_count": 5264
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-05T06:32:55.000Z",
+        "description": "來自台灣 airsoft玩家 軍事愛好者",
+        "id": "1124924918607409152",
+        "is_identity_verified": false,
+        "location": "Taichung City, Taiwan",
+        "most_recent_tweet_id": "2113648736501190763",
+        "name": "WEI51D",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1124924918607409152/1701041063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993635416684265472/_vHnAIbz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247,
+          "following_count": 722,
+          "like_count": 2066,
+          "listed_count": 2,
+          "media_count": 427,
+          "tweet_count": 1010
+        },
+        "url": "",
+        "username": "Fb3QYZj3wZBTEkd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129421372963348678",
+    "created_at": "2026-12-06T21:38:15.000Z",
+    "display_text_range": [
+      17,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T22:38:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129691915784442043"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1577308577781678080",
+          "start": 0,
+          "username": "ditouhudabolang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129691915784442043",
+    "in_reply_to_user_id": "1577308577781678080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129421372963348678",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ditouhudabolang 还好不封杀要不然都不知道那么烂🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 40900,
+        "height": 1280,
+        "media_key": "13_2129421268609097728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129421268609097728/img/0Z-qEYZagvZjrEb8.jpg",
+        "public_metrics": {
+          "view_count": 648
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129421268609097728/vid/avc1/320x568/TF_l_pBN73mzGVwH.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129421268609097728/vid/avc1/480x852/jtPLvzglT7k7xyyL.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129421268609097728/vid/avc1/720x1280/BXTrXdECqSmOssAH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129421268609097728/pl/i6X30TBzQgF8d2m-.m3u8?v=d49"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129421372963348678",
+        "created_at": "2026-12-06T21:38:15.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T22:38:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129691915784442043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1577308577781678080",
+              "start": 0,
+              "username": "ditouhudabolang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129691915784442043",
+        "in_reply_to_user_id": "1577308577781678080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129421372963348678",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ditouhudabolang 还好不封杀要不然都不知道那么烂🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129421268609097728"
+          ]
+        },
+        "author_id": "1577308577781678080",
+        "conversation_id": "2129421372963348678",
+        "created_at": "2026-12-06T03:43:12.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129421372963348678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6GtxkO6Ms5",
+              "end": 66,
+              "expanded_url": "https://x.com/ditouhudabolang/status/2129421372963348678/video/1",
+              "media_key": "13_2129421268609097728",
+              "start": 43,
+              "url": "https://t.co/6GtxkO6Ms5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129421372963348678",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129421268609097728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1542,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "FSD在中国推送，但目前表现好像并不是那么乐观，已经有两位博主直播测试的时候翻车了。 https://t.co/6GtxkO6Ms5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129691915784442043",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1380,
+          "like_count": 9434,
+          "listed_count": 8,
+          "media_count": 1570,
+          "tweet_count": 6400
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T14:44:13.000Z",
+        "description": "谨遵薄肌理论｜挑战30天涨到1000粉丝（第二天）｜别人恐惧我贪婪，别人贪婪我恐惧｜英伟达坚定信徒｜有关必回",
+        "id": "1577308577781678080",
+        "is_identity_verified": false,
+        "location": "悉尼",
+        "most_recent_tweet_id": "2129597137122136239",
+        "name": "郭瑞恩（🐻市版）",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129096950679318528/MjZ2cEJz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170,
+          "following_count": 154,
+          "like_count": 201,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "ditouhudabolang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

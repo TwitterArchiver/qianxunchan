@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116044686712557568"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116044690021839020",
+    "created_at": "2026-10-30T05:49:02.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:49:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116044690021839020"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "Download the Tesla App for iPhone and Android to control and remotely monitor your Tesla products.",
+          "display_url": "tesla.com/get-app/referr…",
+          "end": 102,
+          "expanded_url": "https://tesla.com/get-app/referral?code=daniel298373",
+          "images": [
+            {
+              "height": 176,
+              "url": "https://pbs.twimg.com/news_img/2116044696443342848/0WzPDLBa?format=jpg&name=orig",
+              "width": 400
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2116044696443342848/0WzPDLBa?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 79,
+          "status": 200,
+          "title": "Try FSD (Supervised) with Daniel's Referral",
+          "unwound_url": "https://www.tesla.com/get-app/referral?code=daniel298373",
+          "url": "https://t.co/do6L3R5mJl"
+        },
+        {
+          "display_url": "pic.x.com/6dpJIje5Ly",
+          "end": 126,
+          "expanded_url": "https://x.com/qianxunchan/status/2116044690021839020/photo/1",
+          "media_key": "3_2116044686712557568",
+          "start": 103,
+          "url": "https://t.co/6dpJIje5Ly"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116044690021839020",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116044686712557568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "要有没有Fsd的朋友现在可以按链接\n免费获得一个月Fsd喵😋\n\n使用我的链接，免费获得 1 个月 Full Self-Driving (Supervised)https://t.co/do6L3R5mJl https://t.co/6dpJIje5Ly"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2090,
+        "media_key": "3_2116044686712557568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2zbmha0AA4pa1.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116044686712557568"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116044690021839020",
+        "created_at": "2026-10-30T05:49:02.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116044690021839020"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Download the Tesla App for iPhone and Android to control and remotely monitor your Tesla products.",
+              "display_url": "tesla.com/get-app/referr…",
+              "end": 102,
+              "expanded_url": "https://tesla.com/get-app/referral?code=daniel298373",
+              "images": [
+                {
+                  "height": 176,
+                  "url": "https://pbs.twimg.com/news_img/2116044696443342848/0WzPDLBa?format=jpg&name=orig",
+                  "width": 400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116044696443342848/0WzPDLBa?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 79,
+              "status": 200,
+              "title": "Try FSD (Supervised) with Daniel's Referral",
+              "unwound_url": "https://www.tesla.com/get-app/referral?code=daniel298373",
+              "url": "https://t.co/do6L3R5mJl"
+            },
+            {
+              "display_url": "pic.x.com/6dpJIje5Ly",
+              "end": 126,
+              "expanded_url": "https://x.com/qianxunchan/status/2116044690021839020/photo/1",
+              "media_key": "3_2116044686712557568",
+              "start": 103,
+              "url": "https://t.co/6dpJIje5Ly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116044690021839020",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116044686712557568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "要有没有Fsd的朋友现在可以按链接\n免费获得一个月Fsd喵😋\n\n使用我的链接，免费获得 1 个月 Full Self-Driving (Supervised)https://t.co/do6L3R5mJl https://t.co/6dpJIje5Ly"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116044690021839020",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2751,
+          "following_count": 1322,
+          "like_count": 9465,
+          "listed_count": 8,
+          "media_count": 1303,
+          "tweet_count": 5403
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

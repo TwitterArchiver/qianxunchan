@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2115351980348723200"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2115351990129889459",
+    "created_at": "2026-10-28T07:56:30.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T08:56:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115351990129889459"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ORnjj2vU8W",
+          "end": 60,
+          "expanded_url": "https://x.com/qianxunchan/status/2115351990129889459/photo/1",
+          "media_key": "16_2115351980348723200",
+          "start": 37,
+          "url": "https://t.co/ORnjj2vU8W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115351990129889459",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2115351980348723200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我发现，只要用大肥鱼的头像然后随便加个群，模仿一下Ai 就可以随便骂人了 https://t.co/ORnjj2vU8W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 320,
+        "media_key": "16_2115351980348723200",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVs9ayOa0AAhypa.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVs9ayOa0AAhypa.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2115351980348723200"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2115351990129889459",
+        "created_at": "2026-10-28T07:56:30.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T08:56:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115351990129889459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ORnjj2vU8W",
+              "end": 60,
+              "expanded_url": "https://x.com/qianxunchan/status/2115351990129889459/photo/1",
+              "media_key": "16_2115351980348723200",
+              "start": 37,
+              "url": "https://t.co/ORnjj2vU8W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115351990129889459",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2115351980348723200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我发现，只要用大肥鱼的头像然后随便加个群，模仿一下Ai 就可以随便骂人了 https://t.co/ORnjj2vU8W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2115351990129889459",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2756,
+          "following_count": 1317,
+          "like_count": 9458,
+          "listed_count": 8,
+          "media_count": 1296,
+          "tweet_count": 5364
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

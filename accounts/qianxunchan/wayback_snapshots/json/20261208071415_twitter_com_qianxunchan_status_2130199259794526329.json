@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2130199259794526329",
+    "created_at": "2026-12-08T07:14:15.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T08:14:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130199259794526329"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/giantcutie666/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/giantcutie666/status/2130160863852028364",
+          "start": 9,
+          "url": "https://t.co/ip3pFNEvRp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130199259794526329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130160863852028364",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "依旧金子般的心😅 https://t.co/ip3pFNEvRp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 57631,
+        "height": 1280,
+        "media_key": "13_2130160196999675904",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130160196999675904/img/ziFhGMtKtT7J36NR.jpg",
+        "public_metrics": {
+          "view_count": 89273
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160196999675904/vid/avc1/320x568/b5xsKc2kujfDV75h.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160196999675904/vid/avc1/480x852/mvNwhxyvTlEV5igP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160196999675904/vid/avc1/720x1280/XZq2k_pnJRootdZR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130160196999675904/pl/IdvoCCVZ7dgr4fz3.m3u8?v=eb8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 75975,
+        "height": 720,
+        "media_key": "13_2130160302960345088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130160302960345088/img/LFRojBnbarlq7eJh.jpg",
+        "public_metrics": {
+          "view_count": 26749
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160302960345088/vid/avc1/320x320/eCH-Ar6lo9nz8EtO.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160302960345088/vid/avc1/540x540/r6uzJp58s2L95pCs.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160302960345088/vid/avc1/720x720/_vx9GppRSIIBKh6K.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130160302960345088/pl/Xua6lVLSHHqbioIO.m3u8?v=362"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 126548,
+        "height": 720,
+        "media_key": "13_2130160392869457920",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130160392869457920/img/D8x3ApgZ6zzo8AVZ.jpg",
+        "public_metrics": {
+          "view_count": 17452
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160392869457920/vid/avc1/336x270/bUFKdIhEJaLiH2Zr.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160392869457920/vid/avc1/450x360/f-JMI0Uo8FJN5B9M.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130160392869457920/vid/avc1/900x720/430SdSBvuZyg20lB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130160392869457920/pl/2bo_UirGmrTX0_vY.m3u8"
+          }
+        ],
+        "width": 900
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2130199259794526329",
+        "created_at": "2026-12-08T07:14:15.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:14:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130199259794526329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/giantcutie666/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/giantcutie666/status/2130160863852028364",
+              "start": 9,
+              "url": "https://t.co/ip3pFNEvRp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130199259794526329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130160863852028364",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "依旧金子般的心😅 https://t.co/ip3pFNEvRp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130160196999675904",
+            "13_2130160302960345088",
+            "13_2130160392869457920"
+          ]
+        },
+        "author_id": "1456122926432862223",
+        "conversation_id": "2130160863852028364",
+        "created_at": "2026-12-08T04:41:41.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T05:41:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130160863852028364"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HPp4cbjfiY",
+              "end": 94,
+              "expanded_url": "https://x.com/giantcutie666/status/2130160863852028364/video/1",
+              "media_key": "13_2130160196999675904",
+              "start": 71,
+              "url": "https://t.co/HPp4cbjfiY"
+            },
+            {
+              "display_url": "pic.x.com/HPp4cbjfiY",
+              "end": 94,
+              "expanded_url": "https://x.com/giantcutie666/status/2130160863852028364/video/2",
+              "media_key": "13_2130160302960345088",
+              "start": 71,
+              "url": "https://t.co/HPp4cbjfiY"
+            },
+            {
+              "display_url": "pic.x.com/HPp4cbjfiY",
+              "end": 94,
+              "expanded_url": "https://x.com/giantcutie666/status/2130160863852028364/video/3",
+              "media_key": "13_2130160392869457920",
+              "start": 71,
+              "url": "https://t.co/HPp4cbjfiY"
+            },
+            {
+              "display_url": "x.com/giantcutie666/…",
+              "end": 118,
+              "expanded_url": "https://twitter.com/giantcutie666/status/2129803095701958901",
+              "start": 95,
+              "url": "https://t.co/pJNhlPLUus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130160863852028364",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130160196999675904"
+          },
+          {
+            "media_key": "13_2130160302960345088"
+          },
+          {
+            "media_key": "13_2130160392869457920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 229,
+          "impression_count": 209731,
+          "like_count": 1790,
+          "quote_count": 47,
+          "reply_count": 274,
+          "retweet_count": 218
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129803095701958901",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这三个黑人杀人犯的家属都露面了，果然都没有爸爸\n\n而且一个个都还是以受害者自居，不是怪儿童机构没提供足够的帮助，就是怪死者摔倒\n\n真的是有毒 https://t.co/HPp4cbjfiY https://t.co/pJNhlPLUus"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130199259794526329",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2806,
+          "following_count": 1381,
+          "like_count": 9443,
+          "listed_count": 8,
+          "media_count": 1587,
+          "tweet_count": 6456
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-04T04:55:47.000Z",
+        "description": "日常什么都关注，从加密到科技，还有各种八卦吐槽。\nAI交易钱包我用wallet V：\nhttps://t.co/hQrfTsuiKn\n关于的我更多在这里:\nhttps://t.co/DFd3ib3saw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "walletv.io/join/?inviteCo…",
+                "end": 66,
+                "expanded_url": "https://walletv.io/join/?inviteCode=6666",
+                "start": 43,
+                "url": "https://t.co/hQrfTsuiKn"
+              },
+              {
+                "display_url": "linktr.ee/giantcutie999",
+                "end": 101,
+                "expanded_url": "https://linktr.ee/giantcutie999",
+                "start": 78,
+                "url": "https://t.co/DFd3ib3saw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@GiantCutie-CH",
+                "end": 23,
+                "expanded_url": "http://youtube.com/@GiantCutie-CH",
+                "start": 0,
+                "url": "https://t.co/WCLhfZDD0e"
+              }
+            ]
+          }
+        },
+        "id": "1456122926432862223",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130191442853142554",
+        "name": "大漂亮| C Labs",
+        "pinned_tweet_id": "1716448495811674381",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1456122926432862223/1696657363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1550390972714029056/gf_BBRIS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149946,
+          "following_count": 1529,
+          "like_count": 16739,
+          "listed_count": 1081,
+          "media_count": 4084,
+          "tweet_count": 18497
+        },
+        "url": "https://t.co/WCLhfZDD0e",
+        "username": "giantcutie666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

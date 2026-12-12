@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118830481697554432"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2118830620872978685",
+    "created_at": "2026-11-06T22:19:20.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T23:19:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118830620872978685"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/8tbytbUDCC",
+          "end": 37,
+          "expanded_url": "https://x.com/qianxunchan/status/2118830620872978685/video/1",
+          "media_key": "13_2118830481697554432",
+          "start": 14,
+          "url": "https://t.co/8tbytbUDCC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118830620872978685",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118830481697554432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "同花顺你就是怕我好起来了😡 https://t.co/8tbytbUDCC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 58771,
+        "height": 2868,
+        "media_key": "13_2118830481697554432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118830481697554432/img/exPnww-pbW4e7Uqx.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118830481697554432/vid/avc1/1320x2868/YeNSq8uqg82ZmG0W.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118830481697554432/vid/avc1/720x1564/loDdh1ABsOzS-il8.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118830481697554432/pl/E5ShY-JK7TZGaCOU.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118830481697554432/vid/avc1/480x1042/_9gSVQM1oxONBnlI.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118830481697554432/vid/avc1/320x694/4GnND2Ddo2BLY98o.mp4"
+          }
+        ],
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118830481697554432"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2118830620872978685",
+        "created_at": "2026-11-06T22:19:20.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T23:19:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118830620872978685"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8tbytbUDCC",
+              "end": 37,
+              "expanded_url": "https://x.com/qianxunchan/status/2118830620872978685/video/1",
+              "media_key": "13_2118830481697554432",
+              "start": 14,
+              "url": "https://t.co/8tbytbUDCC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118830620872978685",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118830481697554432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "同花顺你就是怕我好起来了😡 https://t.co/8tbytbUDCC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2118830620872978685",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2789,
+          "following_count": 1343,
+          "like_count": 9514,
+          "listed_count": 8,
+          "media_count": 1372,
+          "tweet_count": 5680
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

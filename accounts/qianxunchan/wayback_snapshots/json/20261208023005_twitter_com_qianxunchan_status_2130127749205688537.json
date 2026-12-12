@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2130098458271088965",
+    "created_at": "2026-12-08T02:30:05.000Z",
+    "display_text_range": [
+      15,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T03:30:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130127749205688537"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1686341879145877504",
+          "start": 0,
+          "username": "RayAlwaysDay1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130127749205688537",
+    "in_reply_to_user_id": "1686341879145877504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130098458271088965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RayAlwaysDay1 这都不是源头价格，而且有些老板黑钱的😂\n源头价格才3刀一个🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2436,
+        "media_key": "3_2130098280638144512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-hGbobYAA-zK9.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2130098458271088965",
+        "created_at": "2026-12-08T02:30:05.000Z",
+        "display_text_range": [
+          15,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T03:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130127749205688537"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1686341879145877504",
+              "start": 0,
+              "username": "RayAlwaysDay1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130127749205688537",
+        "in_reply_to_user_id": "1686341879145877504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130098458271088965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RayAlwaysDay1 这都不是源头价格，而且有些老板黑钱的😂\n源头价格才3刀一个🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130098280638144512"
+          ]
+        },
+        "author_id": "1686341879145877504",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026467895",
+              "name": "Visa"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cell phones",
+              "id": "848920700073123840",
+              "name": "Cell Phones"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2130098458271088965",
+        "created_at": "2026-12-08T00:33:42.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:33:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130098458271088965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/szkXnXCa0E",
+              "end": 170,
+              "expanded_url": "https://x.com/RayAlwaysDay1/status/2130098458271088965/photo/1",
+              "media_key": "3_2130098280638144512",
+              "start": 147,
+              "url": "https://t.co/szkXnXCa0E"
+            },
+            {
+              "display_url": "x.com/RayAlwaysDay1/…",
+              "end": 194,
+              "expanded_url": "https://twitter.com/RayAlwaysDay1/status/2129886071089729654",
+              "start": 171,
+              "url": "https://t.co/5rqqwrhs6J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130098458271088965",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130098280638144512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🇺🇸 Apple Cash Card，连身份认证都被闲鱼做成生意了？？？😂\n\n前两天分享了 Apple Cash 验证成功的 DP，看到不少朋友也陆续通过了认证。\n\n今天随手搜了一下闲鱼，发现已经有人开始变现了：\n\n▪️开通教程：60元\n▪️验证协助：100元\n▪️不保证成功，失败概不退款！\n\n不愧是赛博黑市，只有你想不到，没有闲鱼卖不了的🤣\n\n⚠️涉及个人身份和金融账户信息，大家还是要谨慎一点\n\n有没有懂行的朋友，这到底是怎么搞的🤣🤣🤣？？？"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 726,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129886071089729654",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🇺🇸 Apple Cash Card，连身份认证都被闲鱼做成生意了？？？😂\n\n前两天分享了 Apple Cash 验证成功的 DP，看到不少朋友也陆续通过了认证。\n\n今天随手搜了一下闲鱼，发现已经有人开始变现了：\n\n▪️开通教程：60元\n▪️验证协助：100元\n▪️不保证成功，失败概不退款！ https://t.co/szkXnXCa0E https://t.co/5rqqwrhs6J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130127749205688537",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1381,
+          "like_count": 9440,
+          "listed_count": 8,
+          "media_count": 1582,
+          "tweet_count": 6444
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-01T11:43:44.000Z",
+        "description": "🌏 00后产品经理，瞎折腾的云居民萌新🥳\n👗 交流群，欢迎各位大佬入驻： https://t.co/x6xwgCX1Ck",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/c/5802472010/1",
+                "end": 60,
+                "expanded_url": "https://t.me/c/5802472010/1",
+                "start": 37,
+                "url": "https://t.co/x6xwgCX1Ck"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rayalwaysday1.github.io/ray-refer-site/",
+                "end": 23,
+                "expanded_url": "https://rayalwaysday1.github.io/ray-refer-site/",
+                "start": 0,
+                "url": "https://t.co/boW054ySGB"
+              }
+            ]
+          }
+        },
+        "id": "1686341879145877504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130117051478139266",
+        "name": "Ray | 云居民（马里奥换头像版）",
+        "pinned_tweet_id": "2129440107283554630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686341879145877504/1796296394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128446093923102720/hzdMId1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4589,
+          "following_count": 3151,
+          "like_count": 7386,
+          "listed_count": 8,
+          "media_count": 770,
+          "tweet_count": 7005
+        },
+        "url": "https://t.co/boW054ySGB",
+        "username": "RayAlwaysDay1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

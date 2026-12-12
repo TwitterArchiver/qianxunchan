@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128415116861558785"
+      ],
+      "media_source_tweet_id": [
+        "2128417508889919869"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128972116846682544",
+    "created_at": "2026-12-04T21:58:01.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T22:58:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128972116846682544"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1154074608",
+          "start": 3,
+          "username": "NoOgaOsama"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WTzp3QSmDT",
+          "end": 76,
+          "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+          "media_key": "13_2128415116861558785",
+          "start": 53,
+          "url": "https://t.co/WTzp3QSmDT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128972116846682544",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2128415116861558785"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128969889721499935",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NoOgaOsama: 这这这。。。。不是我小学看的那个化肥广告吗\n\n居然一点违和感都没有🤣🤣🤣 https://t.co/WTzp3QSmDT"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 99009,
+        "height": 1080,
+        "media_key": "13_2128415116861558785",
+        "preview_image_url": "https://pbs.twimg.com/media/HYmocFLbAAA_OYN.jpg",
+        "public_metrics": {
+          "view_count": 1014853
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/480x270/rXBlpqZdQ6vUESnN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/pl/QphBuXK9zVAq9RuP.m3u8?v=728"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/640x360/qrh9JZDZTYCoUBl3.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/1920x1080/NA1bJcY3OVyyYqFj.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128415116861558785/vid/avc1/1280x720/GSXk_ewy-VcL-dX2.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ],
+          "media_source_tweet_id": [
+            "2128417508889919869"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128972116846682544",
+        "created_at": "2026-12-04T21:58:01.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T22:58:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128972116846682544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1154074608",
+              "start": 3,
+              "username": "NoOgaOsama"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WTzp3QSmDT",
+              "end": 76,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 53,
+              "url": "https://t.co/WTzp3QSmDT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128972116846682544",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128969889721499935",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NoOgaOsama: 这这这。。。。不是我小学看的那个化肥广告吗\n\n居然一点违和感都没有🤣🤣🤣 https://t.co/WTzp3QSmDT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ],
+          "media_source_tweet_id": [
+            "2128417508889919869"
+          ]
+        },
+        "author_id": "1154074608",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128969889721499935",
+        "created_at": "2026-12-04T21:49:10.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T22:49:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128969889721499935"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WTzp3QSmDT",
+              "end": 60,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 37,
+              "url": "https://t.co/WTzp3QSmDT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128969889721499935",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这这这。。。。不是我小学看的那个化肥广告吗\n\n居然一点违和感都没有🤣🤣🤣 https://t.co/WTzp3QSmDT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128415116861558785"
+          ]
+        },
+        "author_id": "2086400185807020032",
+        "conversation_id": "2128417508889919869",
+        "created_at": "2026-12-03T09:14:12.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128417508889919869"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qMpo2Y73m4",
+              "end": 38,
+              "expanded_url": "https://x.com/EnoTZ2009/status/2128417508889919869/video/1",
+              "media_key": "13_2128415116861558785",
+              "start": 15,
+              "url": "https://t.co/qMpo2Y73m4"
+            },
+            {
+              "display_url": "x.com/EnoTZ2009/stat…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/EnoTZ2009/status/2118922760806432988",
+              "start": 39,
+              "url": "https://t.co/6Uoyd8A3Yd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128417508889919869",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128415116861558785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1129,
+          "impression_count": 1770272,
+          "like_count": 3676,
+          "quote_count": 81,
+          "reply_count": 81,
+          "retweet_count": 433
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118922760806432988",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这条视频由英伟达显卡友情赞助 https://t.co/qMpo2Y73m4 https://t.co/6Uoyd8A3Yd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n小号：@yansuichan\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "yansuichan"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 92,
+                "start": 79,
+                "username": "gasguzzler11"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2128972116846682544",
+        "name": "绿色杯子千尋醬喵～🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2805,
+          "following_count": 1378,
+          "like_count": 9422,
+          "listed_count": 8,
+          "media_count": 1558,
+          "tweet_count": 6338
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-06T13:54:43.000Z",
+        "description": "币圈第一诗人",
+        "id": "1154074608",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2128969889721499935",
+        "name": "加密鱼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1154074608/1790008593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107052808340213760/l_8t6901_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8496,
+          "following_count": 6466,
+          "like_count": 9642,
+          "listed_count": 3,
+          "media_count": 907,
+          "tweet_count": 13414
+        },
+        "url": "",
+        "username": "NoOgaOsama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

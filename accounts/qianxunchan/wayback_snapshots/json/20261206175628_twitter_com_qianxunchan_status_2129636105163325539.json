@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129594504495931423",
+    "created_at": "2026-12-06T17:56:28.000Z",
+    "display_text_range": [
+      30,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T18:56:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129636105163325539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "718796360250691585",
+          "start": 0,
+          "username": "lpngpkl"
+        },
+        {
+          "end": 20,
+          "id": "2119319734873456640",
+          "start": 9,
+          "username": "hxyy_tako_"
+        },
+        {
+          "end": 29,
+          "id": "1803701156792680448",
+          "start": 21,
+          "username": "lxc1780"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129636105163325539",
+    "in_reply_to_user_id": "718796360250691585",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129634048477958466",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lpngpkl @hxyy_tako_ @lxc1780 ？？？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129594504495931423",
+        "created_at": "2026-12-06T17:56:28.000Z",
+        "display_text_range": [
+          30,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:56:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129636105163325539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "718796360250691585",
+              "start": 0,
+              "username": "lpngpkl"
+            },
+            {
+              "end": 20,
+              "id": "2119319734873456640",
+              "start": 9,
+              "username": "hxyy_tako_"
+            },
+            {
+              "end": 29,
+              "id": "1803701156792680448",
+              "start": 21,
+              "username": "lxc1780"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129636105163325539",
+        "in_reply_to_user_id": "718796360250691585",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129634048477958466",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lpngpkl @hxyy_tako_ @lxc1780 ？？？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "718796360250691585",
+        "conversation_id": "2129594504495931423",
+        "created_at": "2026-12-06T17:48:18.000Z",
+        "display_text_range": [
+          34,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:48:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129634048477958466"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2119319734873456640",
+              "start": 0,
+              "username": "hxyy_tako_"
+            },
+            {
+              "end": 20,
+              "id": "1803701156792680448",
+              "start": 12,
+              "username": "lxc1780"
+            },
+            {
+              "end": 33,
+              "id": "1758508742780567552",
+              "start": 21,
+              "username": "qianxunchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129634048477958466",
+        "in_reply_to_user_id": "2119319734873456640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129609389170704547",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hxyy_tako_ @lxc1780 @qianxunchan 这就飞去加州"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129636105163325539",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2810,
+          "following_count": 1380,
+          "like_count": 9432,
+          "listed_count": 8,
+          "media_count": 1566,
+          "tweet_count": 6386
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-09T13:43:01.000Z",
+        "description": "我是工程师不是程序员\n万fo大号已死，清水小号@pinkeye404\nwelcome to DM me tecnical issue（有tg群）\nFacebook marketplace :",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "pinkeye404"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/marketplace/pr…",
+                "end": 23,
+                "expanded_url": "https://www.facebook.com/marketplace/profile/100014905743315/",
+                "start": 0,
+                "url": "https://t.co/6wJ7IW09A5"
+              }
+            ]
+          }
+        },
+        "id": "718796360250691585",
+        "is_identity_verified": false,
+        "location": "ROA - NYC",
+        "most_recent_tweet_id": "2129635003269058575",
+        "name": "Eng. 粉工",
+        "pinned_tweet_id": "2127976193940938922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/718796360250691585/1796184820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067435341372379136/1PFZ5R8-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1048,
+          "like_count": 6753,
+          "listed_count": 2,
+          "media_count": 349,
+          "tweet_count": 3071
+        },
+        "url": "https://t.co/6wJ7IW09A5",
+        "username": "lpngpkl",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T06:45:39.000Z",
+        "description": "哇南寧死電摩仔\n互聯網深水區常駐！\n小男娘（曾經\n主人 @evilcat1738 小貓老師最好啦!\nhttps://t.co/I4Xg4yv5xq\n（這誰\n电力工程师@qianxunchan 『绿工』\n机械工程师@gasguzzler11  『白工』\n电子工程师@hxyy_tako_      『辉工』",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 28,
+                "username": "evilcat1738"
+              },
+              {
+                "end": 95,
+                "start": 83,
+                "username": "qianxunchan"
+              },
+              {
+                "end": 119,
+                "start": 106,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 142,
+                "start": 131,
+                "username": "hxyy_tako_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 73,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 50,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 23,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 0,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          }
+        },
+        "id": "2119319734873456640",
+        "is_identity_verified": false,
+        "location": "家裡自治區 主臥市 床鋪區華南大床右側鋪16号枕頭",
+        "most_recent_tweet_id": "2129634629980471423",
+        "name": "辉星月雁tako🏳️‍⚧️🍥『辉工』",
+        "pinned_tweet_id": "2122656281899258304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119319734873456640/1794134320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119325038780481536/vI21e118_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 151,
+          "like_count": 5636,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 614
+        },
+        "url": "https://t.co/I4Xg4yv5xq",
+        "username": "hxyy_tako_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-20T08:07:30.000Z",
+        "description": "社交退缩，尊重所有人。",
+        "id": "1803701156792680448",
+        "is_identity_verified": false,
+        "location": "布吉岛",
+        "most_recent_tweet_id": "2129600681032212516",
+        "name": "清和",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803701156792680448/1796093242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113942094029131776/Amb_av3e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 190,
+          "like_count": 2047,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 826
+        },
+        "url": "",
+        "username": "lxc1780",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

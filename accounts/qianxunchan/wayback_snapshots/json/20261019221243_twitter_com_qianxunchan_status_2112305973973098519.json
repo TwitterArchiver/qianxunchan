@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2112216201254613428",
+    "created_at": "2026-10-19T22:12:43.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T23:12:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112305973973098519"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1855508167",
+          "start": 0,
+          "username": "Simoncuocuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112305973973098519",
+    "in_reply_to_user_id": "1855508167",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112305866737422505",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Simoncuocuo 没见过那么多钱🥱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2112216201254613428",
+        "created_at": "2026-10-19T22:12:43.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112305973973098519"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1855508167",
+              "start": 0,
+              "username": "Simoncuocuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112305973973098519",
+        "in_reply_to_user_id": "1855508167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112305866737422505",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Simoncuocuo 没见过那么多钱🥱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1855508167",
+        "conversation_id": "2112216201254613428",
+        "created_at": "2026-10-19T22:12:18.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:12:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112305866737422505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112305866737422505",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112305084344459658",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan 真么便宜！哪能啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2112305973973098519",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 1295,
+          "like_count": 9400,
+          "listed_count": 8,
+          "media_count": 1245,
+          "tweet_count": 5160
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-11T21:17:25.000Z",
+        "description": "Life, and Money. Tesla is our future, and selling options will retire you earlier! Energy, Nuclear, Chips, and AI!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@drivewithcuoc…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@drivewithcuocuo",
+                "start": 0,
+                "url": "https://t.co/bNPPUTO3ka"
+              }
+            ]
+          }
+        },
+        "id": "1855508167",
+        "is_identity_verified": false,
+        "location": "Colorado, USA",
+        "most_recent_tweet_id": "2112305960421330959",
+        "name": "TeslaFan Colorado",
+        "pinned_tweet_id": "2109845548337660245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1855508167/1791156063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106887052633812992/GzBWF4wR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5750,
+          "following_count": 4736,
+          "like_count": 10619,
+          "listed_count": 18,
+          "media_count": 3935,
+          "tweet_count": 35170
+        },
+        "url": "https://t.co/bNPPUTO3ka",
+        "username": "Simoncuocuo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

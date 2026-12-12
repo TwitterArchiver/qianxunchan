@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2115826601825026329",
+    "created_at": "2026-10-29T15:22:26.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T16:22:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115826601825026329"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wildfreakouts/…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/wildfreakouts/status/2115560344194285738",
+          "start": 15,
+          "url": "https://t.co/3X4PMUNpes"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115826601825026329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115560344194285738",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🫪我靠？这个不单指有点吓人🫪 https://t.co/3X4PMUNpes"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16068,
+        "height": 720,
+        "media_key": "13_2115560317270798336",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115560317270798336/img/WKAox1hb0Z4IuX2R.jpg",
+        "public_metrics": {
+          "view_count": 122635
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115560317270798336/vid/avc1/320x320/agJJ8bvxlQJILea1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115560317270798336/vid/avc1/540x540/24FEn9gmDe-1TVHu.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115560317270798336/vid/avc1/720x720/rFnIM6C6k25xCtMh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115560317270798336/pl/pMOUHxUPZWTArd61.m3u8?v=502"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2115826601825026329",
+        "created_at": "2026-10-29T15:22:26.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T16:22:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115826601825026329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wildfreakouts/…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/wildfreakouts/status/2115560344194285738",
+              "start": 15,
+              "url": "https://t.co/3X4PMUNpes"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115826601825026329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115560344194285738",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🫪我靠？这个不单指有点吓人🫪 https://t.co/3X4PMUNpes"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115560317270798336"
+          ]
+        },
+        "author_id": "1956064237715181568",
+        "conversation_id": "2115560344194285738",
+        "created_at": "2026-10-28T21:44:25.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T22:44:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115560344194285738"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LFx5nq9tr9",
+              "end": 120,
+              "expanded_url": "https://x.com/wildfreakouts/status/2115560344194285738/video/1",
+              "media_key": "13_2115560317270798336",
+              "start": 97,
+              "url": "https://t.co/LFx5nq9tr9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115560344194285738",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2115560317270798336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 311,
+          "impression_count": 214160,
+          "like_count": 1178,
+          "quote_count": 25,
+          "reply_count": 160,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "They show up at a homeowner’s house armed with w-apons after accusing them of misgendering them. https://t.co/LFx5nq9tr9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2115826601825026329",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2750,
+          "following_count": 1317,
+          "like_count": 9462,
+          "listed_count": 8,
+          "media_count": 1299,
+          "tweet_count": 5384
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T18:44:09.000Z",
+        "description": "Everybody has a plan until they get punched in the mouth. || Sponsored by @rainbetcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 74,
+                "username": "rainbetcom"
+              }
+            ]
+          }
+        },
+        "id": "1956064237715181568",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2115823206905118878",
+        "name": "Pop Feed",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956064237715181568/1757717051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966633920419545088/e9qWbr1i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162890,
+          "following_count": 2,
+          "like_count": 22,
+          "listed_count": 12,
+          "media_count": 2507,
+          "tweet_count": 2523
+        },
+        "url": "",
+        "username": "wildfreakouts",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

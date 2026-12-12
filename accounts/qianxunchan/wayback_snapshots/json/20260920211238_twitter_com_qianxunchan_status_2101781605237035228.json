@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2101781605237035228",
+    "created_at": "2026-09-20T21:12:38.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T22:12:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2101781605237035228"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/cixliv/status/…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/cixliv/status/2101762809998811197",
+          "start": 16,
+          "url": "https://t.co/HuZQLLCcfh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101781605237035228",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101762809998811197",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这么快就快进到t800 了吗🫪 https://t.co/HuZQLLCcfh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 44900,
+        "height": 1920,
+        "media_key": "13_2101748957793648640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2101748957793648640/img/yNwMt46zQZ_D18G7.jpg",
+        "public_metrics": {
+          "view_count": 25760
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2101748957793648640/pl/-OwPjN5oT5ULK_kR.m3u8?v=f4c"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101748957793648640/vid/avc1/1080x1920/HsjLAxUE1GmlOGO9.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101748957793648640/vid/avc1/320x568/Lh72P51_6Fds3EWn.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101748957793648640/vid/avc1/480x852/28rIpiYhWEmK9p8Z.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101748957793648640/vid/avc1/720x1280/iJg56zlkYea4Ku8D.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2101781605237035228",
+        "created_at": "2026-09-20T21:12:38.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T22:12:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101781605237035228"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cixliv/status/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/cixliv/status/2101762809998811197",
+              "start": 16,
+              "url": "https://t.co/HuZQLLCcfh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101781605237035228",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101762809998811197",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这么快就快进到t800 了吗🫪 https://t.co/HuZQLLCcfh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2101748957793648640"
+          ],
+          "media_source_tweet_id": [
+            "2101749052085871039"
+          ]
+        },
+        "author_id": "1059939026",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2101762809998811197",
+        "created_at": "2026-09-20T19:57:57.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T20:57:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101762809998811197"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mgtOVBFQ29",
+              "end": 70,
+              "expanded_url": "https://x.com/frankie_lapenna/status/2101749052085871039/video/1",
+              "media_key": "13_2101748957793648640",
+              "start": 47,
+              "url": "https://t.co/mgtOVBFQ29"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101762809998811197",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2101748957793648640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 181,
+          "impression_count": 54293,
+          "like_count": 525,
+          "quote_count": 58,
+          "reply_count": 79,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "This video is dedicated to the AI safety kids  https://t.co/mgtOVBFQ29"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2101781605237035228",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2683,
+          "following_count": 1255,
+          "like_count": 9288,
+          "listed_count": 9,
+          "media_count": 1187,
+          "tweet_count": 4762
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-01-04T08:53:37.000Z",
+        "description": "Making Real Steel - CEO @REK - Founder @LIV + 10 years in AR/VR - Fighting Humanoid Robots",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 24,
+                "username": "REK"
+              },
+              {
+                "end": 43,
+                "start": 39,
+                "username": "LIV"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rek.com",
+                "end": 23,
+                "expanded_url": "http://rek.com",
+                "start": 0,
+                "url": "https://t.co/RjHOENDGgz"
+              }
+            ]
+          }
+        },
+        "id": "1059939026",
+        "is_identity_verified": true,
+        "location": "California",
+        "most_recent_tweet_id": "2101781238457724993",
+        "name": "CIX 🦾",
+        "pinned_tweet_id": "2077468301719122126",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1059939026/1787902961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001533291527380992/T0_Tcexs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35038,
+          "following_count": 8717,
+          "like_count": 180849,
+          "listed_count": 363,
+          "media_count": 1621,
+          "tweet_count": 44964
+        },
+        "url": "https://t.co/RjHOENDGgz",
+        "username": "cixliv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

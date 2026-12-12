@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117735555106742272"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2117735559657562549",
+    "created_at": "2026-11-03T21:47:57.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T22:47:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117735559657562549"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2041449281677045760",
+          "start": 0,
+          "username": "Sorcerer1311"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zqdPZG5Sqf",
+          "end": 48,
+          "expanded_url": "https://x.com/qianxunchan/status/2117735559657562549/photo/1",
+          "media_key": "3_2117735555106742272",
+          "start": 25,
+          "url": "https://t.co/zqdPZG5Sqf"
+        },
+        {
+          "display_url": "x.com/binh64427555/s…",
+          "end": 72,
+          "expanded_url": "https://twitter.com/binh64427555/status/2117503886818959597",
+          "start": 49,
+          "url": "https://t.co/9FCEpdbD5F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117735559657562549",
+    "in_reply_to_user_id": "2041449281677045760",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117735555106742272"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117503886818959597",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sorcerer1311 我靠不会是这个人吧😭 https://t.co/zqdPZG5Sqf https://t.co/9FCEpdbD5F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1649,
+        "media_key": "3_2117735555106742272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWO1RGJaIAA52wU.jpg",
+        "width": 1320
+      },
+      {
+        "height": 3402,
+        "media_key": "3_2117503862265511936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLiizDagAAZdR2.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2284,
+        "media_key": "3_2117503871123963905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLijUDbwAExMs5.jpg",
+        "width": 1208
+      },
+      {
+        "height": 1708,
+        "media_key": "3_2117503880208736258",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLij15aYAIKoQx.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117735555106742272"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2117735559657562549",
+        "created_at": "2026-11-03T21:47:57.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T22:47:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117735559657562549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2041449281677045760",
+              "start": 0,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zqdPZG5Sqf",
+              "end": 48,
+              "expanded_url": "https://x.com/qianxunchan/status/2117735559657562549/photo/1",
+              "media_key": "3_2117735555106742272",
+              "start": 25,
+              "url": "https://t.co/zqdPZG5Sqf"
+            },
+            {
+              "display_url": "x.com/binh64427555/s…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/binh64427555/status/2117503886818959597",
+              "start": 49,
+              "url": "https://t.co/9FCEpdbD5F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117735559657562549",
+        "in_reply_to_user_id": "2041449281677045760",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117735555106742272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117503886818959597",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sorcerer1311 我靠不会是这个人吧😭 https://t.co/zqdPZG5Sqf https://t.co/9FCEpdbD5F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117503862265511936",
+            "3_2117503871123963905",
+            "3_2117503880208736258"
+          ]
+        },
+        "author_id": "1596726307454259200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117503886818959597",
+        "created_at": "2026-11-03T06:27:22.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:27:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117503886818959597"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503862265511936",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            },
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503871123963905",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            },
+            {
+              "display_url": "pic.x.com/SZ553366NO",
+              "end": 59,
+              "expanded_url": "https://x.com/binh64427555/status/2117503886818959597/photo/1",
+              "media_key": "3_2117503880208736258",
+              "start": 36,
+              "url": "https://t.co/SZ553366NO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117503886818959597",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117503862265511936"
+          },
+          {
+            "media_key": "3_2117503871123963905"
+          },
+          {
+            "media_key": "3_2117503880208736258"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1057,
+          "impression_count": 1799093,
+          "like_count": 4820,
+          "quote_count": 43,
+          "reply_count": 854,
+          "retweet_count": 201
+        },
+        "reply_settings": "everyone",
+        "text": "最新的，大家可以看看，武汉大爆炸💥\n\n概率百分九十以上，太哈人了😱😱😱 https://t.co/SZ553366NO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2117735559657562549",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2781,
+          "following_count": 1335,
+          "like_count": 9492,
+          "listed_count": 8,
+          "media_count": 1351,
+          "tweet_count": 5580
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜enby/MTF｜Queer｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜交易员｜ 随缘发生活和观点，照片无p ｜ 🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2117644255309238502",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1969,
+          "following_count": 1205,
+          "like_count": 3709,
+          "listed_count": 1,
+          "media_count": 750,
+          "tweet_count": 5292
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T04:43:35.000Z",
+        "description": "尊重时间，尊重经营\n股票，Ai，网文，社群",
+        "id": "1596726307454259200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117669423091991028",
+        "name": "叶小天",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596726307454259200/1790676527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109182671066939392/23nMZrKD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4084,
+          "following_count": 3703,
+          "like_count": 1731,
+          "listed_count": 3,
+          "media_count": 212,
+          "tweet_count": 1945
+        },
+        "url": "",
+        "username": "binh64427555",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

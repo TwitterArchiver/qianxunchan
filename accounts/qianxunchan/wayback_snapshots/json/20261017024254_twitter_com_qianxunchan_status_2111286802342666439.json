@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2111276925985714544",
+    "created_at": "2026-10-17T02:42:54.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T03:42:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111286802342666439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "968362230214520833",
+          "start": 0,
+          "username": "RedSkullxxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111286802342666439",
+    "in_reply_to_user_id": "968362230214520833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111276925985714544",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RedSkullxxx 这个好吃😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111276910441558017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzDKf1acAEt6ay.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2111276925985714544",
+        "created_at": "2026-10-17T02:42:54.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:42:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111286802342666439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "968362230214520833",
+              "start": 0,
+              "username": "RedSkullxxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111286802342666439",
+        "in_reply_to_user_id": "968362230214520833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111276925985714544",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RedSkullxxx 这个好吃😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111276910441558017"
+          ]
+        },
+        "author_id": "968362230214520833",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111276925985714544",
+        "created_at": "2026-10-17T02:03:39.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T03:03:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111276925985714544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ogdHrbIiGP",
+              "end": 67,
+              "expanded_url": "https://x.com/RedSkullxxx/status/2111276925985714544/photo/1",
+              "media_key": "3_2111276910441558017",
+              "start": 44,
+              "url": "https://t.co/ogdHrbIiGP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111276925985714544",
+        "lang": "th",
+        "media_metadata": [
+          {
+            "media_key": "3_2111276910441558017"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2849,
+          "like_count": 49,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "มามั่วข้าวมันไก่บ้านงาน หมึกมันไก่ซะด้วย🤤🤤🤤 https://t.co/ogdHrbIiGP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2111286802342666439",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2734,
+          "following_count": 1295,
+          "like_count": 9393,
+          "listed_count": 8,
+          "media_count": 1241,
+          "tweet_count": 5124
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-27T05:48:41.000Z",
+        "description": "Manchester United fan Dm โทรได้ได้ตลอด 24 ชม รับปรึกษาคดีฟรี 081-238 5560 คุณวิโรจน์ สกุลราช เพียงโทรมาแล้วแจ้งว่า Hail hydra!!!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "facebook.com/ohpodgo",
+                "end": 23,
+                "expanded_url": "http://facebook.com/ohpodgo",
+                "start": 0,
+                "url": "https://t.co/1MgnqOxGPc"
+              }
+            ]
+          }
+        },
+        "id": "968362230214520833",
+        "is_identity_verified": false,
+        "location": "กรุงเทพมหานคร, ประเทศไทย",
+        "most_recent_tweet_id": "2111281831412986329",
+        "name": "Red Skull",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/968362230214520833/1769310664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014001723661262848/uk20n8BW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1487066,
+          "following_count": 15556,
+          "like_count": 16048,
+          "listed_count": 188,
+          "media_count": 18983,
+          "tweet_count": 49091
+        },
+        "url": "https://t.co/1MgnqOxGPc",
+        "username": "RedSkullxxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

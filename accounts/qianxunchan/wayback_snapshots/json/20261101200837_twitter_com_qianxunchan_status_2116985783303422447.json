@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2116916289738617292",
+    "created_at": "2026-11-01T20:08:37.000Z",
+    "display_text_range": [
+      14,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T21:08:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116985783303422447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "871898357060354048",
+          "start": 0,
+          "username": "xiaoyige0422"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116985783303422447",
+    "in_reply_to_user_id": "871898357060354048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116916289738617292",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyige0422 生命安全是不是忘记了😂\n洛杉矶公共交通不是有点危险😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 885,
+        "media_key": "3_2116916283753324544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDMJOhbYAAioen.jpg",
+        "width": 1206
+      },
+      {
+        "height": 973,
+        "media_key": "3_2116916283749109760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDMJOgbEAADG6q.jpg",
+        "width": 1206
+      },
+      {
+        "height": 806,
+        "media_key": "3_2116916283795197952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDMJOraUAAciw8.jpg",
+        "width": 1206
+      },
+      {
+        "height": 880,
+        "media_key": "3_2116916283761684480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDMJOja8AAqcMZ.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2116916289738617292",
+        "created_at": "2026-11-01T20:08:37.000Z",
+        "display_text_range": [
+          14,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T21:08:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116985783303422447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "871898357060354048",
+              "start": 0,
+              "username": "xiaoyige0422"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116985783303422447",
+        "in_reply_to_user_id": "871898357060354048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116916289738617292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyige0422 生命安全是不是忘记了😂\n洛杉矶公共交通不是有点危险😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116916283753324544",
+            "3_2116916283749109760",
+            "3_2116916283795197952",
+            "3_2116916283761684480"
+          ]
+        },
+        "author_id": "871898357060354048",
+        "conversation_id": "2116916289738617292",
+        "created_at": "2026-11-01T15:32:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116916289738617292"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/91JlRu9PUa",
+              "end": 164,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116916289738617292/photo/1",
+              "media_key": "3_2116916283753324544",
+              "start": 141,
+              "url": "https://t.co/91JlRu9PUa"
+            },
+            {
+              "display_url": "pic.x.com/91JlRu9PUa",
+              "end": 164,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116916289738617292/photo/1",
+              "media_key": "3_2116916283749109760",
+              "start": 141,
+              "url": "https://t.co/91JlRu9PUa"
+            },
+            {
+              "display_url": "pic.x.com/91JlRu9PUa",
+              "end": 164,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116916289738617292/photo/1",
+              "media_key": "3_2116916283795197952",
+              "start": 141,
+              "url": "https://t.co/91JlRu9PUa"
+            },
+            {
+              "display_url": "pic.x.com/91JlRu9PUa",
+              "end": 164,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116916289738617292/photo/1",
+              "media_key": "3_2116916283761684480",
+              "start": 141,
+              "url": "https://t.co/91JlRu9PUa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116916289738617292",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116916283753324544"
+          },
+          {
+            "media_key": "3_2116916283749109760"
+          },
+          {
+            "media_key": "3_2116916283795197952"
+          },
+          {
+            "media_key": "3_2116916283761684480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🚌 在洛杉矶生活，如果没有自己的汽车，出行可能没有你想象中那么方便！\n\n虽然洛杉矶有公交车、地铁和轻轨，但由于城市面积大、居住区分散，公共交通的覆盖范围和班次密度，相比一些公共交通发达的城市还是有差距的。\n\n如果你在洛杉矶需要乘坐公交车，下面这几个小细节一定要知道！👇\n\n📱 1. 提前查好线路和时间\n\n可以使用 Google Maps 或 LA Metro 官方 App，查询公交线路、发车时间、换乘方式，有些线路还能查看公交车的实时位置。\n\n不用提前一个小时跑去车站傻等啦！😂\n\n🛑 2. 公交车不是每站都停！\n\n这点和国内很多城市的公交车不太一样。\n\n如果站台没有乘客候车，车上也没有人要求下车，司机通常就会直接开过去。\n\n🟡 3. 想下车？记得拉绳！\n\n车厢里通常有一根黄色的拉绳（Stop Request Cord）。\n\n准备下车时，提前拉一下，提醒司机下一站停车。\n\n有些新款公交车则使用下车按钮。\n\n千万别等车到了站才想起来：哎呀，我还没拉绳！🤣\n\n⏰ 4. 提前到站，留出时间！\n\n公交车可能受到路况影响而晚点，尤其是上下班高峰期。\n\n最好提前几分钟到站，给自己留一点余地。\n\n📍 5. 提前确认下车站点\n\n第一次坐某条线路，最好提前用手机导航，留意自己要在哪一站下车，特别是需要换乘的时候。\n\n别一边看手机一边坐过站啦！😅\n\n🚗 在洛杉矶，汽车仍然是很多人的主要出行方式。\n\n但如果你暂时没有汽车，或者想节省交通成本，公交车也是一种选择。\n\n你在美国坐过公交车吗？有没有遇到过什么有趣的事情？欢迎分享！👇"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 492,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🚌 在洛杉矶生活，如果没有自己的汽车，出行可能没有你想象中那么方便！\n\n虽然洛杉矶有公交车、地铁和轻轨，但由于城市面积大、居住区分散，公共交通的覆盖范围和班次密度，相比一些公共交通发达的城市还是有差距的。\n\n如果你在洛杉矶需要乘坐公交车，下面这几个小细节一定要知道！👇\n\n📱 1. https://t.co/91JlRu9PUa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116985783303422447",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2754,
+          "following_count": 1331,
+          "like_count": 9478,
+          "listed_count": 8,
+          "media_count": 1324,
+          "tweet_count": 5487
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-06T01:15:42.000Z",
+        "description": "🚀 First-Generation X Entrepreneur\n🌴 Living in Southern California\n💡 Sharing real life, fresh ideas & my journey to growth",
+        "id": "871898357060354048",
+        "is_identity_verified": true,
+        "location": "Orange County, CA",
+        "most_recent_tweet_id": "2116969885150666885",
+        "name": "富贵人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/871898357060354048/1792103204",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109039604003405824/miOufehy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3844,
+          "following_count": 3956,
+          "like_count": 28073,
+          "listed_count": 6,
+          "media_count": 332,
+          "tweet_count": 4636
+        },
+        "url": "",
+        "username": "xiaoyige0422",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130120029652004864"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2130083484693860634",
+    "created_at": "2026-12-08T01:59:26.000Z",
+    "display_text_range": [
+      9,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T02:59:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130120033364058314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "137946654",
+          "start": 0,
+          "username": "zzxwill"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NiQqUHyS9x",
+          "end": 81,
+          "expanded_url": "https://x.com/qianxunchan/status/2130120033364058314/photo/1",
+          "media_key": "3_2130120029652004864",
+          "start": 58,
+          "url": "https://t.co/NiQqUHyS9x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130120033364058314",
+    "in_reply_to_user_id": "137946654",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130120029652004864"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130083484693860634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zzxwill 我花费仅仅1min找的了hhh\n太熟悉这条街了上面是唐人街🥵\nwaymon我开车最喜欢欺负了咪😋 https://t.co/NiQqUHyS9x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2868,
+        "media_key": "3_2130120029652004864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-04ZBaMAABU8S.jpg",
+        "width": 1320
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130078147714678784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-OyipbAAAJbci.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2130078148465401856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-OylcaIAAbM56.jpg",
+        "width": 2048
+      },
+      {
+        "duration_ms": 31231,
+        "height": 1080,
+        "media_key": "13_2130083157760524288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130083157760524288/img/RXHM5VvV_6Efe8uw.jpg",
+        "public_metrics": {
+          "view_count": 59
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130083157760524288/vid/avc1/1920x1080/ioPYCmQkK4CFRjj1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130083157760524288/pl/Kv6lSurZHkp0eA5G.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130083157760524288/vid/avc1/640x360/3XdjW7rkA9p206uY.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130083157760524288/vid/avc1/1280x720/8fsbARCIttFRm0uT.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130083157760524288/vid/avc1/480x270/GSozETvKpU_KKNCs.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130120029652004864"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130083484693860634",
+        "created_at": "2026-12-08T01:59:26.000Z",
+        "display_text_range": [
+          9,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T02:59:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130120033364058314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "137946654",
+              "start": 0,
+              "username": "zzxwill"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NiQqUHyS9x",
+              "end": 81,
+              "expanded_url": "https://x.com/qianxunchan/status/2130120033364058314/photo/1",
+              "media_key": "3_2130120029652004864",
+              "start": 58,
+              "url": "https://t.co/NiQqUHyS9x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130120033364058314",
+        "in_reply_to_user_id": "137946654",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130120029652004864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130083484693860634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zzxwill 我花费仅仅1min找的了hhh\n太熟悉这条街了上面是唐人街🥵\nwaymon我开车最喜欢欺负了咪😋 https://t.co/NiQqUHyS9x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130078147714678784",
+            "3_2130078148465401856",
+            "13_2130083157760524288"
+          ]
+        },
+        "author_id": "137946654",
+        "conversation_id": "2130083484693860634",
+        "created_at": "2026-12-07T23:34:12.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T00:34:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130083484693860634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/D614FfaOs3",
+              "end": 71,
+              "expanded_url": "https://x.com/zzxwill/status/2130083484693860634/video/1",
+              "media_key": "3_2130078147714678784",
+              "start": 48,
+              "url": "https://t.co/D614FfaOs3"
+            },
+            {
+              "display_url": "pic.x.com/D614FfaOs3",
+              "end": 71,
+              "expanded_url": "https://x.com/zzxwill/status/2130083484693860634/photo/2",
+              "media_key": "3_2130078148465401856",
+              "start": 48,
+              "url": "https://t.co/D614FfaOs3"
+            },
+            {
+              "display_url": "pic.x.com/D614FfaOs3",
+              "end": 71,
+              "expanded_url": "https://x.com/zzxwill/status/2130083484693860634/video/3",
+              "media_key": "13_2130083157760524288",
+              "start": 48,
+              "url": "https://t.co/D614FfaOs3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130083484693860634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130078147714678784"
+          },
+          {
+            "media_key": "3_2130078148465401856"
+          },
+          {
+            "media_key": "13_2130083157760524288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1372,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "上陡坡、下陡坡，谷歌的自动驾驶 Waymo 还是有点吓人。\n另外价格比人类司机好像要便宜很多？ https://t.co/D614FfaOs3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130120033364058314",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1381,
+          "like_count": 9440,
+          "listed_count": 8,
+          "media_count": 1583,
+          "tweet_count": 6443
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-28T06:06:33.000Z",
+        "description": "AI Infra engineer @alibaba_cloud",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 18,
+                "username": "alibaba_cloud"
+              }
+            ]
+          }
+        },
+        "id": "137946654",
+        "is_identity_verified": false,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2130083484693860634",
+        "name": "zzxwill",
+        "pinned_tweet_id": "2122136055898144862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/137946654/1765117397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968671671675678720/Pu87BRd7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8535,
+          "following_count": 4423,
+          "like_count": 24038,
+          "listed_count": 46,
+          "media_count": 3152,
+          "tweet_count": 22667
+        },
+        "url": "",
+        "username": "zzxwill",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

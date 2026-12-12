@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2109086377036169338",
+    "created_at": "2026-10-11T07:45:10.000Z",
+    "display_text_range": [
+      16,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T08:45:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109188543998578853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1924646194040733697",
+          "start": 0,
+          "username": "lumi_shoreline"
+        },
+        {
+          "end": 29,
+          "id": "156219202",
+          "start": 16,
+          "username": "ToshinoAyano"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109188543998578853",
+    "in_reply_to_user_id": "1924646194040733697",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109086377036169338",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lumi_shoreline @ToshinoAyano"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2152,
+        "media_key": "3_2109085335930212352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUT58EkbEAA_SSN.jpg",
+        "width": 2870
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2109086377036169338",
+        "created_at": "2026-10-11T07:45:10.000Z",
+        "display_text_range": [
+          16,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109188543998578853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1924646194040733697",
+              "start": 0,
+              "username": "lumi_shoreline"
+            },
+            {
+              "end": 29,
+              "id": "156219202",
+              "start": 16,
+              "username": "ToshinoAyano"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109188543998578853",
+        "in_reply_to_user_id": "1924646194040733697",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109086377036169338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lumi_shoreline @ToshinoAyano"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109085335930212352"
+          ]
+        },
+        "author_id": "1924646194040733697",
+        "conversation_id": "2109086377036169338",
+        "created_at": "2026-10-11T00:59:11.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T01:59:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109086377036169338"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j5GBA17kyp",
+              "end": 74,
+              "expanded_url": "https://x.com/lumi_shoreline/status/2109086377036169338/photo/1",
+              "media_key": "3_2109085335930212352",
+              "start": 51,
+              "url": "https://t.co/j5GBA17kyp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109086377036169338",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109085335930212352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 8088,
+          "like_count": 619,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "还是这个群的雪糕好，吃着不烧心。\n雪糕可以少，腿照可以少，规矩不能坏。先把规矩立住，雪糕才能越吃越多 https://t.co/j5GBA17kyp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2109188543998578853",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2692,
+          "following_count": 1272,
+          "like_count": 9364,
+          "listed_count": 8,
+          "media_count": 1220,
+          "tweet_count": 5000
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-20T01:59:57.000Z",
+        "description": "",
+        "id": "1924646194040733697",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109150427640119471",
+        "name": "umi",
+        "pinned_tweet_id": "2104419613861920842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1924646194040733697/1747707379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053498886183096320/EwX-zT9Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2646,
+          "following_count": 265,
+          "like_count": 3513,
+          "listed_count": 13,
+          "media_count": 101,
+          "tweet_count": 363
+        },
+        "url": "",
+        "username": "lumi_shoreline",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-16T09:46:30.000Z",
+        "description": "糕大小姐！寄拍大欢迎！已有妻主@兔兔！\n椰子味的Potong，抓住雪糕吃掉雪糕～\n欢迎加入雪糕频道，钟意您来😋\n涩涩日常故事🥵@PotongCoconut\n不卖、不约，谢谢☺️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 63,
+                "username": "PotongCoconut"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Potong_Coconut",
+                "end": 23,
+                "expanded_url": "http://t.me/Potong_Coconut",
+                "start": 0,
+                "url": "https://t.co/lfSkDpxziO"
+              }
+            ]
+          }
+        },
+        "id": "156219202",
+        "is_identity_verified": false,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2109173227708932176",
+        "name": "雪糕Potong🍦",
+        "pinned_tweet_id": "2100417492988694821",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/156219202/1758810265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047558886518112257/RWFVWo6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7223,
+          "following_count": 1554,
+          "like_count": 26619,
+          "listed_count": 31,
+          "media_count": 154,
+          "tweet_count": 13100
+        },
+        "url": "https://t.co/lfSkDpxziO",
+        "username": "ToshinoAyano",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

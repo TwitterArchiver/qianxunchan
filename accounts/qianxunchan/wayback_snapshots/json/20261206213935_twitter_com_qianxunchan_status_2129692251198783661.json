@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129518904586461446",
+    "created_at": "2026-12-06T21:39:35.000Z",
+    "display_text_range": [
+      15,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T22:39:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129692251198783661"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1686341879145877504",
+          "start": 0,
+          "username": "RayAlwaysDay1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129692251198783661",
+    "in_reply_to_user_id": "1686341879145877504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129518904586461446",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RayAlwaysDay1 这玩意最好用的是卡号信息可以变😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2129518383406485504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2Rr-GbkAAtv7I.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129518904586461446",
+        "created_at": "2026-12-06T21:39:35.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T22:39:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129692251198783661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1686341879145877504",
+              "start": 0,
+              "username": "RayAlwaysDay1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129692251198783661",
+        "in_reply_to_user_id": "1686341879145877504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129518904586461446",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RayAlwaysDay1 这玩意最好用的是卡号信息可以变😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129518383406485504"
+          ]
+        },
+        "author_id": "1686341879145877504",
+        "conversation_id": "2129518904586461446",
+        "created_at": "2026-12-06T10:10:46.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:10:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129518904586461446"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oxsD4dXtIi",
+              "end": 157,
+              "expanded_url": "https://x.com/RayAlwaysDay1/status/2129518904586461446/photo/1",
+              "media_key": "3_2129518383406485504",
+              "start": 134,
+              "url": "https://t.co/oxsD4dXtIi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129518904586461446",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129518383406485504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "舒服了！🇺🇸 Apple Cash Card 终于通过身份认证了！\n\n之前反复尝试了很多次，每次都被拒，今天突然收到一封官方验证邮件，抱着试一试的心态随手点了一下，居然直接通过了😂\n\n分享一下目前的 DP：\n已有 ITIN\n目前仅有两期美国信用记录\n此前多次认证失败\n收到官方验证邮件后，Tello流量漫游重新尝试，成功通过😄\n\nApple Cash 的使用场景还是挺丰富的，日常消费、Apple Pay 支付、美国境内转账都能用上～\n\n自此，美区金融又解锁了一块新拼图🧩"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 13570,
+          "like_count": 32,
+          "quote_count": 2,
+          "reply_count": 27,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "舒服了！🇺🇸 Apple Cash Card 终于通过身份认证了！\n\n之前反复尝试了很多次，每次都被拒，今天突然收到一封官方验证邮件，抱着试一试的心态随手点了一下，居然直接通过了😂\n\n分享一下目前的 DP：\n已有 ITIN\n目前仅有两期美国信用记录\n此前多次认证失败 https://t.co/oxsD4dXtIi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129692251198783661",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1380,
+          "like_count": 9435,
+          "listed_count": 8,
+          "media_count": 1570,
+          "tweet_count": 6401
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-01T11:43:44.000Z",
+        "description": "🌏 00后产品经理，瞎折腾的云居民萌新🥳",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rayalwaysday1.github.io/ray-refer-site/",
+                "end": 23,
+                "expanded_url": "https://rayalwaysday1.github.io/ray-refer-site/",
+                "start": 0,
+                "url": "https://t.co/boW054ySGB"
+              }
+            ]
+          }
+        },
+        "id": "1686341879145877504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129606800421081462",
+        "name": "Ray | 云居民（马里奥换头像版）",
+        "pinned_tweet_id": "2129440107283554630",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686341879145877504/1796296394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128446093923102720/hzdMId1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4442,
+          "following_count": 3050,
+          "like_count": 7134,
+          "listed_count": 8,
+          "media_count": 758,
+          "tweet_count": 6804
+        },
+        "url": "https://t.co/boW054ySGB",
+        "username": "RayAlwaysDay1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

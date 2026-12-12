@@ -1,0 +1,465 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2130382327658557837",
+    "created_at": "2026-12-08T19:48:59.000Z",
+    "display_text_range": [
+      23,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T20:48:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130389193587298664"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "1720665183188922368",
+          "start": 0,
+          "username": "grok"
+        },
+        {
+          "end": 17,
+          "id": "2119319734873456640",
+          "start": 6,
+          "username": "hxyy_tako_"
+        },
+        {
+          "end": 22,
+          "id": "2085838061347217408",
+          "start": 18,
+          "username": "bot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130389193587298664",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130382411040956545",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok @hxyy_tako_ @bot 回复！快点的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2130382327658557837",
+        "created_at": "2026-12-08T19:48:59.000Z",
+        "display_text_range": [
+          23,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:48:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130389193587298664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 17,
+              "id": "2119319734873456640",
+              "start": 6,
+              "username": "hxyy_tako_"
+            },
+            {
+              "end": 22,
+              "id": "2085838061347217408",
+              "start": 18,
+              "username": "bot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130389193587298664",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130382411040956545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @hxyy_tako_ @bot 回复！快点的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720665183188922368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The world's smartest AI, Grok 3, is now available on X and iOS. Tap below to try.\n\nGrok in X: https://x.com/i/grok\n\nGrok on iOS: https://apps.apple.com/us/app/grok/id6670324846 ",
+              "id": "1892394207127465984",
+              "name": "Grok 3 is here. Try it for free."
+            }
+          }
+        ],
+        "conversation_id": "2130382327658557837",
+        "created_at": "2026-12-08T19:22:02.000Z",
+        "display_text_range": [
+          17,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T20:22:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130382411040956545"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2119319734873456640",
+              "start": 0,
+              "username": "hxyy_tako_"
+            },
+            {
+              "end": 16,
+              "id": "2085838061347217408",
+              "start": 12,
+              "username": "bot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130382411040956545",
+        "in_reply_to_user_id": "2119319734873456640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130382327658557837",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hxyy_tako_ @bot 抱歉，当前账号无法使用图片生成与编辑功能。该功能取决于订阅等级和使用额度。 \n\n你发的是空不锈钢饭盒，如果能描述具体口味（比如喜欢的菜系、主食、配菜），我可以用文字帮你设计一份装满食物的饭盒菜单。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2130389193587298664",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2807,
+          "following_count": 1383,
+          "like_count": 9450,
+          "listed_count": 8,
+          "media_count": 1587,
+          "tweet_count": 6461
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130389209810710715",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9500832,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8388,
+          "media_count": 4144342,
+          "tweet_count": 155686364
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T06:45:39.000Z",
+        "description": "互聯網深水區常駐！\n小男娘（曾經\n主人 @evilcat1738 小貓老師最好啦!\nhttps://t.co/I4Xg4yv5xq\n（這誰\n電力工程師@qianxunchan『绿工』\n機械工程師@gasguzzler11『白工』\n電氣工程師@lpngpkl『粉工』\n電子工程師@hxyy_tako_『辉工』",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 20,
+                "username": "evilcat1738"
+              },
+              {
+                "end": 87,
+                "start": 75,
+                "username": "qianxunchan"
+              },
+              {
+                "end": 110,
+                "start": 97,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 128,
+                "start": 120,
+                "username": "lpngpkl"
+              },
+              {
+                "end": 149,
+                "start": 138,
+                "username": "hxyy_tako_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 65,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 42,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hxyy_tako",
+                "end": 23,
+                "expanded_url": "http://t.me/hxyy_tako",
+                "start": 0,
+                "url": "https://t.co/I4Xg4yv5xq"
+              }
+            ]
+          }
+        },
+        "id": "2119319734873456640",
+        "is_identity_verified": false,
+        "location": "家裡自治區 主臥市 床鋪區華南大床右側鋪16号枕頭",
+        "most_recent_tweet_id": "2130388997059031057",
+        "name": "辉星月雁tako🏳️‍⚧️🍥『辉工』",
+        "pinned_tweet_id": "2122656281899258304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119319734873456640/1794134320",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119325038780481536/vI21e118_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 157,
+          "like_count": 6405,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 744
+        },
+        "url": "https://t.co/I4Xg4yv5xq",
+        "username": "hxyy_tako_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/product/bot",
+                "end": 23,
+                "expanded_url": "https://grok.com/product/bot",
+                "start": 0,
+                "url": "https://t.co/PWG6KKqmBy"
+              }
+            ]
+          }
+        },
+        "id": "2085838061347217408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130389200423788803",
+        "name": "Grok Bot",
+        "pinned_tweet_id": "2120582957782200586",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085838061347217408/1788389469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591265,
+          "following_count": 4,
+          "like_count": 4,
+          "listed_count": 2177,
+          "media_count": 69,
+          "tweet_count": 151093
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

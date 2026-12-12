@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125003268560707584"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2124924409861595494",
+    "created_at": "2026-11-23T23:07:15.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T00:07:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125003273937780897"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1758943459438997504",
+          "start": 0,
+          "username": "Nanako_QAQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/n30n3KfqPJ",
+          "end": 40,
+          "expanded_url": "https://x.com/qianxunchan/status/2125003273937780897/photo/1",
+          "media_key": "3_2125003268560707584",
+          "start": 17,
+          "url": "https://t.co/n30n3KfqPJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125003273937780897",
+    "in_reply_to_user_id": "1758943459438997504",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125003268560707584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125002537954865272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nanako_QAQ 洗手！😰 https://t.co/n30n3KfqPJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 700,
+        "media_key": "3_2125003268560707584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2HNska4AAUGFP.jpg",
+        "width": 677
+      },
+      {
+        "height": 460,
+        "media_key": "3_2125002535232782336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2GjAtawAAX0oO.jpg",
+        "width": 860
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125003268560707584"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2124924409861595494",
+        "created_at": "2026-11-23T23:07:15.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T00:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125003273937780897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1758943459438997504",
+              "start": 0,
+              "username": "Nanako_QAQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/n30n3KfqPJ",
+              "end": 40,
+              "expanded_url": "https://x.com/qianxunchan/status/2125003273937780897/photo/1",
+              "media_key": "3_2125003268560707584",
+              "start": 17,
+              "url": "https://t.co/n30n3KfqPJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125003273937780897",
+        "in_reply_to_user_id": "1758943459438997504",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125003268560707584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125002537954865272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nanako_QAQ 洗手！😰 https://t.co/n30n3KfqPJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125002535232782336"
+          ]
+        },
+        "author_id": "1758943459438997504",
+        "conversation_id": "2124924409861595494",
+        "created_at": "2026-11-23T23:04:20.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T00:04:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125002537954865272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QFoAFHqOuC",
+              "end": 36,
+              "expanded_url": "https://x.com/Nanako_QAQ/status/2125002537954865272/photo/1",
+              "media_key": "3_2125002535232782336",
+              "start": 13,
+              "url": "https://t.co/QFoAFHqOuC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125002537954865272",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125002535232782336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124947308605592050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan https://t.co/QFoAFHqOuC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2125003273937780897",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2787,
+          "following_count": 1353,
+          "like_count": 9493,
+          "listed_count": 8,
+          "media_count": 1475,
+          "tweet_count": 6044
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-17T19:56:21.000Z",
+        "description": "喜欢一切可爱的东西",
+        "id": "1758943459438997504",
+        "is_identity_verified": true,
+        "location": "LA",
+        "most_recent_tweet_id": "2125002537954865272",
+        "name": "菜々子🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758943459438997504/1726210536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778993168031330304/hEUn3ZXX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 200,
+          "following_count": 207,
+          "like_count": 81,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 681
+        },
+        "url": "",
+        "username": "Nanako_QAQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

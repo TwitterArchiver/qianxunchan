@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124073013884891136"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2124073022005108878",
+    "created_at": "2026-11-21T09:30:46.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:30:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124073022005108878"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vWyTwd7zzU",
+          "end": 166,
+          "expanded_url": "https://x.com/qianxunchan/status/2124073022005108878/photo/1",
+          "media_key": "3_2124073013884891136",
+          "start": 143,
+          "url": "https://t.co/vWyTwd7zzU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124073022005108878",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124073013884891136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "这是我在精神病院老年科吃了半年的饼干\n每次吃还是那个味….\n但是感觉不一样了。\n已经没有那种小心翼翼不舍得吃的感觉\n我经常买了一包之后怕有人偷然后藏起来\n我经常藏在裤子里或者枕头底下…\n枕头底下会压碎…\n所以后面把所有饼干放着裤子里\n走路经常会掉裤子\n后面干脆把饼干放进喝水的杯子里面\n也算方便吃了😂\n坐在冰冰凉凉的椅子上慢慢撕开饼干塑料\n比较难撕开也怕损坏饼干\n然后吃一口先别咬慢慢含着让慢慢渗出的口水浸湿饼干然后思考一下什么时候能见到医生，虽然住的麻木了但是还是有两个重要的思想钢印记住：什么时候见医生谈谈如何旁敲侧击看看家里面；然后看看什么时候吃饭然后赶紧去抢饭去吃\n（虽然这帮傻逼为了养人坑医保压根没给什么好伙食）\n等饼干被浸软后拿起杯子喝一口水含住\n等含累了就把水带饼干吞下去😋\n为什么选择吃饼干？\n因为饼干最便宜量也最多能填饱那个吃不下垃圾猪食的胃….."
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这是我在精神病院老年科吃了半年的饼干\n每次吃还是那个味….\n但是感觉不一样了。\n已经没有那种小心翼翼不舍得吃的感觉\n我经常买了一包之后怕有人偷然后藏起来\n我经常藏在裤子里或者枕头底下…\n枕头底下会压碎…\n所以后面把所有饼干放着裤子里\n走路经常会掉裤子\n后面干脆把饼干放进喝水的杯子里面 https://t.co/vWyTwd7zzU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2124073013884891136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXo5Jv2aMAAjbCm.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124073013884891136"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2124073022005108878",
+        "created_at": "2026-11-21T09:30:46.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:30:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124073022005108878"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vWyTwd7zzU",
+              "end": 166,
+              "expanded_url": "https://x.com/qianxunchan/status/2124073022005108878/photo/1",
+              "media_key": "3_2124073013884891136",
+              "start": 143,
+              "url": "https://t.co/vWyTwd7zzU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124073022005108878",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124073013884891136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这是我在精神病院老年科吃了半年的饼干\n每次吃还是那个味….\n但是感觉不一样了。\n已经没有那种小心翼翼不舍得吃的感觉\n我经常买了一包之后怕有人偷然后藏起来\n我经常藏在裤子里或者枕头底下…\n枕头底下会压碎…\n所以后面把所有饼干放着裤子里\n走路经常会掉裤子\n后面干脆把饼干放进喝水的杯子里面\n也算方便吃了😂\n坐在冰冰凉凉的椅子上慢慢撕开饼干塑料\n比较难撕开也怕损坏饼干\n然后吃一口先别咬慢慢含着让慢慢渗出的口水浸湿饼干然后思考一下什么时候能见到医生，虽然住的麻木了但是还是有两个重要的思想钢印记住：什么时候见医生谈谈如何旁敲侧击看看家里面；然后看看什么时候吃饭然后赶紧去抢饭去吃\n（虽然这帮傻逼为了养人坑医保压根没给什么好伙食）\n等饼干被浸软后拿起杯子喝一口水含住\n等含累了就把水带饼干吞下去😋\n为什么选择吃饼干？\n因为饼干最便宜量也最多能填饱那个吃不下垃圾猪食的胃….."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是我在精神病院老年科吃了半年的饼干\n每次吃还是那个味….\n但是感觉不一样了。\n已经没有那种小心翼翼不舍得吃的感觉\n我经常买了一包之后怕有人偷然后藏起来\n我经常藏在裤子里或者枕头底下…\n枕头底下会压碎…\n所以后面把所有饼干放着裤子里\n走路经常会掉裤子\n后面干脆把饼干放进喝水的杯子里面 https://t.co/vWyTwd7zzU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2124073022005108878",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 1354,
+          "like_count": 9480,
+          "listed_count": 8,
+          "media_count": 1459,
+          "tweet_count": 5981
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

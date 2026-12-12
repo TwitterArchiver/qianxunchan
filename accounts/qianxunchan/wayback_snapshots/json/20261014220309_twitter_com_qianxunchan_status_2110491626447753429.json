@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2110193172450328622",
+    "created_at": "2026-10-14T22:03:09.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T23:03:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110491626447753429"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2003436092046131200",
+          "start": 0,
+          "username": "OpheliaLiBaka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110491626447753429",
+    "in_reply_to_user_id": "2003436092046131200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110356801246179754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OpheliaLiBaka 推特私信好奇怪就没有人给我发过骚扰🥱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2110193172450328622",
+        "created_at": "2026-10-14T22:03:09.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T23:03:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110491626447753429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2003436092046131200",
+              "start": 0,
+              "username": "OpheliaLiBaka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110491626447753429",
+        "in_reply_to_user_id": "2003436092046131200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110356801246179754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OpheliaLiBaka 推特私信好奇怪就没有人给我发过骚扰🥱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2003436092046131200",
+        "conversation_id": "2110193172450328622",
+        "created_at": "2026-10-14T13:07:24.000Z",
+        "display_text_range": [
+          13,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:07:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110356801246179754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110356801246179754",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 187,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110193172450328622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan 老外性骚扰的不挺多的，就是你没怎么见到过，我之前就在我推特私信里见到有很多说英文的xsr的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2110491626447753429",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2703,
+          "following_count": 1286,
+          "like_count": 9363,
+          "listed_count": 8,
+          "media_count": 1230,
+          "tweet_count": 5062
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-23T12:03:04.000Z",
+        "description": "我是古希臘掌管🍟的神。\n(➕qq or wx🚪10rmb)只是聊天的话直接私聊就行\n可以找我談談心 ╰(´︶`)╯，只要我在的話都可以陪你聊聊～\n（主要是沒什麼人陪我說話，也不太會聊天，如果不小心說錯話的話請別太在意，阿巴阿巴 (｡•́︿•̀｡)傻逼台獨死一邊\n如果有幫助到你的話歡迎關注我！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/88768743",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/88768743",
+                "start": 0,
+                "url": "https://t.co/Mvnt5vDvnw"
+              }
+            ]
+          }
+        },
+        "id": "2003436092046131200",
+        "is_identity_verified": false,
+        "location": "Cyberstan",
+        "most_recent_tweet_id": "2110384118299259109",
+        "name": "马桶里的土豆地雷",
+        "pinned_tweet_id": "2108453672216891534",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003436092046131200/1789574258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100139555173351424/3br6BwW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 1928,
+          "like_count": 7590,
+          "listed_count": 0,
+          "media_count": 368,
+          "tweet_count": 3004
+        },
+        "url": "https://t.co/Mvnt5vDvnw",
+        "username": "OpheliaLiBaka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

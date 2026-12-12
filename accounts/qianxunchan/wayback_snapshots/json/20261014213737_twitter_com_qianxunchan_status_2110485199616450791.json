@@ -1,0 +1,438 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2110485199616450791",
+    "created_at": "2026-10-14T21:37:37.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T22:37:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110485199616450791"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/0x_kaize/statu…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/0x_kaize/status/2110304216212271318",
+          "start": 15,
+          "url": "https://t.co/TFbyHUjv5x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110485199616450791",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110304216212271318",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我刚充一年的p+我爽死了都😂 https://t.co/TFbyHUjv5x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1410,
+        "media_key": "3_2110304188668248064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlOeo2XAAAY8RJ.jpg",
+        "width": 2154
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2110485199616450791",
+        "created_at": "2026-10-14T21:37:37.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T22:37:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110485199616450791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/0x_kaize/statu…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/0x_kaize/status/2110304216212271318",
+              "start": 15,
+              "url": "https://t.co/TFbyHUjv5x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110485199616450791",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110304216212271318",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我刚充一年的p+我爽死了都😂 https://t.co/TFbyHUjv5x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110304188668248064"
+          ]
+        },
+        "author_id": "1705329284745764864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2110304216212271318",
+        "created_at": "2026-10-14T09:38:27.000Z",
+        "display_text_range": [
+          0,
+          289
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:38:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110304216212271318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6uoEm7U4OO",
+              "end": 313,
+              "expanded_url": "https://x.com/0x_kaize/status/2110304216212271318/photo/1",
+              "media_key": "3_2110304188668248064",
+              "start": 290,
+              "url": "https://t.co/6uoEm7U4OO"
+            },
+            {
+              "display_url": "x.com/0x_kaize/statu…",
+              "end": 337,
+              "expanded_url": "https://twitter.com/0x_kaize/status/2110055685048209702",
+              "start": 314,
+              "url": "https://t.co/OLduI7E6UR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110304216212271318",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2110304188668248064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "X just cut a $90 AI bundle to $30\n\nBefore: SuperGrok + Cursor Pro + X Premium+ = $90\n\nNow: $30\n\nWhat's inside:\n\n> Grok Chat, Voice, Imagine and Build with the latest Grok models\n\n> Grok Bot, your AI agent that works across apps\n\n> Cursor with cloud agents, Bugbot and Origin\n\n> full X Premium+: ad-free, preferred @handle, top reply boost\n\n> 4x the usage of the $8 plan\n\nThe catch:\n\nEverything runs on ONE shared weekly pool, so Grok Bot, Grok and your Cursor coding all burn the same tank\n\nClaude or GPT inside Cursor aren't included at all, they bill at API prices from the first request\n\nThe plan got 3x cheaper, but many people still complain that their limits are being used up too quickly, so I've written an article on this topic\n\nHow to Use the Grok Bot and Never Go Over the Limits:"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 17960,
+          "like_count": 115,
+          "quote_count": 2,
+          "reply_count": 22,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110055685048209702",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "X just cut a $90 AI bundle to $30\n\nBefore: SuperGrok + Cursor Pro + X Premium+ = $90\n\nNow: $30\n\nWhat's inside:\n\n&gt; Grok Chat, Voice, Imagine and Build with the latest Grok models\n\n&gt; Grok Bot, your AI agent that works across apps\n\n&gt; Cursor with cloud agents, Bugbot and Origin\n\n&gt; https://t.co/6uoEm7U4OO https://t.co/OLduI7E6UR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2110485199616450791",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2704,
+          "following_count": 1286,
+          "like_count": 9361,
+          "listed_count": 8,
+          "media_count": 1230,
+          "tweet_count": 5061
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-22T21:13:01.000Z",
+        "description": "AI dev | builder - posting about AI / personal experience. dms open..\n\nMaestro @ bot @ grok @ X",
+        "id": "1705329284745764864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110304216212271318",
+        "name": "kaize",
+        "pinned_tweet_id": "2082077973465931777",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1705329284745764864/1791645220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107798334324846592/nA8R9M4L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23620,
+          "following_count": 713,
+          "like_count": 101031,
+          "listed_count": 294,
+          "media_count": 3499,
+          "tweet_count": 31905
+        },
+        "url": "",
+        "username": "0x_kaize",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

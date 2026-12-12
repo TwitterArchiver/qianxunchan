@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2119312760827994613",
+    "created_at": "2026-11-09T02:37:15.000Z",
+    "display_text_range": [
+      38,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:37:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119620301524979764"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1502342387770998785",
+          "start": 0,
+          "username": "kelisidad123"
+        },
+        {
+          "end": 25,
+          "id": "1555884687964327936",
+          "start": 14,
+          "username": "hackdeacon"
+        },
+        {
+          "end": 37,
+          "id": "2067675948074582016",
+          "start": 26,
+          "username": "johnternus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119620301524979764",
+    "in_reply_to_user_id": "1502342387770998785",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119619338156306533",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kelisidad123 @hackdeacon @johnternus 如果在宿舍，舍友会下来把我皮剥了😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2119312760827994613",
+        "created_at": "2026-11-09T02:37:15.000Z",
+        "display_text_range": [
+          38,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119620301524979764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1502342387770998785",
+              "start": 0,
+              "username": "kelisidad123"
+            },
+            {
+              "end": 25,
+              "id": "1555884687964327936",
+              "start": 14,
+              "username": "hackdeacon"
+            },
+            {
+              "end": 37,
+              "id": "2067675948074582016",
+              "start": 26,
+              "username": "johnternus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119620301524979764",
+        "in_reply_to_user_id": "1502342387770998785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119619338156306533",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kelisidad123 @hackdeacon @johnternus 如果在宿舍，舍友会下来把我皮剥了😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1502342387770998785",
+        "conversation_id": "2119312760827994613",
+        "created_at": "2026-11-09T02:33:25.000Z",
+        "display_text_range": [
+          37,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:33:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119619338156306533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1758508742780567552",
+              "start": 0,
+              "username": "qianxunchan"
+            },
+            {
+              "end": 24,
+              "id": "1555884687964327936",
+              "start": 13,
+              "username": "hackdeacon"
+            },
+            {
+              "end": 36,
+              "id": "2067675948074582016",
+              "start": 25,
+              "username": "johnternus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119619338156306533",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119571077911499254",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qianxunchan @hackdeacon @johnternus 你可以喊sirl打开手电筒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2119620301524979764",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2796,
+          "following_count": 1353,
+          "like_count": 9528,
+          "listed_count": 8,
+          "media_count": 1377,
+          "tweet_count": 5731
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-11T17:55:29.000Z",
+        "description": "2778",
+        "id": "1502342387770998785",
+        "is_identity_verified": false,
+        "location": "看你爹主页干什么",
+        "most_recent_tweet_id": "2119619338156306533",
+        "name": "31",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113575083113603072/vh0ct3M9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 95,
+          "like_count": 425,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 701
+        },
+        "url": "",
+        "username": "kelisidad123",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-06T11:53:21.000Z",
+        "description": "𝑨𝒕𝒕𝒆𝒏𝒕𝒊𝒐𝒏 𝒊𝒔 𝑨𝒍𝒍 𝒀𝒐𝒖 𝑵𝒆𝒆𝒅",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hackdeacon.cn",
+                "end": 23,
+                "expanded_url": "https://hackdeacon.cn",
+                "start": 0,
+                "url": "https://t.co/z3qbwf2gU1"
+              }
+            ]
+          }
+        },
+        "id": "1555884687964327936",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2119606189634003107",
+        "name": "黑衣执事",
+        "pinned_tweet_id": "2116823043515527370",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1555884687964327936/1746430136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919292411702099968/b2_Ji-F5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10599,
+          "following_count": 10397,
+          "like_count": 30737,
+          "listed_count": 3,
+          "media_count": 1549,
+          "tweet_count": 13425
+        },
+        "url": "https://t.co/z3qbwf2gU1",
+        "username": "hackdeacon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1892248257516224513/SzZdRSkx_bigger.png",
+          "description": "Apple",
+          "url": "https://twitter.com/Apple",
+          "user_id": [
+            "380749300"
+          ]
+        },
+        "created_at": "2026-06-18T18:28:56.000Z",
+        "description": " CEO",
+        "id": "2067675948074582016",
+        "is_identity_verified": false,
+        "location": "Cupertino",
+        "most_recent_tweet_id": "2118770565100265570",
+        "name": "John Ternus",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067675948074582016/1793207183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115490369572048896/p_THxEXx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099480,
+          "following_count": 3,
+          "like_count": 0,
+          "listed_count": 1400,
+          "media_count": 14,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "johnternus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

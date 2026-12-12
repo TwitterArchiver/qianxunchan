@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129708789343703041"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2129643799911805380",
+    "created_at": "2026-12-06T22:45:18.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T23:45:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129708791847657485"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/aObKfAO9PV",
+          "end": 38,
+          "expanded_url": "https://x.com/qianxunchan/status/2129708791847657485/photo/1",
+          "media_key": "3_2129708789343703041",
+          "start": 15,
+          "url": "https://t.co/aObKfAO9PV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129708791847657485",
+    "in_reply_to_user_id": "1758508742780567552",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129708789343703041"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129643799911805380",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "为什么要举报别人交通违法呢😂 https://t.co/aObKfAO9PV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 660,
+        "media_key": "3_2129708789343703041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4-3Dfb0AESr8k.jpg",
+        "width": 1260
+      },
+      {
+        "height": 480,
+        "media_key": "3_2129643797651103744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4DwCkboAASIs3.jpg",
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129708789343703041"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2129643799911805380",
+        "created_at": "2026-12-06T22:45:18.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T23:45:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129708791847657485"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aObKfAO9PV",
+              "end": 38,
+              "expanded_url": "https://x.com/qianxunchan/status/2129708791847657485/photo/1",
+              "media_key": "3_2129708789343703041",
+              "start": 15,
+              "url": "https://t.co/aObKfAO9PV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129708791847657485",
+        "in_reply_to_user_id": "1758508742780567552",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129708789343703041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129643799911805380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么要举报别人交通违法呢😂 https://t.co/aObKfAO9PV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129643797651103744"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129643799911805380",
+        "created_at": "2026-12-06T18:27:03.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129643799911805380"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "-, 视频播放量 381281、弹幕量 2905、点赞数 50214、投硬币枚数 26184、收藏人数 5445、转发人数 2723, 视频作者 拉赫玛尼诺夫7, 作者简介 公民依法享有监督检举权，客观现场取证，记录交通、渣土违法行为。内容仅陈述所见，不捏造歪曲、不诬告陷害。不带货不非法收受财物，直播仅为安全考虑，相关视频：遮牌闯灯上高架，艰难追踪反被对方嘲讽，污牌挂车连闯15个红灯！南京、丹阳交警连夜联动处置，“他闯红灯，凭什么要我担责？”交警判罚引爆车主怒火！，好像吃到大瓜了！，我在苏州交警语言不当后进行举报后的交警支队面向群众的反馈（可以这么说吗，“人家也不容易”，遮牌上高架只罚200，法外狂徒，大胆司机醉驾冲卡撞飞交警，还疯狂叫嚣，结局舒适了，苏州交警的道歉，略显多余了，高速交警惩戒龟速车辆「限速120开60」，不是兄弟，你管这玩意儿叫老头乐？",
+              "display_url": "b23.tv/kxUte4z",
+              "end": 51,
+              "expanded_url": "https://b23.tv/kxUte4z",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2129643809827172352/9yfBD9oE?format=jpg&name=orig",
+                  "width": 1118
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129643809827172352/9yfBD9oE?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 28,
+              "status": 200,
+              "title": "半挂连续闯红灯、上高架！交警拦截现场处置_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1Uk11zgEMK/?-Arouter=story&buvid=Y94DDE99AA18328F4E9FBBD89BDB6C0C075C&from_spmid=tm.recommend.0.0&is_story_h5=false&mid=7rCVgu7uIHGlIA7Ek14DKQ%3D%3D&p=1&plat_id=163&share_from=ugc&share_medium=iphone&share_plat=ios&share_session_id=ABF5DCA8-E9D5-470F-90E0-0F72AA0BAC7D&share_source=COPY&share_tag=s_i&spmid=main.ugc-video-detail-vertical.0.0&timestamp=1796581577&unique_k=kxUte4z&up_id=3494360876320950",
+              "url": "https://t.co/E9M9aSkhKh"
+            },
+            {
+              "display_url": "pic.x.com/55O4UnIlxQ",
+              "end": 112,
+              "expanded_url": "https://x.com/qianxunchan/status/2129643799911805380/photo/1",
+              "media_key": "3_2129643797651103744",
+              "start": 89,
+              "url": "https://t.co/55O4UnIlxQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129643799911805380",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129643797651103744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 132,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【半挂连续闯红灯、上高架！交警拦截现场处置-哔哩哔哩】 https://t.co/E9M9aSkhKh\n\n“不要以为你是网红”“你以为你这样很正义吗”\n神了……\n源自：交警？！ https://t.co/55O4UnIlxQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "给岁月以文明不是给文明以岁月\n\ntg在推下方网站\nQ群667335570\n精神科医生: @Kal4shn1kOv\n心理科医生: @gasguzzler11\n小号:@yansuichan\n\n保质期:常温储存约100年\n规格:1.8m 60kg\n爱好:闲逛 彩六 女装 水弹\n常驻:南加州 | 祖籍:广东江门\n专业:傻杯电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "Kal4shn1kOv"
+              },
+              {
+                "end": 77,
+                "start": 64,
+                "username": "gasguzzler11"
+              },
+              {
+                "end": 92,
+                "start": 81,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2129708791847657485",
+        "name": "绿色杯子千尋醬『绿工』🍥❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 1380,
+          "like_count": 9435,
+          "listed_count": 8,
+          "media_count": 1571,
+          "tweet_count": 6402
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

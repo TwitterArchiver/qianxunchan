@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102167332030468096"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "conversation_id": "2102167334790287762",
+    "created_at": "2026-09-21T22:45:23.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-21T23:45:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2102167334790287762"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "1720665183188922368",
+          "start": 0,
+          "username": "grok"
+        },
+        {
+          "end": 10,
+          "id": "2085838061347217408",
+          "start": 6,
+          "username": "bot"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/teNYPcNCmZ",
+          "end": 65,
+          "expanded_url": "https://x.com/qianxunchan/status/2102167334790287762/photo/1",
+          "media_key": "3_2102167332030468096",
+          "start": 42,
+          "url": "https://t.co/teNYPcNCmZ"
+        },
+        {
+          "display_url": "x.com/sorcerer1311/s…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/sorcerer1311/status/2101963945464701220",
+          "start": 66,
+          "url": "https://t.co/BmMfLA5Io4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102167334790287762",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2102167332030468096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101963945464701220",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok @bot \n帮我按照我账号的口味生成一个装满食物的饭盒😋\n要求生成图片 https://t.co/teNYPcNCmZ https://t.co/BmMfLA5Io4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1452,
+        "media_key": "3_2102167332030468096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSxmDPwbUAA9h8A.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1452,
+        "media_key": "3_2101963935205502976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSutD_ibMAAgcp8.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102167332030468096"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "conversation_id": "2102167334790287762",
+        "created_at": "2026-09-21T22:45:23.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T23:45:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102167334790287762"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            },
+            {
+              "end": 10,
+              "id": "2085838061347217408",
+              "start": 6,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/teNYPcNCmZ",
+              "end": 65,
+              "expanded_url": "https://x.com/qianxunchan/status/2102167334790287762/photo/1",
+              "media_key": "3_2102167332030468096",
+              "start": 42,
+              "url": "https://t.co/teNYPcNCmZ"
+            },
+            {
+              "display_url": "x.com/sorcerer1311/s…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/sorcerer1311/status/2101963945464701220",
+              "start": 66,
+              "url": "https://t.co/BmMfLA5Io4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102167334790287762",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102167332030468096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101963945464701220",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok @bot \n帮我按照我账号的口味生成一个装满食物的饭盒😋\n要求生成图片 https://t.co/teNYPcNCmZ https://t.co/BmMfLA5Io4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101963935205502976"
+          ]
+        },
+        "author_id": "2041449281677045760",
+        "conversation_id": "2101963945464701220",
+        "created_at": "2026-09-21T09:17:11.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T10:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101963945464701220"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 38,
+              "id": "1720665183188922368",
+              "start": 33,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r5lsvaUZFc",
+              "end": 62,
+              "expanded_url": "https://x.com/Sorcerer1311/status/2101963945464701220/photo/1",
+              "media_key": "3_2101963935205502976",
+              "start": 39,
+              "url": "https://t.co/r5lsvaUZFc"
+            },
+            {
+              "display_url": "x.com/mtf_yuer/statu…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/mtf_yuer/status/2101951481352221006",
+              "start": 63,
+              "url": "https://t.co/KvnjnBxRXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101963945464701220",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2101963935205502976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1010,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101951481352221006",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“根据你知道的关于我的一切，把这个容器两面都填满，要求生成图片”\n@grok https://t.co/r5lsvaUZFc https://t.co/KvnjnBxRXM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2102167334790287762",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2100364937591955834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2683,
+          "following_count": 1255,
+          "like_count": 9289,
+          "listed_count": 9,
+          "media_count": 1188,
+          "tweet_count": 4774
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2102167351449767947",
+        "name": "Grok",
+        "pinned_tweet_id": "2099876430561632548",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9090718,
+          "following_count": 4,
+          "like_count": 140,
+          "listed_count": 7659,
+          "media_count": 3949990,
+          "tweet_count": 136407159
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "前世假死过， 互fo寻回中｜ 06 ｜ enby/MTF｜Queer｜ENTP｜公路车｜精英社会自由主义｜AI/美股/理工/生物/哲学/政经｜Cantonese｜药物收藏家｜NPD｜  🚪28.8｜同类可免互fo可面哦",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2102073111227273488",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2045889078865072444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1562,
+          "following_count": 1148,
+          "like_count": 3096,
+          "listed_count": 4,
+          "media_count": 647,
+          "tweet_count": 4596
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_bigger.jpg",
+          "description": "SpaceXAI",
+          "url": "https://twitter.com/SpaceXAI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.ai/bot",
+                "end": 23,
+                "expanded_url": "http://x.ai/bot",
+                "start": 0,
+                "url": "https://t.co/eiTp8LmTiV"
+              }
+            ]
+          }
+        },
+        "id": "2085838061347217408",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2101014479299617188",
+        "name": "Grok Bot",
+        "pinned_tweet_id": "2087224798078517251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085838061347217408/1788389469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303150,
+          "following_count": 4,
+          "like_count": 0,
+          "listed_count": 1054,
+          "media_count": 26,
+          "tweet_count": 74
+        },
+        "url": "https://t.co/eiTp8LmTiV",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

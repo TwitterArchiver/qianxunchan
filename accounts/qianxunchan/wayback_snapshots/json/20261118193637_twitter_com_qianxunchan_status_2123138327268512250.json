@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2122995746991677853",
+    "created_at": "2026-11-18T19:36:37.000Z",
+    "display_text_range": [
+      16,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T20:36:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123138327268512250"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1763034943599607808",
+          "start": 0,
+          "username": "moonlight_ruri"
+        },
+        {
+          "end": 34,
+          "id": "1577962866182799360",
+          "start": 21,
+          "username": "gasguzzler11"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123138327268512250",
+    "in_reply_to_user_id": "1763034943599607808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122995746991677853",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@moonlight_ruri 亚利桑那🤔@gasguzzler11"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 731,
+        "media_key": "3_2122995735256018944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZlX4OasAAxFkp.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2122995746991677853",
+        "created_at": "2026-11-18T19:36:37.000Z",
+        "display_text_range": [
+          16,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T20:36:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123138327268512250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1763034943599607808",
+              "start": 0,
+              "username": "moonlight_ruri"
+            },
+            {
+              "end": 34,
+              "id": "1577962866182799360",
+              "start": 21,
+              "username": "gasguzzler11"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123138327268512250",
+        "in_reply_to_user_id": "1763034943599607808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122995746991677853",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@moonlight_ruri 亚利桑那🤔@gasguzzler11"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122995735256018944"
+          ]
+        },
+        "author_id": "1763034943599607808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1465735561230962690",
+              "name": "Pride Month"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1664343480645066763",
+              "name": "Pride Month 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1465735561230962690",
+              "name": "Pride Month"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1664343480645066763",
+              "name": "Pride Month 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Phoenix",
+              "id": "1012383668378132480",
+              "name": "Phoenix"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Arizona",
+              "id": "1004434267835809792",
+              "name": "Arizona"
+            }
+          }
+        ],
+        "conversation_id": "2122995746991677853",
+        "created_at": "2026-11-18T10:10:04.000Z",
+        "display_text_range": [
+          0,
+          272
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:10:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122995746991677853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kTHV3b2PJy",
+              "end": 296,
+              "expanded_url": "https://x.com/moonlight_ruri/status/2122995746991677853/photo/1",
+              "media_key": "3_2122995735256018944",
+              "start": 273,
+              "url": "https://t.co/kTHV3b2PJy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122995746991677853",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122995735256018944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🏳️‍⚧️ The Transgender Pride Flag\n\nThe Transgender Pride Flag was designed by American transgender activist Monica Helms in 1999. It was first publicly displayed at the Phoenix Pride Parade in Arizona in 2000.\n\nThe flag has five horizontal stripes:\n\n🩵 Light blue represents traditional baby boys.\n🩷 Pink represents traditional baby girls.\n🤍 White represents transgender people who are transitioning, intersex people, non-binary people, and those who do not identify with a specific gender.\n\nThe flag is symmetrical, meaning it looks the same when turned upside down. This symbolizes that transgender people are valid regardless of their journey or stage of transition.\n\nIn 2014, Monica Helms donated the original flag to the Smithsonian National Museum of American History.\n\nUnlike the rainbow flag, which represents the broader LGBTQ+ community, the transgender flag specifically represents transgender people, their identities, equality, and acceptance.\n\nIt is more than just a flag; it is a symbol of identity, freedom, and the right to be yourself. ❤️"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 634,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🏳️‍⚧️ The Transgender Pride Flag\n\nThe Transgender Pride Flag was designed by American transgender activist Monica Helms in 1999. It was first publicly displayed at the Phoenix Pride Parade in Arizona in 2000.\n\nThe flag has five horizontal stripes:\n\n🩵 Light blue represents https://t.co/kTHV3b2PJy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFv3yW"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2123138327268512250",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121289489998045185/vmGhFkxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2792,
+          "following_count": 1361,
+          "like_count": 9510,
+          "listed_count": 8,
+          "media_count": 1440,
+          "tweet_count": 5926
+        },
+        "url": "https://t.co/bijLbFv3yW",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-02-29T02:55:00.000Z",
+        "description": "小天使｜蓝v必回｜femboy｜ENname：LunaRuri｜EN CN JP｜little angel｜Random thoughts｜Humor｜Entertainment｜beauty share｜Verified users follow back｜Submissions welcome｜Thanks",
+        "id": "1763034943599607808",
+        "is_identity_verified": true,
+        "location": "蓝v必回请耐心等待，有CD",
+        "most_recent_tweet_id": "2123072578206285825",
+        "name": "月璃_LunaRuri🏳️‍⚧️🍥🌸",
+        "pinned_tweet_id": "2064979619095392478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1763034943599607808/1786895939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064945472159272961/vaDy2Hdw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18717,
+          "following_count": 1656,
+          "like_count": 1176,
+          "listed_count": 41,
+          "media_count": 712,
+          "tweet_count": 3420
+        },
+        "url": "",
+        "username": "moonlight_ruri",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-06T10:04:18.000Z",
+        "description": "这天命，我信；但我不认",
+        "id": "1577962866182799360",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2123136781608718475",
+        "name": "白毛夏Rorschach",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577962866182799360/1676204746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1852281427372695552/1pYlSXnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1069,
+          "following_count": 928,
+          "like_count": 9197,
+          "listed_count": 5,
+          "media_count": 126,
+          "tweet_count": 10110
+        },
+        "url": "",
+        "username": "gasguzzler11",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2116560970999013655",
+    "created_at": "2026-10-31T19:37:56.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T20:37:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116615673803874400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1855508167",
+          "start": 0,
+          "username": "Simoncuocuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116615673803874400",
+    "in_reply_to_user_id": "1855508167",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116560970999013655",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Simoncuocuo 这黄瓜吧🤭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116560967773609984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-I_HWaYAA9-NL.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2116560970999013655",
+        "created_at": "2026-10-31T19:37:56.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T20:37:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116615673803874400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1855508167",
+              "start": 0,
+              "username": "Simoncuocuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116615673803874400",
+        "in_reply_to_user_id": "1855508167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116560970999013655",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Simoncuocuo 这黄瓜吧🤭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116560967773609984"
+          ]
+        },
+        "author_id": "1855508167",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116560970999013655",
+        "created_at": "2026-10-31T16:00:33.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:00:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116560970999013655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hxWqT1o7JE",
+              "end": 35,
+              "expanded_url": "https://x.com/Simoncuocuo/status/2116560970999013655/photo/1",
+              "media_key": "3_2116560967773609984",
+              "start": 12,
+              "url": "https://t.co/hxWqT1o7JE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116560970999013655",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116560967773609984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 366,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "萝卜软成这样还能吃吗？ https://t.co/hxWqT1o7JE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116615673803874400",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2753,
+          "following_count": 1329,
+          "like_count": 9469,
+          "listed_count": 8,
+          "media_count": 1311,
+          "tweet_count": 5458
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-11T21:17:25.000Z",
+        "description": "Life, and Money. Tesla is our future, and selling options will retire you earlier! Energy, Nuclear, Chips, and AI!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@drivewithcuoc…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@drivewithcuocuo",
+                "start": 0,
+                "url": "https://t.co/bNPPUTO3ka"
+              }
+            ]
+          }
+        },
+        "id": "1855508167",
+        "is_identity_verified": false,
+        "location": "Colorado, USA",
+        "most_recent_tweet_id": "2116597730843951166",
+        "name": "TeslaFan Colorado",
+        "pinned_tweet_id": "2109845548337660245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1855508167/1791156063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106887052633812992/GzBWF4wR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7802,
+          "following_count": 6060,
+          "like_count": 12623,
+          "listed_count": 19,
+          "media_count": 4583,
+          "tweet_count": 39035
+        },
+        "url": "https://t.co/bNPPUTO3ka",
+        "username": "Simoncuocuo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

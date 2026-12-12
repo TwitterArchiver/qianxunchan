@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113722453944082432",
+        "3_2113722453868609536",
+        "3_2113722453877030912",
+        "3_2113722453902163968"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2113722498185605551",
+    "created_at": "2026-10-23T20:01:29.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T21:01:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113722498185605551"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oqtrW2KZ5l",
+          "end": 169,
+          "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+          "media_key": "3_2113722453944082432",
+          "start": 146,
+          "url": "https://t.co/oqtrW2KZ5l"
+        },
+        {
+          "display_url": "pic.x.com/oqtrW2KZ5l",
+          "end": 169,
+          "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+          "media_key": "3_2113722453868609536",
+          "start": 146,
+          "url": "https://t.co/oqtrW2KZ5l"
+        },
+        {
+          "display_url": "pic.x.com/oqtrW2KZ5l",
+          "end": 169,
+          "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+          "media_key": "3_2113722453877030912",
+          "start": 146,
+          "url": "https://t.co/oqtrW2KZ5l"
+        },
+        {
+          "display_url": "pic.x.com/oqtrW2KZ5l",
+          "end": 169,
+          "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+          "media_key": "3_2113722453902163968",
+          "start": 146,
+          "url": "https://t.co/oqtrW2KZ5l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113722498185605551",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113722453944082432"
+      },
+      {
+        "media_key": "3_2113722453868609536"
+      },
+      {
+        "media_key": "3_2113722453877030912"
+      },
+      {
+        "media_key": "3_2113722453902163968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 185,
+            "start": 183,
+            "tag": "A"
+          }
+        ]
+      },
+      "text": "妈的今天吃了一碗巨烧心的面：\n挑挑毛病：\n1 猪肉焯水没炒好，煮时间不够导致发硬\n2 面筋和死了一样，并且里面的水根本没挤出来，吸不满汤汁，放时间过久导致发硬\n3 牛肉没有用高压锅煮导致发柴发硬塞牙\n4 猪血和他妈的巧克力一样无味橡皮泥😅\n\n5 菜单上面 16.8 你他妈的收我 18 快多\n分量少了就算了还乱收费😅😅😅😅🥹\n\n地址：13161 Peyton Dr #A, Chino Hills, CA 91709\n避雷一下我都不知道评分谁打那么高😅"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "妈的今天吃了一碗巨烧心的面：\n挑挑毛病：\n1 猪肉焯水没炒好，煮时间不够导致发硬\n2 面筋和死了一样，并且里面的水根本没挤出来，吸不满汤汁，放时间过久导致发硬\n3 牛肉没有用高压锅煮导致发柴发硬塞牙\n4 猪血和他妈的巧克力一样无味橡皮泥😅\n\n5 菜单上面 16.8 你他妈的收我 18 快多 https://t.co/oqtrW2KZ5l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113722453944082432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVzX3UaoAAAOkx.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2113722453868609536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVzX3CbAAAM5CU.jpg",
+        "width": 3024
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2113722453877030912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVzX3EbgAAXXZR.jpg",
+        "width": 3024
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2113722453902163968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVzX3KbAAA9Zn0.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113722453944082432",
+            "3_2113722453868609536",
+            "3_2113722453877030912",
+            "3_2113722453902163968"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2113722498185605551",
+        "created_at": "2026-10-23T20:01:29.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T21:01:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113722498185605551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oqtrW2KZ5l",
+              "end": 169,
+              "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+              "media_key": "3_2113722453944082432",
+              "start": 146,
+              "url": "https://t.co/oqtrW2KZ5l"
+            },
+            {
+              "display_url": "pic.x.com/oqtrW2KZ5l",
+              "end": 169,
+              "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+              "media_key": "3_2113722453868609536",
+              "start": 146,
+              "url": "https://t.co/oqtrW2KZ5l"
+            },
+            {
+              "display_url": "pic.x.com/oqtrW2KZ5l",
+              "end": 169,
+              "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+              "media_key": "3_2113722453877030912",
+              "start": 146,
+              "url": "https://t.co/oqtrW2KZ5l"
+            },
+            {
+              "display_url": "pic.x.com/oqtrW2KZ5l",
+              "end": 169,
+              "expanded_url": "https://x.com/qianxunchan/status/2113722498185605551/photo/1",
+              "media_key": "3_2113722453902163968",
+              "start": 146,
+              "url": "https://t.co/oqtrW2KZ5l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113722498185605551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113722453944082432"
+          },
+          {
+            "media_key": "3_2113722453868609536"
+          },
+          {
+            "media_key": "3_2113722453877030912"
+          },
+          {
+            "media_key": "3_2113722453902163968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 185,
+                "start": 183,
+                "tag": "A"
+              }
+            ]
+          },
+          "text": "妈的今天吃了一碗巨烧心的面：\n挑挑毛病：\n1 猪肉焯水没炒好，煮时间不够导致发硬\n2 面筋和死了一样，并且里面的水根本没挤出来，吸不满汤汁，放时间过久导致发硬\n3 牛肉没有用高压锅煮导致发柴发硬塞牙\n4 猪血和他妈的巧克力一样无味橡皮泥😅\n\n5 菜单上面 16.8 你他妈的收我 18 快多\n分量少了就算了还乱收费😅😅😅😅🥹\n\n地址：13161 Peyton Dr #A, Chino Hills, CA 91709\n避雷一下我都不知道评分谁打那么高😅"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妈的今天吃了一碗巨烧心的面：\n挑挑毛病：\n1 猪肉焯水没炒好，煮时间不够导致发硬\n2 面筋和死了一样，并且里面的水根本没挤出来，吸不满汤汁，放时间过久导致发硬\n3 牛肉没有用高压锅煮导致发柴发硬塞牙\n4 猪血和他妈的巧克力一样无味橡皮泥😅\n\n5 菜单上面 16.8 你他妈的收我 18 快多 https://t.co/oqtrW2KZ5l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推特下方网站 | Q群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:电气工程",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 61,
+                "username": "yansuichan"
+              },
+              {
+                "end": 88,
+                "start": 78,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2113722498185605551",
+        "name": "绿色杯子千尋醬喵～😦😨😰🥵♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100364095753244672/dRBRYISL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2741,
+          "following_count": 1306,
+          "like_count": 9439,
+          "listed_count": 8,
+          "media_count": 1274,
+          "tweet_count": 5267
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1758508742780567552",
+    "conversation_id": "2126087416142524582",
+    "created_at": "2026-11-26T22:55:15.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T23:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126087416142524582"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hackdeacon/sta…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/hackdeacon/status/2126037352309235847",
+          "start": 14,
+          "url": "https://t.co/j07sNRvPCM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126087416142524582",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126037352309235847",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "给我装个逼让我陪你一起痛🥹 https://t.co/j07sNRvPCM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1758508742780567552",
+        "conversation_id": "2126087416142524582",
+        "created_at": "2026-11-26T22:55:15.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126087416142524582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hackdeacon/sta…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/hackdeacon/status/2126037352309235847",
+              "start": 14,
+              "url": "https://t.co/j07sNRvPCM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126087416142524582",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126037352309235847",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给我装个逼让我陪你一起痛🥹 https://t.co/j07sNRvPCM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1555884687964327936",
+        "conversation_id": "2126037352309235847",
+        "created_at": "2026-11-26T19:36:19.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:36:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126037352309235847"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126037352309235847",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5018,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我有个真心的问题，当一个女生跟你说「我来例假了，好痛之类的」，我们该怎么回啊？？？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan\n\n生产年份:2004| 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2126087416142524582",
+        "name": "绿色杯子千島真尋醬喵～🦑❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1793769381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123310592471793664/p_4yVjEd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2788,
+          "following_count": 1354,
+          "like_count": 9494,
+          "listed_count": 8,
+          "media_count": 1498,
+          "tweet_count": 6134
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-06T11:53:21.000Z",
+        "description": "𝑨𝒕𝒕𝒆𝒏𝒕𝒊𝒐𝒏 𝒊𝒔 𝑨𝒍𝒍 𝒀𝒐𝒖 𝑵𝒆𝒆𝒅 ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hackstory.cn/2025",
+                "end": 23,
+                "expanded_url": "https://hackstory.cn/2025",
+                "start": 0,
+                "url": "https://t.co/KsiCADkku6"
+              }
+            ]
+          }
+        },
+        "id": "1555884687964327936",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126087244402635172",
+        "name": "黑衣执事",
+        "pinned_tweet_id": "2126029592377090112",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1555884687964327936/1746430136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919292411702099968/b2_Ji-F5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14804,
+          "following_count": 13532,
+          "like_count": 37833,
+          "listed_count": 4,
+          "media_count": 2097,
+          "tweet_count": 19990
+        },
+        "url": "https://t.co/KsiCADkku6",
+        "username": "hackdeacon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

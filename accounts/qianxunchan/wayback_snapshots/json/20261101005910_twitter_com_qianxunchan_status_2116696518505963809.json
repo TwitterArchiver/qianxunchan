@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116696469784932352"
+      ]
+    },
+    "author_id": "1758508742780567552",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2116667989068313084",
+    "created_at": "2026-11-01T00:59:10.000Z",
+    "display_text_range": [
+      14,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T01:59:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116696518505963809"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "871898357060354048",
+          "start": 0,
+          "username": "xiaoyige0422"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/d5lFkjksAa",
+          "end": 50,
+          "expanded_url": "https://x.com/qianxunchan/status/2116696518505963809/photo/1",
+          "media_key": "3_2116696469784932352",
+          "start": 27,
+          "url": "https://t.co/d5lFkjksAa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116696518505963809",
+    "in_reply_to_user_id": "871898357060354048",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116696469784932352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116667989068313084",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyige0422 这不我加州特产吗hhh😋 https://t.co/d5lFkjksAa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116696469784932352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAEOXrasAAeNt0.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116663737004527616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV_mdEkbEAAWU0O.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116667983703719936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV_qUQwaQAAK-kU.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116696469784932352"
+          ]
+        },
+        "author_id": "1758508742780567552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116667989068313084",
+        "created_at": "2026-11-01T00:59:10.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T01:59:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116696518505963809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "871898357060354048",
+              "start": 0,
+              "username": "xiaoyige0422"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d5lFkjksAa",
+              "end": 50,
+              "expanded_url": "https://x.com/qianxunchan/status/2116696518505963809/photo/1",
+              "media_key": "3_2116696469784932352",
+              "start": 27,
+              "url": "https://t.co/d5lFkjksAa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116696518505963809",
+        "in_reply_to_user_id": "871898357060354048",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116696469784932352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116667989068313084",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyige0422 这不我加州特产吗hhh😋 https://t.co/d5lFkjksAa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116663737004527616",
+            "3_2116667983703719936"
+          ]
+        },
+        "author_id": "871898357060354048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116667989068313084",
+        "created_at": "2026-10-31T23:05:49.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:48:56.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116663742201295021",
+          "2116667989068313084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PZd0g0GLX0",
+              "end": 114,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116667989068313084/photo/1",
+              "media_key": "3_2116663737004527616",
+              "start": 91,
+              "url": "https://t.co/PZd0g0GLX0"
+            },
+            {
+              "display_url": "pic.x.com/PZd0g0GLX0",
+              "end": 114,
+              "expanded_url": "https://x.com/xiaoyige0422/status/2116667989068313084/photo/1",
+              "media_key": "3_2116667983703719936",
+              "start": 91,
+              "url": "https://t.co/PZd0g0GLX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116667989068313084",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116663737004527616"
+          },
+          {
+            "media_key": "3_2116667983703719936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 66,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "美国挣钱，美国花🌸\n\n三个Double Double汉堡🍔19.05\n\n一份薯条🍟2.4\n\n一杯饮料🥤2.45\n\n Tax 2.09\n \n合计：26美元\n \n这个价格是不是能接受？ https://t.co/PZd0g0GLX0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T15:09:45.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "US",
+              "full_name": "Los Angeles, California, United States",
+              "geo": {
+                "coordinates": [
+                  -118.24368,
+                  34.05223
+                ],
+                "type": "Point"
+              },
+              "locality": "Los Angeles",
+              "region": "California",
+              "sub_region": "Los Angeles County"
+            }
+          ]
+        },
+        "description": "活力大湾区 魅力新加州\n给岁月以文明不是给文明以岁月\n\ntg在推下方网站(我会发片)\nQ群667335570(不建议加)\n小号：@yansuichan | 闺蜜:@smiroyama\n\n生产年份:2007 | 180cm 60kg\n爱好:闲逛 彩六 女装 Wargame\n常驻:南加州 | 老家:广东江门\n专业:破电工",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "yansuichan"
+              },
+              {
+                "end": 91,
+                "start": 81,
+                "username": "smiroyama"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+FZD6ERhlXIkzZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+FZD6ERhlXIkzZDU5",
+                "start": 0,
+                "url": "https://t.co/bijLbFvBou"
+              }
+            ]
+          }
+        },
+        "id": "1758508742780567552",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA🇺🇸",
+        "most_recent_tweet_id": "2116696518505963809",
+        "name": "绿色杯子千島真尋醬喵～😖❄️♻️",
+        "pinned_tweet_id": "2110634911581540681",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1758508742780567552/1778381234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115275663179653121/N7s88nKy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2752,
+          "following_count": 1330,
+          "like_count": 9473,
+          "listed_count": 8,
+          "media_count": 1315,
+          "tweet_count": 5470
+        },
+        "url": "https://t.co/bijLbFvBou",
+        "username": "qianxunchan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-06T01:15:42.000Z",
+        "description": "🚀 First-Generation X Entrepreneur\n🌴 Living in Southern California\n💡 Sharing real life, fresh ideas & my journey to growth",
+        "id": "871898357060354048",
+        "is_identity_verified": true,
+        "location": "Orange County, CA",
+        "most_recent_tweet_id": "2116695871958180249",
+        "name": "富贵人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/871898357060354048/1792103204",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109039604003405824/miOufehy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3741,
+          "following_count": 3843,
+          "like_count": 27749,
+          "listed_count": 6,
+          "media_count": 326,
+          "tweet_count": 4471
+        },
+        "url": "",
+        "username": "xiaoyige0422",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
